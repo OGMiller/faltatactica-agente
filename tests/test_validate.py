@@ -48,6 +48,13 @@ def test_copia_y_titular():
     assert copia_textual(
         "Atención: firmó por tres temporadas con el club tras pasar los exámenes médicos", [fuente]
     )
+    # una frase hecha de nombres propios no es copia
+    nombres = (
+        "Este domingo se juega la final de la Copa Chile entre Colo Colo y la U en el Nacional"
+    )
+    assert not copia_textual(
+        "Atención: la final de la Copa Chile entre Colo Colo y la U en el Nacional", [nombres]
+    )
     assert not copia_textual("El atacante ya es nuevo jugador del club por tres años", [fuente])
     assert titular_copiado(
         "Colo-Colo vence a la U en el Superclásico", ["Colo-Colo vence a la U en el superclásico"]

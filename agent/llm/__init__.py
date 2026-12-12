@@ -28,7 +28,11 @@ class CadenaLLM:
                     self.llamadas += 1
                     texto = prov.generar(sistema, usuario)
                     try:
-                        return extraer_json(texto)
+                        datos = extraer_json(texto)
+                        log.info(
+                            "LLM: respondió %s (%s)", prov.nombre, getattr(prov, "modelo", "?")
+                        )
+                        return datos
                     except ValueError:
                         # ai.local y otros pueden ignorar el modo JSON: un reintento
                         if intento == 0:

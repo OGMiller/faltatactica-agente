@@ -7,16 +7,18 @@ Resultado:
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 
 from rapidfuzz import fuzz
 
-from agent.filter import Palabras, coincidencias
+from agent.filter import PALABRAS_VACIAS, Palabras, coincidencias
 from agent.modelos import Borrador, Grupo
 from agent.util import normalizar
 
 MAX_HASHTAGS = 5
-LARGO_COPIA = 8  # palabras seguidas idénticas a la fuente = copia
+LARGO_COPIA = 10  # palabras seguidas idénticas a la fuente...
+MIN_PALABRAS_PROPIAS = 4  # ...de las cuales al menos 4 son redacción (no nombres ni "de", "la")
 SIMILITUD_TITULAR = 85
 
 
@@ -35,9 +37,31 @@ def _ngramas(texto: str, n: int) -> set[tuple[str, ...]]:
     return {tuple(palabras[i : i + n]) for i in range(len(palabras) - n + 1)}
 
 
-def copia_textual(redactado: str, fuentes: list[str], n: int = LARGO_COPIA) -> bool:
+def _nombres_propios(textos: list[str]) -> set[str]:
+    """Palabras que aparecen con mayúscula inicial (equipos, jugadores, torneos)."""
+    nombres = set()
+    for t in textos:
+        for palabra in re.findall(r"\b[A-ZÁÉÍÓÚÑ][\wáéíóúñü]*", t or ""):
+            nombres.update(normalizar(palabra).split())
+    return nombres
+
+
+def copia_textual(redactado: str, fuentes: list[str], n: int = LARGO_COPIA) -> str:
+    """Devuelve el fragmento copiado de la fuente, o '' si no hay copia.
+
+    Una frase hecha casi solo de nombres ("la final de la Copa Chile entre Colo Colo y la U")
+    no es copia: hace falta que al menos 4 de las palabras repetidas sean de redacción.
+    """
+    nombres = _nombres_propios([redactado, *fuentes])
     propios = _ngramas(redactado, n)
-    return any(propios & _ngramas(f, n) for f in fuentes if f)
+    for f in fuentes:
+        if not f:
+            continue
+        for ngrama in propios & _ngramas(f, n):
+            redaccion = [p for p in ngrama if p not in PALABRAS_VACIAS and p not in nombres]
+            if len(redaccion) >= MIN_PALABRAS_PROPIAS:
+                return " ".join(ngrama)
+    return ""
 
 
 def titular_copiado(titular: str, titulos_fuente: list[str]) -> bool:
@@ -95,8 +119,9 @@ def validar(
     if titular_copiado(borrador.titular, titulos):
         res.motivos.append("titular casi idéntico al de la fuente")
     fuentes = titulos + [n.resumen for n in grupo.noticias]
-    if copia_textual(redactado, fuentes):
-        res.motivos.append(f"copia {LARGO_COPIA}+ palabras seguidas de la fuente")
+    copiado = copia_textual(redactado, fuentes)
+    if copiado:
+        res.motivos.append(f"copia textual de la fuente: «{copiado}»")
 
     # 8. Temas vetados (palabras clave o detectado por el LLM).
     vetados = coincidencias(f"{redactado} {' '.join(titulos)}", kw.vetados)
