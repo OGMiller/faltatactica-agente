@@ -72,7 +72,7 @@ def cargar(dry_run: bool = False, raiz: Path | None = None) -> Config:
         football_data_token=_env("FOOTBALL_DATA_TOKEN"),
         telegram_token=_env("TELEGRAM_BOT_TOKEN"),
         telegram_chat_id=_env("TELEGRAM_CHAT_ID"),
-        gemini_model=_env("GEMINI_MODEL", "gemini-2.5-flash"),
+        gemini_model=_env("GEMINI_MODEL", "gemini-flash-latest"),
         groq_model=_env("GROQ_MODEL", "llama-3.3-70b-versatile"),
         local_llm_url=_env("LOCAL_LLM_URL"),
         local_llm_model=_env("LOCAL_LLM_MODEL", "qwen3:4b-instruct-2507-q4_K_M"),

@@ -175,3 +175,47 @@ def test_estado_ida_y_vuelta(tmp_path):
     e.guardar()
     e2 = Estado.cargar(tmp_path)
     assert e2.ya_procesada("a1") and e2.llamadas_hoy() == 2
+
+
+# --- elección de modelos ---
+def test_orden_modelos_gemini_y_groq():
+    from agent.llm.gemini import ordenar_gemini
+    from agent.llm.groq import ordenar_groq
+
+    gem = ["gemini-2.0-flash", "gemini-omni-1.2-flash", "gemini-3-flash", "gemini-3-flash-lite"]
+    assert ordenar_gemini(gem)[0] == "gemini-3-flash"
+    assert "gemini-omni-1.2-flash" not in ordenar_gemini(gem)
+    assert ordenar_gemini(gem + ["gemini-flash-latest"])[0] == "gemini-flash-latest"
+    groq = ["meta-llama/llama-prompt-guard-2-86m", "whisper-large-v3", "openai/gpt-oss-120b"]
+    assert ordenar_groq(groq) == ["openai/gpt-oss-120b"]
+
+
+def test_modelo_no_disponible():
+    assert ProveedorError("x", codigo=404).modelo_no_disponible
+    assert ProveedorError("x", codigo=429, detalle="Quota exceeded, limit: 0").modelo_no_disponible
+    assert not ProveedorError("x", codigo=429, detalle="limit: 15").modelo_no_disponible
+    assert ProveedorError(
+        "x", codigo=400, detalle="The model x has been decommissioned"
+    ).modelo_no_disponible
+    assert not ProveedorError("x", codigo=400, detalle="json_validate_failed").modelo_no_disponible
+
+
+def test_cambia_de_modelo_si_no_esta_disponible():
+    from agent.llm.base import ConModelos
+
+    class P(ConModelos):
+        nombre = "p"
+
+        def listar_modelos(self):
+            return ["malo", "bueno"]
+
+        def ordenar(self, m):
+            return m
+
+        def llamar(self, s, u):
+            if self.modelo != "bueno":
+                raise ProveedorError("p: HTTP 404", codigo=404)
+            return "{}"
+
+    p = P("viejo")
+    assert p.generar("s", "u") == "{}" and p.modelo == "bueno"

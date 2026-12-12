@@ -2,69 +2,65 @@
 
 from __future__ import annotations
 
+import re
+
 import requests
 
-from agent.llm.base import Proveedor, ProveedorError, post_json
-from agent.util import log
+from agent.llm.base import ConModelos, ProveedorError, post_json
 
 BASE = "https://generativelanguage.googleapis.com/v1beta"
+EXCLUIR = ("lite", "image", "tts", "live", "audio", "exp", "preview", "thinking", "embed", "omni")
 
 
-class Gemini(Proveedor):
+def ordenar_gemini(nombres: list[str]) -> list[str]:
+    """Prefiere el alias 'gemini-flash-latest' y luego gemini-<versión>-flash, de la más nueva."""
+    flash = [n for n in nombres if "flash" in n and not any(x in n for x in EXCLUIR)]
+
+    def clave(n: str):
+        if n == "gemini-flash-latest":
+            return (2, 0.0)
+        m = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash(?:-\d+)?", n)
+        return (1, float(m.group(1))) if m else (0, 0.0)
+
+    return sorted(flash, key=clave, reverse=True)
+
+
+class Gemini(ConModelos):
     nombre = "gemini"
 
     def __init__(self, clave: str, modelo: str):
+        super().__init__(modelo)
         self.clave = clave
-        self.modelo = modelo
-        self._modelo_resuelto = False
 
     def _headers(self) -> dict:
         return {"x-goog-api-key": self.clave, "Content-Type": "application/json"}
 
-    def _resolver_modelo(self) -> bool:
-        """Si el modelo configurado no existe (Google los retira), elige el Flash más nuevo."""
-        if self._modelo_resuelto:
-            return False
-        self._modelo_resuelto = True
-        try:
-            r = requests.get(f"{BASE}/models", headers=self._headers(), timeout=30)
-            r.raise_for_status()
-        except requests.RequestException:
-            return False
-        candidatos = [
+    def listar_modelos(self) -> list[str]:
+        r = requests.get(
+            f"{BASE}/models", headers=self._headers(), params={"pageSize": 200}, timeout=30
+        )
+        r.raise_for_status()
+        return [
             m["name"].removeprefix("models/")
             for m in r.json().get("models", [])
             if "generateContent" in m.get("supportedGenerationMethods", [])
-            and "flash" in m["name"]
-            and not any(
-                x in m["name"]
-                for x in ("lite", "image", "tts", "live", "audio", "exp", "preview", "thinking")
-            )
         ]
-        if not candidatos:
-            return False
-        nuevo = sorted(candidatos)[-1]
-        log.warning("Modelo Gemini %s no disponible; uso %s", self.modelo, nuevo)
-        self.modelo = nuevo
-        return True
 
-    def generar(self, sistema: str, usuario: str) -> str:
+    def ordenar(self, modelos: list[str]) -> list[str]:
+        return ordenar_gemini(modelos)
+
+    def llamar(self, sistema: str, usuario: str) -> str:
         cuerpo = {
             "systemInstruction": {"parts": [{"text": sistema}]},
             "contents": [{"role": "user", "parts": [{"text": usuario}]}],
             "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json"},
         }
-        try:
-            datos = post_json(
-                f"{BASE}/models/{self.modelo}:generateContent", self._headers(), cuerpo, self.nombre
-            )
-        except ProveedorError as ex:
-            if "HTTP 404" in str(ex) and self._resolver_modelo():
-                return self.generar(sistema, usuario)
-            raise
+        datos = post_json(
+            f"{BASE}/models/{self.modelo}:generateContent", self._headers(), cuerpo, self.nombre
+        )
         try:
             partes = datos["candidates"][0]["content"]["parts"]
-            return "".join(p.get("text", "") for p in partes)
+            return "".join(p.get("text", "") for p in partes if not p.get("thought"))
         except (KeyError, IndexError):
             motivo = (datos.get("promptFeedback") or {}).get("blockReason", "respuesta vacía")
             raise ProveedorError(f"gemini: {motivo}") from None
