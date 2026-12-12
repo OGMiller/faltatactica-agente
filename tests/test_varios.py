@@ -1,0 +1,177 @@
+import logging
+from datetime import UTC, date, datetime, timedelta
+
+import pytest
+from PIL import Image
+
+from agent.horario import turno_actual
+from agent.llm import CadenaLLM, ProveedorError, SinProveedores
+from agent.render.card import generar_tarjeta
+from agent.render.palettes import PALETAS
+from agent.sources import rss
+from agent.sources.football_data import contrastar
+from agent.state import Estado
+from agent.telegram import id_corto, parsear_respuestas
+from agent.util import configurar_logging, extraer_json, ocultar_secretos, registrar_secretos
+
+
+# --- horario ---
+def test_turnos_verano_e_invierno():
+    # 12-dic (verano, UTC-3): 11:10 UTC = 08:10 Chile
+    assert turno_actual(datetime(2026, 12, 12, 11, 10, tzinfo=UTC)) == "2026-12-12T08"
+    assert turno_actual(datetime(2026, 12, 12, 10, 50, tzinfo=UTC)) is None  # 07:50
+    assert turno_actual(datetime(2026, 12, 13, 2, 30, tzinfo=UTC)) == "2026-12-12T22"  # 23:30
+    # julio (invierno, UTC-4): 12:05 UTC = 08:05 Chile
+    assert turno_actual(datetime(2026, 7, 1, 12, 5, tzinfo=UTC)) == "2026-07-01T08"
+    assert turno_actual(datetime(2026, 7, 1, 11, 5, tzinfo=UTC)) is None
+
+
+# --- util / secretos ---
+def test_extraer_json_tolerante():
+    assert extraer_json('```json\n{"a": 1}\n```') == {"a": 1}
+    assert extraer_json('Claro, aquí va: {"a": {"b": "x}"}} y nada más') == {"a": {"b": "x}"}}
+    with pytest.raises(ValueError):
+        extraer_json("sin json")
+
+
+def test_logs_no_muestran_secretos(caplog):
+    registrar_secretos(["clave-super-secreta-123"])
+    assert "clave-super-secreta-123" not in ocultar_secretos("error con clave-super-secreta-123")
+    assert "AAH" not in ocultar_secretos(
+        "https://api.telegram.org/bot123456:AAHxyz-abc/sendMessage"
+    )
+    configurar_logging()
+    logging.getLogger("agente").warning("fallo clave-super-secreta-123")
+    assert "clave-super-secreta-123" not in caplog.text
+
+
+# --- LLM ---
+class _Prov:
+    def __init__(self, nombre, respuestas):
+        self.nombre = nombre
+        self.respuestas = list(respuestas)
+
+    def generar(self, sistema, usuario):
+        r = self.respuestas.pop(0)
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+
+def test_cadena_respaldo_y_backoff():
+    esperas = []
+    gemini = _Prov("gemini", [ProveedorError("429", reintentable=True)] * 3)
+    groq = _Prov("groq", ['{"ok": true}'])
+    cadena = CadenaLLM([gemini, groq], dormir=esperas.append)
+    assert cadena.json("s", "u") == {"ok": True}
+    assert esperas == [5, 20]
+
+
+def test_cadena_reintenta_json_invalido_y_falla_limpio():
+    cadena = CadenaLLM([_Prov("local", ["no es json", '{"x": 1}'])], dormir=lambda s: None)
+    assert cadena.json("s", "u") == {"x": 1}
+    with pytest.raises(SinProveedores):
+        CadenaLLM([_Prov("g", [ProveedorError("HTTP 401")])]).json("s", "u")
+
+
+# --- football-data ---
+class _FD:
+    token = "x"
+
+    def __init__(self, partidos):
+        self._p = partidos
+
+    def partidos(self, codigo, desde, hasta):
+        return self._p
+
+
+PARTIDO = {
+    "status": "FINISHED",
+    "homeTeam": {"name": "Manchester City FC", "shortName": "Man City", "tla": "MCI"},
+    "awayTeam": {"name": "Chelsea FC", "shortName": "Chelsea", "tla": "CHE"},
+    "score": {"fullTime": {"home": 2, "away": 2}},
+}
+
+
+def test_contrastar_marcador():
+    hoy = date(2026, 12, 12)
+    base = {
+        "local": "Manchester City",
+        "visita": "Chelsea",
+        "codigo_competicion": "PL",
+        "fecha": "2026-12-12",
+    }
+    assert contrastar({**base, "goles_local": 2, "goles_visita": 2}, _FD([PARTIDO]), hoy)[0] == "ok"
+    assert (
+        contrastar({**base, "goles_local": 2, "goles_visita": 1}, _FD([PARTIDO]), hoy)[0]
+        == "no_cuadra"
+    )
+    invertido = {
+        **base,
+        "local": "Chelsea",
+        "visita": "Man City",
+        "goles_local": 2,
+        "goles_visita": 2,
+    }
+    assert contrastar(invertido, _FD([PARTIDO]), hoy)[0] == "ok"
+    chile = {**base, "codigo_competicion": "OTRA", "goles_local": 1, "goles_visita": 0}
+    assert contrastar(chile, _FD([PARTIDO]), hoy)[0] == "no_contrastable"
+    assert contrastar(None, None)[0] == "sin_cifras"
+
+
+# --- RSS ---
+GNEWS = b"""<?xml version="1.0"?><rss><channel><item>
+<title>La Roja Sub 20 conoce su fixture - La Tercera</title><link>https://news.google.com/x</link>
+<pubDate>%s</pubDate><source url="https://latercera.com">La Tercera</source></item>
+<item><title>Noticia vieja - ADN</title><link>https://news.google.com/y</link>
+<pubDate>Mon, 01 Jan 2024 10:00:00 GMT</pubDate></item></channel></rss>"""
+
+
+def test_parsear_google_news():
+    ahora = datetime.now(UTC)
+    xml = GNEWS.replace(b"%s", ahora.strftime("%a, %d %b %Y %H:%M:%S GMT").encode())
+    feed = rss.Feed(id="g", nombre="Google News", url="", region="chile", tipo="google_news")
+    items = rss.parsear(feed, xml, ahora + timedelta(minutes=1))
+    assert len(items) == 1  # la vieja se descarta
+    assert items[0].titulo == "La Roja Sub 20 conoce su fixture"
+    assert items[0].medio == "La Tercera"
+
+
+# --- Telegram ---
+def test_respuestas_solo_del_chat_autorizado():
+    updates = [
+        {"update_id": 1, "message": {"chat": {"id": 42}, "text": "OK ab3d\nno XY7Z"}},
+        {"update_id": 2, "message": {"chat": {"id": 99}, "text": "OK ZZZZ"}},
+        {"update_id": 3, "message": {"chat": {"id": 42}, "text": "hola"}},
+    ]
+    assert parsear_respuestas(updates, "42") == [("OK", "AB3D"), ("NO", "XY7Z")]
+    nuevo = id_corto({"AAAA"})
+    assert len(nuevo) == 4 and nuevo != "AAAA"
+
+
+# --- tarjeta ---
+@pytest.mark.parametrize("clave", list(PALETAS))
+def test_tarjeta_jpeg_1080x1350(tmp_path, clave):
+    ruta = generar_tarjeta(
+        "Un titular bastante largo para probar que el texto se ajusta bien en varias líneas",
+        "Bajada de prueba.",
+        "EUROPA",
+        ["AS", "BBC Sport"],
+        datetime(2026, 12, 12),
+        clave,
+        tmp_path / "t.jpg",
+    )
+    with Image.open(ruta) as img:
+        assert img.format == "JPEG" and img.size == (1080, 1350)
+    assert ruta.stat().st_size <= 8 * 1024 * 1024
+
+
+# --- estado ---
+def test_estado_ida_y_vuelta(tmp_path):
+    e = Estado.cargar(tmp_path)
+    e.marcar_vista("a1", "Titular", "procesada", "borrador X")
+    e.marcar_vista("a1", "Titular", "candidata")  # no retrocede
+    e.sumar_llamadas(2)
+    e.guardar()
+    e2 = Estado.cargar(tmp_path)
+    assert e2.ya_procesada("a1") and e2.llamadas_hoy() == 2

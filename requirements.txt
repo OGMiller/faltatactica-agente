@@ -1,0 +1,8 @@
+# Dependencias de ejecución (versiones fijas)
+feedparser==6.0.14
+requests==2.34.2
+pillow==13.0.0
+python-dotenv==1.2.4
+PyYAML==6.0.4
+RapidFuzz==3.14.7
+tzdata==2026.6

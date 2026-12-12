@@ -1,2 +1,39 @@
 # faltatactica-agente
-Agente automatizado de noticias de fútbol para @Faltatactica.cl
+
+Agente automatizado de noticias de fútbol para @Faltatactica.cl.
+
+**Fase actual: 1 · solo borradores.** El agente busca noticias, las redacta, las valida, arma la
+tarjeta y la manda a Telegram. No publica en Instagram.
+
+## Cómo funciona una corrida
+
+1. **Buscar:** 17 feeds RSS (`config/feeds.yaml`).
+2. **Filtrar (sin IA):** fútbol sí, otros deportes y "en vivo" no; agrupa noticias del mismo hecho
+   y descarta lo ya procesado (`config/keywords.yaml`, `state/`).
+3. **Redactar:** Gemini → Groq (respaldo). Una llamada para todas las noticias de la corrida.
+4. **Validar:** reglas editoriales + segunda pasada LLM contra la fuente + marcadores contrastados
+   con football-data.org.
+5. **Tarjeta:** 1080×1350 JPEG, plantilla propia, 3 paletas que rotan en la Fase 1.
+6. **Telegram:** responde `OK <id>` o `NO <id>`; sin respuesta en 2 h se marca como expirado.
+
+Corre en GitHub Actions (`.github/workflows/run.yml`): un turno cada 2 horas entre las 08:00 y las
+23:59 de Chile. Un chequeo diario (`healthcheck.yml`) revisa los feeds y manda un resumen.
+
+## Uso local
+
+```powershell
+py -V:3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+copy .env.example .env   # y completa las claves (nunca se sube)
+.\.venv\Scripts\python.exe -m agent --dry-run        # todo local, sin Telegram ni cambios en state/
+.\.venv\Scripts\python.exe -m agent.render.card      # muestras de las 3 paletas en salida/
+.\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\ruff.exe check . ; .\.venv\Scripts\ruff.exe format .
+```
+
+Sin claves de LLM, `--dry-run` usa textos de prueba para revisar el flujo y el diseño.
+
+## Interruptores (GitHub → Settings → Secrets and variables → Actions → Variables)
+
+- `PAUSE=true`: la corrida termina sin hacer nada.
+- `PUBLISH_MODE`: `draft` (Fase 1). `approve` y `auto` llegan en las Fases 2 y 3.

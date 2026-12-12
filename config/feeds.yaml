@@ -1,0 +1,99 @@
+# Feeds RSS aprobados por Matías el 12-dic-2026 (verificados ese día).
+# campos:
+#   region:  chile | europa
+#   filtro:  futbol  -> exige palabras de fútbol (feeds generales o multideporte)
+#            ninguno -> el feed ya es solo de fútbol
+#   oficial: true si es fuente oficial (club, liga, federación): cumple la regla 1 sola
+#   tipo:    rss | google_news (el medio real viene en <source>; máx. 3 consultas por corrida)
+feeds:
+  # --- Chile ---
+  - id: latercera
+    nombre: La Tercera
+    url: https://www.latercera.com/arc/outboundfeeds/rss/category/el-deportivo/?outputType=xml
+    region: chile
+    filtro: futbol
+  - id: adn
+    nombre: ADN Radio
+    url: https://www.adnradio.cl/arc/outboundfeeds/rss/category/deportes/?outputType=xml
+    region: chile
+    filtro: futbol
+  - id: cooperativa
+    nombre: Cooperativa
+    url: https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml
+    region: chile
+    filtro: futbol
+  - id: alairelibre
+    nombre: Al Aire Libre
+    url: https://www.alairelibre.cl/feed
+    region: chile
+    filtro: futbol
+  - id: anfp
+    nombre: ANFP
+    url: https://www.anfp.cl/feed
+    region: chile
+    filtro: ninguno
+    oficial: true
+  - id: lacuarta
+    nombre: La Cuarta
+    url: https://www.lacuarta.com/arc/outboundfeeds/rss/?outputType=xml
+    region: chile
+    filtro: futbol
+  - id: gnews_futbol_chileno
+    nombre: Google News
+    url: https://news.google.com/rss/search?q=f%C3%BAtbol+chileno&hl=es-419&gl=CL&ceid=CL:es-419
+    region: chile
+    filtro: ninguno  # la búsqueda ya es de fútbol
+    tipo: google_news
+  - id: gnews_la_roja
+    nombre: Google News
+    url: https://news.google.com/rss/search?q=%22la+roja%22+selecci%C3%B3n+chilena&hl=es-419&gl=CL&ceid=CL:es-419
+    region: chile
+    filtro: ninguno  # la búsqueda ya es de fútbol
+    tipo: google_news
+  - id: gnews_liga_primera
+    nombre: Google News
+    url: https://news.google.com/rss/search?q=%22Liga+de+Primera%22+Chile+f%C3%BAtbol&hl=es-419&gl=CL&ceid=CL:es-419
+    region: chile
+    filtro: ninguno  # la búsqueda ya es de fútbol
+    tipo: google_news
+  # --- Europa ---
+  - id: as_futbol
+    nombre: AS
+    url: https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/
+    region: europa
+    filtro: ninguno
+  - id: as_internacional
+    nombre: AS
+    url: https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/internacional/
+    region: europa
+    filtro: ninguno
+  - id: as_champions
+    nombre: AS
+    url: https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/champions/
+    region: europa
+    filtro: ninguno
+  - id: mundodeportivo
+    nombre: Mundo Deportivo
+    url: https://www.mundodeportivo.com/feed/rss/futbol
+    region: europa
+    filtro: ninguno
+  - id: infobae
+    nombre: Infobae
+    url: https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/
+    region: europa
+    filtro: futbol
+  - id: bbc
+    nombre: BBC Sport
+    url: https://feeds.bbci.co.uk/sport/football/rss.xml
+    region: europa
+    filtro: ninguno
+  - id: guardian
+    nombre: The Guardian
+    url: https://www.theguardian.com/football/rss
+    region: europa
+    filtro: ninguno
+  - id: skysports
+    nombre: Sky Sports
+    url: https://www.skysports.com/rss/12040
+    region: europa
+    filtro: ninguno

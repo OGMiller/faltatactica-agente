@@ -1,0 +1,173 @@
+# Palabras clave del filtro (sin IA). Se comparan sin tildes y en minúsculas,
+# como palabra completa. Un * al final busca prefijos (asesin* = asesinato, asesinado...).
+
+# Para feeds con filtro "futbol": la noticia debe contener al menos una.
+futbol:
+  - futbol
+  - football
+  - soccer
+  - gol
+  - goles
+  - goleador
+  - delantero
+  - arquero
+  - portero
+  - volante
+  - defensa central
+  - lateral
+  - entrenador
+  - director tecnico
+  - dt
+  - la roja
+  - seleccion chilena
+  - liga de primera
+  - primera division
+  - primera b
+  - copa chile
+  - supercopa
+  - anfp
+  - libertadores
+  - sudamericana
+  - champions
+  - premier league
+  - laliga
+  - la liga
+  - serie a
+  - bundesliga
+  - ligue 1
+  - eredivisie
+  - mundial
+  - eliminatorias
+  - colo colo
+  - universidad de chile
+  - universidad catolica
+  - la u
+  - la uc
+  - cruzados
+  - albos
+  - azules
+  - huachipato
+  - palestino
+  - cobreloa
+  - everton
+  - o higgins
+  - audax
+  - union espanola
+  - coquimbo
+  - nublense
+  - cobresal
+  - iquique
+  - la serena
+  - limache
+  - santiago wanderers
+  - real madrid
+  - barcelona
+  - manchester
+  - liverpool
+  - arsenal
+  - chelsea
+  - bayern
+  - juventus
+  - inter
+  - milan
+  - psg
+  - atletico
+  - fichaje
+  - mercado de pases
+  - refuerzo
+  - transfer
+
+# Si aparece alguna, se descarta (otros deportes).
+otros_deportes:
+  - tenis
+  - atp
+  - wta
+  - copa davis
+  - basquetbol
+  - baloncesto
+  - nba
+  - formula 1
+  - f1
+  - motogp
+  - boxeo
+  - ufc
+  - rugby
+  - voleibol
+  - ciclismo
+  - golf
+  - atletismo
+  - natacion
+  - hockey
+  - padel
+  - esqui
+  - nfl
+  - beisbol
+  - mlb
+
+# Títulos que no sirven como noticia (en vivo, horarios, transmisiones).
+titulos_excluidos:
+  - en vivo
+  - minuto a minuto
+  - en directo
+  - live
+  - donde ver
+  - a que hora
+  - horario y donde
+  - por tv
+  - alineaciones confirmadas
+  - pronostico*
+  - cuotas
+  - formacion probable
+  - podcast
+  - video
+
+# Temas vetados (regla 8): siempre a Telegram, nunca automático.
+vetados:
+  - lesion grave
+  - rotura de ligamento
+  - ligamento cruzado
+  - fallece
+  - fallecio
+  - fallecimiento
+  - murio
+  - muere
+  - muerte
+  - asesin*
+  - homicidio
+  - violencia
+  - agresion
+  - barra brava
+  - barristas
+  - apuesta
+  - apuestas
+  - casino
+  - casa de apuestas
+  - gobierno
+  - presidente de la republica
+  - ministro
+  - ministra
+  - diputado
+  - senador
+  - eleccion
+  - politica
+  - abuso
+  - violacion
+  - detenido
+  - carabineros
+
+# Señales de rumor (además de lo que diga el LLM).
+rumor:
+  - rumor
+  - segun
+  - interesa
+  - sondeo
+  - sondea
+  - en la mira
+  - podria
+  - suena para
+  - negocia
+  - negociaciones
+  - apunta a
+  - candidato
+  - estaria
+  - habria

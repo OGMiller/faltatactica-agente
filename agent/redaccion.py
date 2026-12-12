@@ -1,0 +1,106 @@
+"""Paso 3 (redactar) y segunda pasada del paso 4 (revisar contra la fuente).
+
+Ambas tareas agrupan todos los grupos de la corrida en una sola llamada al LLM.
+"""
+
+from __future__ import annotations
+
+import json
+
+from agent.llm import CadenaLLM
+from agent.llm.prompts import SISTEMA_REDACCION, SISTEMA_REVISION
+from agent.modelos import Borrador, Grupo
+
+
+def _fuentes(grupo: Grupo) -> list[dict]:
+    return [
+        {"medio": n.medio, "titulo": n.titulo, "resumen": n.resumen[:800]}
+        for n in grupo.noticias[:5]
+    ]
+
+
+def entrada_redaccion(grupos: dict[str, Grupo]) -> str:
+    datos = [
+        {
+            "id": gid,
+            "confirmado": g.confirmada,
+            "fuente_oficial": g.oficial,
+            "medios": g.medios,
+            "fuentes": _fuentes(g),
+        }
+        for gid, g in grupos.items()
+    ]
+    return json.dumps({"grupos": datos}, ensure_ascii=False)
+
+
+def _texto(valor, largo: int) -> str:
+    return str(valor or "").strip()[:largo]
+
+
+def _hashtags(valor) -> list[str]:
+    if not isinstance(valor, list):
+        return []
+    limpios = []
+    for h in valor:
+        h = "#" + str(h).strip().lstrip("#").replace(" ", "")
+        if len(h) > 2 and h.lower() not in (x.lower() for x in limpios):
+            limpios.append(h)
+    return limpios
+
+
+def _partido(valor) -> dict | None:
+    if not isinstance(valor, dict):
+        return None
+    try:
+        if valor.get("goles_local") is None or valor.get("goles_visita") is None:
+            return None
+        valor["goles_local"] = int(valor["goles_local"])
+        valor["goles_visita"] = int(valor["goles_visita"])
+    except (TypeError, ValueError):
+        return None
+    return valor
+
+
+def redactar(llm: CadenaLLM, grupos: dict[str, Grupo]) -> dict[str, Borrador]:
+    respuesta = llm.json(SISTEMA_REDACCION, entrada_redaccion(grupos))
+    borradores: dict[str, Borrador] = {}
+    for item in respuesta.get("borradores", []):
+        gid = str(item.get("id", ""))
+        if gid not in grupos or not item.get("titular") or not item.get("texto"):
+            continue
+        borradores[gid] = Borrador(
+            id_grupo=gid,
+            titular=_texto(item.get("titular"), 120).rstrip("."),
+            bajada=_texto(item.get("bajada"), 300),
+            texto=_texto(item.get("texto"), 1500),
+            hashtags=_hashtags(item.get("hashtags")),
+            categoria=_texto(item.get("categoria"), 20).upper() or "NOTICIA",
+            es_rumor=bool(item.get("es_rumor")),
+            tema_sensible=bool(item.get("tema_sensible")),
+            partido=_partido(item.get("partido")),
+        )
+    return borradores
+
+
+def revisar(
+    llm: CadenaLLM, grupos: dict[str, Grupo], borradores: dict[str, Borrador]
+) -> dict[str, tuple[bool, list[str]]]:
+    """Segunda pasada (regla 4). Devuelve {id: (ok, problemas)}; lo que falte cuenta como no ok."""
+    casos = [
+        {
+            "id": gid,
+            "fuentes": _fuentes(grupos[gid]),
+            "post": {"titular": b.titular, "bajada": b.bajada, "texto": b.texto},
+        }
+        for gid, b in borradores.items()
+    ]
+    respuesta = llm.json(SISTEMA_REVISION, json.dumps({"casos": casos}, ensure_ascii=False))
+    resultados: dict[str, tuple[bool, list[str]]] = {
+        gid: (False, ["la revisión no devolvió resultado"]) for gid in borradores
+    }
+    for item in respuesta.get("resultados", []):
+        gid = str(item.get("id", ""))
+        if gid in resultados:
+            problemas = [str(p) for p in item.get("problemas") or []]
+            resultados[gid] = (item.get("ok") is True and not problemas, problemas)
+    return resultados
