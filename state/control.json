@@ -1,8 +1,22 @@
 {
  "fallos_seguidos": 0,
- "hashtags_recientes": [],
+ "hashtags_recientes": [
+  "#manuelpellegrini",
+  "#laroja",
+  "#nicolascordova",
+  "#seleccionchilena",
+  "#paquimeneghini",
+  "#futbolchileno",
+  "#primeradivision",
+  "#mercadodepases",
+  "#barcelona",
+  "#laliga",
+  "#gabrieljesus",
+  "#ferminlopez",
+  "#malaga"
+ ],
  "llamadas_llm": {
-  "2026-12-12": 6
+  "2026-12-12": 8
  },
  "telegram_offset": 568294900,
  "ultimo_turno": ""

@@ -348,8 +348,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "17b0fa7f3db8a730": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador 85RY",
   "t": "Jesus scores double as Barcelona put six past Malaga",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -504,8 +504,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "208ead5c29851489": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "No dirige en Chile hace tres años y ahora negocia con un club de Primera División: sorpresa en el fútbol chileno",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -881,6 +881,12 @@
   "t": "Cádiz - Sabadell, en directo | LaLiga Hypermotion",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "3bc03b4542ffc04d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Is Lewis-Potter forcing his way into England contention?",
+  "ts": "2026-12-12T23:47:27+00:00"
+ },
  "3be716400339b151": {
   "estado": "candidata",
   "motivo": "",
@@ -954,8 +960,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "41d80685963c64dd": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Manuel Pellegrini aclaró situación con La Roja: negó que Nicolás Córdova haya viajado para convencerlo",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -996,8 +1002,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "44aa06fe9716d115": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "Francisco “Paqui” Meneghini tendrá revancha en Primera División tras su breve paso por la U",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1242,8 +1248,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "57f8d8ab88ff90c8": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Manuel Pellegrini responde al interés de la Roja y aclara su reunión con Córdova: “No es quien me tiene que convencer”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1350,8 +1356,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "5e3ba5d9fab1782a": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "Paqui está de vuelta: Palestino oficializa a Francisco Meneghini como su nuevo técnico",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1380,8 +1386,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "619e86824bf75ece": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Pellegrini explica su reunión con Córdova y entrega dato clave que podría acercarlo a La Roja: “El primero de enero...”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1524,8 +1530,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "6d2d89792794881a": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "Hace 28 años que no pasaba esto en el fútbol chileno: una combinación que le gusta a la mayoría",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1596,8 +1602,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "7128f07e2cc641fc": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "MANUEL PELLEGRINI CONFIRMA REUNIÓN CON NICOLÁS CÓRDOVA Y PONE FECHA PARA DEFINIR SU FUTURO CON LA ROJA",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1620,8 +1626,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "740fb3af32c6c396": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Manuel Pellegrini responde al interés de la Roja y aclara su reunión con Córdova: “No es quien me tiene que convencer”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1656,8 +1662,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "75465b6813aa79b4": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Pellegrini rompe el silencio sobre La Roja, aclara su reunión con Nicolás Córdova en Sevilla y revela cuándo podrá decidir su futuro",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1674,8 +1680,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "75fd37630d1e15db": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Pellegrini explica su reunión con Córdova y entrega dato clave que podría acercarlo a La Roja: “El primero de enero...”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1872,8 +1878,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "82aa28b7da4804cc": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Manuel Pellegrini confirmó reunión con Nicolás Córdova y así reaccionaron en España",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2054,7 +2060,7 @@
  "90651c6d8c0496d9": {
   "estado": "candidata",
   "motivo": "",
-  "t": "La lupa sobre el gol que anuló el VAR por fuera de juego: el roce en un futbolista de Rosario Central antes del cabezazo de Copetti",
+  "t": "La lupa sobre el gol de Rosario Cnetral que anuló el VAR por fuera de juego: el roce en un futbolista antes del cabezazo de Copetti",
   "ts": "2026-12-12T23:41:00+00:00"
  },
  "90c8903f9876cd7c": {
@@ -2088,8 +2094,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "936b4b5202662f8a": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "Meneghini vuelve al fútbol chileno: Paqui fue confirmado como nuevo DT de un club de Primera",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2150,7 +2156,7 @@
  "9a00098c6b5b0b88": {
   "estado": "candidata",
   "motivo": "",
-  "t": "River Plate y Rosario Central empatan por la final del Torneo Clausura en La Plata",
+  "t": "River Plate y Rosario Central empatan por la final del Torneo Clausura: anularon un gol para cada equipo",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "9b02991d6337bb93": {
@@ -2176,6 +2182,12 @@
   "motivo": "",
   "t": "Una lesión pone fin a la racha de Van Dijk",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "9c102ce7ec80a0e0": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Colo Colo va por el doblete ante la U en final de la Copa Chile 2026",
+  "ts": "2026-12-12T23:47:27+00:00"
  },
  "9cde7e591c1ac82e": {
   "estado": "candidata",
@@ -2292,8 +2304,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "a248c60292967123": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "\"Veremos qué sucede\": Pellegrini entrega detalles de su reunión con Córdova en España",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2334,8 +2346,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "a57bb8acfea487a0": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador B6P2",
   "t": "Pellegrini revela reunión con Córdova y tira una fecha sobre la selección: “El 1 de enero tengo libertad”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2400,8 +2412,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "a9397533b40038ec": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador 85RY",
   "t": "European football: López and Jesus star as Barcelona hit Málaga for six",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2778,8 +2790,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "c19d972b5bf9eed8": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "Meneghini vuelve al fútbol chileno: Paqui fue confirmado como nuevo DT de un club de Primera",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2964,8 +2976,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "cdbc3e97a456db2f": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "No dirige en Chile hace tres años y ahora negocia con un club de Primera División: sorpresa en el fútbol chileno",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3108,8 +3120,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "d81b503d0c584b59": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "Golpe al mercado del fútbol chileno: ‘Paqui’ Meneghini tiene nuevo club",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3168,8 +3180,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "da9f1df2a0707205": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador WZ4U",
   "t": "Tras su paso por la U: Francisco ‘Paqui’ Meneghini es oficializado en nuevo club de la Liga de Primera",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3300,8 +3312,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "e6485d4f7ff06ba6": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "“Los dos equipos están jugando muy bien”: Marcelo Salas ya palpita el Superclásico en la final de Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
