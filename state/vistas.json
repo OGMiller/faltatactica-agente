@@ -365,6 +365,12 @@
   "t": "60 mil espectadores y un hotel: los detalles del proyecto del nuevo Benito Villamarín, el estadio del Betis de Pellegrini",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "18a2b7a6fde9ad85": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "La queja de Manuel Pellegrini tras el empate del Betis: “Dos puntos perdidos en casa no es un buen resultado”",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "197f64600692f056": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -479,6 +485,12 @@
   "t": "Gobierno de Milei removió a jefe de la Fuerza Aérea que llamó a \"mantener control\" argentino en el Estrecho",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "1fa6c0d504042105": {
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
+  "t": "La medida que deberán cumplir los hinchas de Colo Colo y la U para entrar a la final de la Copa Chile",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "1fef8950ba7ce9e8": {
   "estado": "candidata",
   "motivo": "",
@@ -550,6 +562,12 @@
   "motivo": "",
   "t": "“No, la roja le queda chica”: los hinchas le piden a Pellegrini que siga en Europa",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "246a9789057ad690": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Universidad Católica se mete en la pelea por Lautaro Pastrán y consulta por su situación en Colo-Colo",
+  "ts": "2026-12-12T23:41:00+00:00"
  },
  "24b7ebcb22b33209": {
   "estado": "candidata",
@@ -684,8 +702,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "2e467fc7bbd915c4": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "“Estuve cerca de volver a Chile; quería tener un último baile con esa selección de Bravo, Vidal y Alexis”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -755,6 +773,12 @@
   "t": "2-2: El Sabadell reacciona y salva un empate ante el Cádiz",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "3504cfeef892c0dc": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Fran García: \"Hay que salir en las primeras partes como en las segundas",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "36a7eb21834653af": {
   "estado": "candidata",
   "motivo": "",
@@ -768,8 +792,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "37864749c6468977": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "“Estuve cerca de volver a la selección chilena... Quería tener un último baile con Vidal, Alexis, Bravo y Arán",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -792,8 +816,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "3930e0c21ff25f34": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Colo-Colo lo confirmó: los tres lesionados que se pierden la final de Copa Chile ante la U",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -810,8 +834,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "39524efec1217133": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Con exigencias a Colo Colo y la U: el plan que convenció a Rancagua de recibir el Superclásico en la final de Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -996,8 +1020,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "47c24f29c1f8499e": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "revisión: La mención a Pep Guardiola como entrenador del Manchester City no figura en las fuentes.",
   "t": "Man City draw with Chelsea in six-goal thriller after late own goal",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1278,14 +1302,14 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "5bd2696fb7ef4d95": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "“Hagamos el último baile de La Roja”: el plan de Beccacece que no llegó a la banca",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "5bd730bf9944644e": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Marcelo Salas aborda el Superclásico entre la U y Colo Colo que marcará la final de la Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1350,8 +1374,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "60d98fb3004afb22": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Fernando Gago golpea la mesa de cara a la final entre la U y Colo Colo por la Copa Chile: “Ya lo dije 20 veces”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1370,7 +1394,7 @@
  "628877c39b167c77": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
-  "t": "World Darts Championship: Clemens in action after Greaves stuns Wade LIVE!",
+  "t": "World Darts Championship: Clemens wins after Greaves stuns Wade LIVE!",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "62f052b919295881": {
@@ -1590,8 +1614,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "74034a0ccb19bbcb": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Confirmado: este será el árbitro de la final de la Copa Chile 2026 entre Colo Colo y la U",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1612,6 +1636,12 @@
   "motivo": "",
   "t": "Cristiano vuelve a marcar y deja una polémica imagen con un rival",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "74419c161e99710a": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "“Le pegué con el alma”: Marcelo Allende y la particular complicación en su decisivo penal en la Copa Intercontinental",
+  "ts": "2026-12-12T23:41:00+00:00"
  },
  "7477c920e9d42f35": {
   "estado": "candidata",
@@ -1710,8 +1740,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "78b9c0cdf781d010": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "revisión: La mención a Pep Guardiola como entrenador del Manchester City no figura en las fuentes.",
   "t": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1764,8 +1794,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "7cdd1674ad71b15e": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Marcelo Salas anticipa la final de la Copa Chile y destaca a una figura de la U: “Podría ser un gran aporte para la selección”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2021,6 +2051,12 @@
   "t": "Universidad Católica vs Everton: cuándo, a qué hora y dónde ver en vivo la final por el Chile 4 para la Copa Libertadores",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "90651c6d8c0496d9": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "La lupa sobre el gol que anuló el VAR por fuera de juego: el roce en un futbolista de Rosario Central antes del cabezazo de Copetti",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "90c8903f9876cd7c": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -2028,8 +2064,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "91853435f251550b": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "La medida para la final de la Copa Chile para los hinchas de Colo Colo y U de Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2214,8 +2250,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "a04c1ca650ec273b": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "revisión: La mención a Pep Guardiola como entrenador del Manchester City no figura en las fuentes.",
   "t": "3-3: Palmer y Rogers, del escándalo al festival de goles entre City y Chelsea",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2346,8 +2382,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "a7b72b6225a1e95d": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "revisión: La mención a Pep Guardiola como entrenador del Manchester City no figura en las fuentes.",
   "t": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2370,8 +2406,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "a957c5be0395f2b1": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Superclásico por la final de Copa Chile: designan fiscal preferente y establecen horarios para ingreso diferenciado de las hinchadas",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2405,6 +2441,12 @@
   "t": "“¡Hay cosas que no se preguntan, Presidente Kast!“: Yerko Puchento guardó profundo desahogo para su última rutina en CHV",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "ab9eac5fe416cc5f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Las previas de los partidos de este domingo en 2ª Federación. El Terrassa juega en casa y el Olot y el Girona B, fuera",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "abe52f6d57bc11c7": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -2416,6 +2458,12 @@
   "motivo": "",
   "t": "Rangers contacta a Emiliano Astorga y el DT sorprende con su respuesta",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "aca36c75671ad3dc": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "0-2: El Europa B pone fin a su mala racha tras superar al San Juan At. Montcada",
+  "ts": "2026-12-12T23:41:00+00:00"
  },
  "accdc7ec90826dc2": {
   "estado": "candidata",
@@ -2561,6 +2609,12 @@
   "t": "BBC Women's Football Weekly",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "b59ad261fe05f799": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Los encuentros de este sábado en Primera Federación. Gana el Europa; pierde el Nàstic",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "b5b720420526049b": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -2586,8 +2640,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "b71e4cb579db68aa": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "“Hagamos el último baile de La Roja”: el plan de Beccacece que no llegó a la banca",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2694,8 +2748,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "bfc774dfd348b7c9": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "A Gago le preguntan si sería un fracaso perder la Copa Chile ante Colo Colo y deja potente reflexión: “Esa palabra...”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2849,6 +2903,12 @@
   "t": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "ca8a604bf9e422f4": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "¿Quién transmite San Luis vs Antofagasta? Horario, canal y dónde ver EN VIVO por la Liguilla de Ascenso 2026",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "cc24223b964e3b69": {
   "estado": "candidata",
   "motivo": "",
@@ -2868,8 +2928,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "cceed5fcc5a77202": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Colo Colo vs Universidad de Chile: Así será la transmisión de la final de Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2916,8 +2976,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "ce77b35dd3a0b4ae": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Beccacece contó lo cerca que estuvo de llegar a La Roja: quería un ’Último Baile’ de Generación Dorada",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2952,8 +3012,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "d1019537ab2eaa52": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "“Estuve cerca de volver a Chile; quería tener un último baile con esa selección de Bravo, Vidal y Alexis”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3077,6 +3137,12 @@
   "t": "Boston Celtics se queda con la cuarta edición de la Copa NBA tras frenar a Victor Wembanyama y sus San Antonio Spurs",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "d8f0c462a17db249": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Este domingo, los dos partidos que completan la jornada 16 en el grupo 2 de Primera Federación",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "d9192c39de748432": {
   "estado": "candidata",
   "motivo": "",
@@ -3088,6 +3154,12 @@
   "motivo": "",
   "t": "Malta fail in request to switch Scotland date",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "da24bfa4169396f1": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Este domingo se completa la jornada 15 en Tercera Federación",
+  "ts": "2026-12-12T23:41:00+00:00"
  },
  "da760afee6193dfc": {
   "estado": "candidata",
@@ -3137,6 +3209,12 @@
   "t": "2-1: La 'ley del ex' y el talento de Goti castigan en las áreas a un Sanse que murió en la orilla",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "de29219237877dcb": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Tres partidos dan el pistoletazo de salida a la J.15 en 2ª Federación. Ganan Manresa y Espanyol B",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "deb9bf7dd7601a81": {
   "estado": "candidata",
   "motivo": "",
@@ -3144,8 +3222,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "dedc7c469a76a61a": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Los Tenores debaten por la final de la Copa Chile entre Colo Colo y la U",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3178,6 +3256,12 @@
   "motivo": "no es de fútbol",
   "t": "“Se va a enojar el hue..., dirá que soy sapo”: Fernando González revela particular historia con Massú en Roland Garros",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "e11b0082168674f5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event",
+  "ts": "2026-12-12T23:41:00+00:00"
  },
  "e1b7eb8814e76485": {
   "estado": "descartada",
@@ -3407,9 +3491,15 @@
   "t": "Real Oviedo - Real Sociedad B, en directo | LaLiga Hypermotion de fútbol: Segunda división",
   "ts": "2026-12-12T23:15:56+00:00"
  },
- "f743ff44851b3718": {
+ "f7256df3202ea404": {
   "estado": "candidata",
   "motivo": "",
+  "t": "MacPhee proves key as Chelsea enjoy set-piece success - analysis",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
+ "f743ff44851b3718": {
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Beccacece recordó cuánto le faltó para dirigir a La Roja y su deseo de un «último baile» dorado",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3480,8 +3570,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "fb78dacb90486838": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "El primer Superclásico de Vozinha: Colo Colo define el equipo para medirse con la U en la final de la Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3504,8 +3594,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "fc066e68f5f58e62": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "revisión: La mención a Pep Guardiola como entrenador del Manchester City no figura en las fuentes.",
   "t": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3533,15 +3623,21 @@
   "t": "“Es un gol inventado, el nivel de las árbitras está siendo muy bajo”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "fe5ed363fdfb8a9f": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "¿Quién transmite San Luis vs Antofagasta? Horario, canal y dónde ver EN VIVO por la Liguilla de Ascenso 2026",
+  "ts": "2026-12-12T23:41:00+00:00"
+ },
  "fe7a8a882e10da6a": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Con horarios diferidos para cada hinchada: el manual de ingreso para la final de la Copa Chile entre Colo Colo y la U",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "fec80016a5b58366": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "En busca del título: la formación de Colo-Colo para enfrentar a la U en la final de Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
