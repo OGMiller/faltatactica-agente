@@ -353,6 +353,12 @@
   "t": "El plazo de Aguad para el DT de La Roja y por qué los números no avalan a Córdova",
   "ts": "2026-12-13T15:04:39+00:00"
  },
+ "0a21c661d845e56c": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Así queda la clasificación de LaLiga tras el triunfo del Real Madrid ante Osasuna",
+  "ts": "2026-12-13T23:05:22+00:00"
+ },
  "0a2b1830605f5d85": {
   "estado": "candidata",
   "motivo": "",
@@ -402,9 +408,9 @@
   "ts": "2026-12-13T01:39:17+00:00"
  },
  "0b28a2dcfcc3c60b": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "Formación probable de Universidad de Chile vs Colo Colo, hoy: final de la Copa Chile, 13 de diciembre",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Formación confirmada de Universidad de Chile vs Colo Colo, hoy: final de la Copa Chile, 13 de diciembre",
   "ts": "2026-12-13T12:04:40+00:00"
  },
  "0b565cd531134f6c": {
@@ -498,8 +504,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "11b9381aa2b805c0": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador Y82U",
   "t": "Universidad Católica y su probable formación ante Everton de Viña del Mar por la definición del Chile 4",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -650,7 +656,7 @@
  "16577c33f8aef40a": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
-  "t": "Clásico chileno, Colo Colo vs. U. de Chile EN VIVO: ver gratis TNT Sports y HBO MAX",
+  "t": "Por el título, Colo Colo vs. U. de Chile EN VIVO: ver gratis TNT Sports y HBO MAX",
   "ts": "2026-12-13T22:18:09+00:00"
  },
  "1666dbedf44777c7": {
@@ -982,6 +988,12 @@
   "motivo": "",
   "t": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "2074aef1f3eba3d0": {
+  "estado": "procesada",
+  "motivo": "borrador YP2F",
+  "t": "“Es tiempo de dejar a Vinicius en paz”",
+  "ts": "2026-12-13T23:05:22+00:00"
  },
  "208ead5c29851489": {
   "estado": "procesada",
@@ -1512,9 +1524,9 @@
   "ts": "2026-12-13T12:04:40+00:00"
  },
  "339fadfc546a28c5": {
-  "estado": "candidata",
-  "motivo": "",
-  "t": "2-2: El Barça Atlètic resiste con 10 durante 45 minutos y suma un punto ante el Reus",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "2-2: El Barça Atlètic resiste con 10 durante 45 minutos y suma un punto ante el Reus Reddis",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "33a0c1839ce0bfeb": {
@@ -2837,6 +2849,12 @@
   "t": "\"El portero juega el balón claramente y golpea al defensa de forma temeraria\"",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "5ef0d68fccf3e5be": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Samu rescata al Oporto",
+  "ts": "2026-12-13T23:05:22+00:00"
+ },
  "5f016ac02745cea6": {
   "estado": "candidata",
   "motivo": "",
@@ -3082,6 +3100,12 @@
   "motivo": "otro deporte (nfl)",
   "t": "NFL round-up: Mahomes' Chiefs lose to Burrow's Bengals in thriller",
   "ts": "2026-12-13T22:18:09+00:00"
+ },
+ "690e7a18b26c9dd8": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Mallorca sufre, pero gana con uno menos al Burgos",
+  "ts": "2026-12-13T23:05:22+00:00"
  },
  "69ac60a562bc25be": {
   "estado": "candidata",
@@ -3376,6 +3400,12 @@
   "motivo": "",
   "t": "Girona y Granada examinan sus aspiraciones en un duelo entre rivales directos",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "734f36ca00abe322": {
+  "estado": "procesada",
+  "motivo": "borrador CESX",
+  "t": "Tomás Alarcón llevaba 7 minutos en cancha y protagonizó esta insólita expulsión ante la U: indignación en Colo Colo",
+  "ts": "2026-12-13T23:05:22+00:00"
  },
  "74034a0ccb19bbcb": {
   "estado": "procesada",
@@ -4517,6 +4547,12 @@
   "t": "Parma - Fiorentina, en directo | Serie A",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "9eb7315a5a8ce8a2": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El mensaje de Vinicius tras su gol ante Osasuna",
+  "ts": "2026-12-13T23:05:22+00:00"
+ },
  "9eb9cd4daf626a7f": {
   "estado": "candidata",
   "motivo": "",
@@ -4961,6 +4997,12 @@
   "t": "Brighton latest: 'We outplayed Everton for 70 minutes,' says Hurzeler",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "ab461738e14e9198": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Woad and Fitzpatrick shine in Grant Thornton Invitational win",
+  "ts": "2026-12-13T23:05:22+00:00"
+ },
  "ab62fee9413cb1d3": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -5328,9 +5370,9 @@
   "ts": "2026-12-13T18:03:02+00:00"
  },
  "b633f9f6ed7d6d54": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "Formación probable de Colo Colo vs Universidad de Chile, hoy: final de la Copa Chile, 13 de diciembre",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Formación confirmada de Colo Colo vs Universidad de Chile, hoy: final de la Copa Chile, 13 de diciembre",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "b684a6ae5b043959": {
@@ -5740,6 +5782,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "¿Dónde ver Colo Colo vs. Universidad de Chile? Transmisión EN VIVO de la final de la Copa Chile",
   "ts": "2026-12-13T22:02:12+00:00"
+ },
+ "c47c950e05a4346c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Arrasate: \"Cuando el Real Madrid huele la sangre, ya sabes lo que pasa\"",
+  "ts": "2026-12-13T23:05:22+00:00"
  },
  "c48f76eb3307e855": {
   "estado": "descartada",
@@ -6154,6 +6202,12 @@
   "motivo": "",
   "t": "Uno es prioridad: los dos porteros que busca la U para 2027",
   "ts": "2026-12-13T01:39:17+00:00"
+ },
+ "d1875d0b807905d0": {
+  "estado": "procesada",
+  "motivo": "borrador YP2F",
+  "t": "Mourinho: \"Es tiempo de dejar en paz a Vinicius; no tiene líos en el campo\"",
+  "ts": "2026-12-13T23:05:22+00:00"
  },
  "d242096f33f7445d": {
   "estado": "descartada",

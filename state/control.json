@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#hibernian",
-  "#scottishleaguecup",
-  "#futbolinternacional",
-  "#astonvilla",
-  "#nicolasjackson",
-  "#coventrycity",
-  "#sanluis",
   "#antofagasta",
   "#liguillaascenso",
   "#ascensoclinicasachs",
@@ -50,12 +43,19 @@
   "#atleticodemadrid",
   "#valenciacf",
   "#ohiggins",
-  "#capodeprovincia"
+  "#capodeprovincia",
+  "#mourinho",
+  "#vinicius",
+  "#udechile",
+  "#tomasalarcon",
+  "#cruzados",
+  "#everton",
+  "#chile4"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 23
+  "2026-12-13": 30
  },
  "telegram_offset": 568294931,
- "ultimo_turno": "2026-12-13T18"
+ "ultimo_turno": "2026-12-13T20"
 }

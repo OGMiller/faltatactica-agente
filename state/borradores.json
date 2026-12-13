@@ -456,6 +456,48 @@
    "https://www.adnradio.cl/2026/12/11/pellegrini-explica-su-reunion-con-cordova-y-entrega-dato-clave-que-podria-acercarlo-a-la-roja-el-primero-de-enero/"
   ]
  },
+ "CESX": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor",
+   "tema vetado"
+  ],
+  "bajada": "Según ADN Radio, el mediocampista albo duró solo unos minutos en cancha tras agredir a un rival ante la U.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo-Colo",
+    "Universidad de Chile"
+   ],
+   "jugadores": [
+    "Tomas Alarcon",
+    "Lucas Barrera"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "vio la roja"
+  ],
+  "enviado": "2026-12-13T23:06:48+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#UdeChile",
+   "#TomasAlarcon"
+  ],
+  "medios": [
+   "ADN Radio"
+  ],
+  "paleta": "zine",
+  "texto": "⚡ Según reportó ADN Radio, Tomás Alarcón protagonizó una rápida expulsión en el epílogo del clásico frente a Universidad de Chile, provocando la molestia total en las filas de Colo Colo.\n\nEl volante de contención ingresó y apenas alcanzó a disputar siete minutos antes de recibir la cartulina roja por cometer una infracción y tomar del cuello a Lucas Barrera.",
+  "titular": "Tomás Alarcón vio la roja directa en la final de Copa Chile",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/13/tomas-alarcon-llevaba-7-minutos-en-cancha-y-protagonizo-esta-insolita-expulsion-ante-la-u-indignacion-en-colo-colo/"
+  ]
+ },
  "CML2": {
   "avisos": [
    "una sola fuente: atribuido como rumor",
@@ -1134,6 +1176,90 @@
    "https://www.infobae.com/deportes/2026/12/12/historico-mamelodi-sundowns-vencio-por-penales-a-palmeiras-y-enfrentara-a-psg-en-la-final-de-la-copa-intercontinental/",
    "https://www.mundodeportivo.com/futbol/20261212/1004262333/0-0-4-5-mamelodi-sorprende-palmeiras-penaltis-vera-psg-final.html",
    "https://www.adnradio.cl/2026/12/12/marcelo-allende-es-heroe-en-historica-clasificacion-del-mamelodi-sundowns-a-la-final-de-la-copa-intercontinental/"
+  ]
+ },
+ "Y82U": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según Bolavip Chile, el cuadro de la franja ya prepara la formación para enfrentar a Everton de Viña del Mar.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Universidad Catolica",
+    "Everton de Vina del Mar"
+   ],
+   "jugadores": []
+  },
+  "dato": "U Católica es 3° del Campeonato Nacional con 55 puntos en 30 partidos, a 10 unidades del líder, Colo Colo.",
+  "destacar": [
+   "La UC proyecta"
+  ],
+  "enviado": "2026-12-13T23:06:50+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#Cruzados",
+   "#Everton",
+   "#Chile4"
+  ],
+  "medios": [
+   "Bolavip Chile"
+  ],
+  "paleta": "bloque",
+  "texto": "Según dio a conocer Bolavip Chile, Universidad Católica afina los nombres para estructurar su probable once titular de cara al crucial choque contra Everton de Viña del Mar, en el marco de la definición por el cupo de Chile 4.",
+  "titular": "La UC proyecta su alineación para definir el Chile 4",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3JURlFHQzE4NnYtcnRPR0Z3ZkRMS2JtcFZQQkFCYVRDZEFTbURDNFNOTExhUVlWMWs2MnFWTXY3N1ZpdXdmMFdIQW5lbjBoU000bEJWa0FJLURjSmxUY0RpcmlHcjJSTlRuQ2pxQ0V1RlEyeVY2N1pDNE9VaTNVT2JOYjAyekVRU3JXaFA2MG1jRkxUZXBQc2FIQms5MHU0VnE2S3BVUmRaSjB5Uy04VFozckhZLWxjZmZKQjMxUXVRS1BiVF9OSmZjaVlqMUROOXfSAdcBQVVfeXFMT1MzaEppT3JYOV80R0N6OTBsOFY5WTVEdWdCbU1sSkxnakMzaXpqUzJ4YTNUR0RUWnd3UWo3VFlaQnRBR1FQM1NnVDE4WGNzcmhPUzBRbWlLcmRvSEk0UnFJOTBIQmo3bjU4bXB6LUpiQW1DcF9JSnZLLWMtbW5haldwZDlfMHpzSzZuYmZsRVZXdkJxR0JFREdxdjN2RkgybUN5c3hnMTFzOERGblVLT1I4WWR5cW43UkY5Y1V4Z09CY2FaRWU3blVmWDZVbkZPdE1qU2FSVHc?oc=5"
+  ]
+ },
+ "YP2F": {
+  "avisos": [],
+  "bajada": "El técnico respaldó la actitud del extremo en el Santiago Bernabéu y descartó una salida de Thiago.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "PD",
+   "equipos": [
+    "Osasuna"
+   ],
+   "jugadores": [
+    "Jose Mourinho",
+    "Vinicius"
+   ]
+  },
+  "dato": "Osasuna marcha en el 12° lugar de LaLiga con 19 puntos en 16 partidos, quedando ya a 29 puntos del líder, Barça.",
+  "destacar": [
+   "dejar en paz"
+  ],
+  "enviado": "2026-12-13T23:06:46+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "José Mourinho 20250206 (1).jpg",
+   "autor": "Zafer",
+   "licencia": "CC BY 4.0",
+   "persona": "Jose Mourinho",
+   "qid": "Q79983"
+  },
+  "hashtags": [
+   "#Mourinho",
+   "#Vinicius"
+  ],
+  "medios": [
+   "AS",
+   "Mundo Deportivo"
+  ],
+  "paleta": "acida",
+  "texto": "🗣️ Luego del contundente triunfo ante Osasuna, José Mourinho atendió a los medios en el Santiago Bernabéu para repasar el compromiso y salir en defensa de Vinicius, asegurando que el futbolista se encuentra muy tranquilo y alejado de cualquier conflicto.\n\nPor otro lado, el entrenador remarcó que no contempla la partida de Thiago y aprovechó la ocasión para lanzarle una crítica a Moncayola.",
+  "titular": "Mourinho pide dejar en paz a Vinicius tras golear a Osasuna",
+  "urls": [
+   "https://as.com/futbol/primera/mourinho-es-tiempo-de-dejar-a-vinicius-en-paz-f202612-n/",
+   "https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262727/mourinho-dejar-paz-vinicius-no-lios-campo.html"
   ]
  },
  "ZRWB": {
