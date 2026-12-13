@@ -5,7 +5,7 @@
   "categoria": "EUROPA",
   "cifras": "ok",
   "enviado": "2026-12-12T23:48:40+00:00",
-  "estado": "enviado",
+  "estado": "reemplazado",
   "hashtags": [
    "#Barcelona",
    "#LaLiga",
@@ -33,7 +33,7 @@
   "categoria": "LA ROJA",
   "cifras": "sin_cifras",
   "enviado": "2026-12-12T23:48:36+00:00",
-  "estado": "enviado",
+  "estado": "reemplazado",
   "hashtags": [
    "#ManuelPellegrini",
    "#LaRoja",
@@ -61,6 +61,70 @@
    "https://www.adnradio.cl/2026/12/11/pellegrini-explica-su-reunion-con-cordova-y-entrega-dato-clave-que-podria-acercarlo-a-la-roja-el-primero-de-enero/"
   ]
  },
+ "C2UE": {
+  "avisos": [
+   "posible rumor ('podria' en la fuente)"
+  ],
+  "bajada": "El Ingeniero ratificó su encuentro en Sevilla con el jefe técnico y entregó plazos sobre lo que podría pasar con el buzo de la selección.",
+  "categoria": "LA ROJA",
+  "cifras": "sin_cifras",
+  "enviado": "2026-12-13T00:20:16+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#ManuelPellegrini",
+   "#LaRoja",
+   "#NicolasCordova",
+   "#SeleccionChilena"
+  ],
+  "medios": [
+   "Vilas Radio",
+   "https://tropicalisima.cl/",
+   "TVN",
+   "ADN Radio",
+   "Teletrece",
+   "RedGol",
+   "Chilevisión",
+   "La Tercera"
+  ],
+  "paleta": "bloque",
+  "reemplaza": "B6P2",
+  "texto": "Manuel Pellegrini confirmó públicamente su junta con Nicolás Córdova en territorio sevillano, abordando de frente las especulaciones sobre la Roja.\n\nEl adiestrador nacional entregó luces sobre el momento en que se podría definir su situación profesional, apuntando a una fecha clave al inicio de año para resolver su panorama.",
+  "titular": "Pellegrini aclara cita con Córdova y proyecta su futuro",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmpVYjg2ZjlFVVpkVDZCWE0yczRyLTVZTnJocHFSME40YlgwR3RkZjFuaUpTV0Q2UV9PZXdLV3BNRTI0aW1OdmlBZVZ5a2g5RG9iWTNFUjdBY3ZIY2kxTl81QjRaMkxuMzNpbTZwQ2tibV9TZGpDQm9GdTdXRWIzSXZUTG9rNnI3ekJ1Rk5qSXd2NWNlMWJTa1BsWnZPUTladEtNNUEwYmZsbFFPRWJLR1FYaXc1UFZJazhuTWl1N1QwMFE?oc=5",
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPODV3TVhheHVHMW9adURFQl8wUVctdEhZeFFOTDBSZ0hGV3dSVFp5R2tLWENzdnFsWUZzWW5TNlVwOUxob3ZhcEFhZVNVaXg0ZC1kSERCMDdwWmtfM0xWX09wcFp5OGJrTkJaU0w4UUJETVZFeUZnYWFobEdjUENUc1BLMWgwdS0wempZZXR5Zm5jX18xdkZOQ3RxTDhpVkNPWTRySkY4VEgtbjd0dFUydUg5X2U0WjNkWXlfbXZyRXpVOTVjaWdUSE9UNXdwNlJjV3FGOU5kS2xJeldldGhiOVBBc1JOVTJrbUNBdnFrWGZlSDdNajJtVUpiX1c?oc=5",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZU9ucGVOd1pLcXZWX3lhSXZWdGEteUh3N0JUT1dPaVN4U29nd0xxQktUcUgxYzNKbml1UUZhY0Qya2hRN3NCZGhHZ3l6THA5MEx3MFU4Zk5YVy1DeUd4dFRCRGpfWU92cjFpa1NiLUxwYTFJZS1WZ2pvTF82MEVCeVB1aGtrRzVmcko5LUR0Wnc0R2QxYkNtTndjX0xVUmpiREVqVGN4cEbSAa4BQVVfeXFMT3FHQlVhLUV5QkJuTnFtUi12M05mcHdyQjgyZnBJdGpITVk1LW5VWmNOZ2ZESjFhZjdmUWFqMjFNX2hYRzFiT3ZJekFMUTVqeXhRcDZ3eTRkRDlYYWh6cmZvaEh6UFdZTkQ1QVkzdWxMUjBncjZHMkdTLVlYeWdHVndOMGdkaUJ3SEs2c3MtejN5ZVE1VkNpdnh0bzV3d1hvdWJJYnUtODBHbVJ4d213?oc=5",
+   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFNhRnlxMDhLc1BBSkREOTZoSll1eUNwelZPLVBQZW12d01jUy0xU0Q3Z3VuSVEzUXY0ZWFsVjduSjZFSjNucGRtbjJPUW1LdnBtd1JSbUZ2S2JWUlRNQUdhT1JCSHZ5NFZMRzZRVVNsZXhFeVBWY21vaVA4TDNNVHY4MmJ0NWZGU21FRmhleDVWTWh5eC1rTExaWWN3bTZlSnZ0aHJEcEVtZXBwdDFLQ3pvVU96SXF4TmpfZWRBTTFGaXR0TU85Y01aTWMwRlFTZ1FDZXd0SlZCaXdBX1RKM2s5TdIB9wFBVV95cUxPcjhfRUkyRUw4UE9INDZ4Y2dNclRRdEp6SFN6ajFfdUY4WFF2SFd2aExWVTJaSGlNcm1OZGpyN1RBaU84NmJHa1RtdUZ5MW9OVVppWnBNUnluWXRqd3pSVlFOcllQRGdMZlBpcVVOYjRNdE5wVklOT1h5d3AxT0Q2NjJGOXpBa2NDcFEwaWROTnp5NVNXZ3RYZWdyUTVZZGRFb1JEQkdwdmItS1ZpRWdwUUlveTBsWldVSlNkMjBJNGRYbWtzS1gzLS1Eekd2ZEdSZjZnS2FIOTk0MHBqUEFfbkhwblZnclhFVU41SjdwNk5QNmFnMExN?oc=5",
+   "https://www.adnradio.cl/2026/12/11/pellegrini-explica-su-reunion-con-cordova-y-entrega-dato-clave-que-podria-acercarlo-a-la-roja-el-primero-de-enero/"
+  ]
+ },
+ "U47K": {
+  "avisos": [],
+  "bajada": "El conjunto culé venció 6-0 en La Rosaleda con dobletes de Fermín López y Gabriel Jesus para sacar once puntos de ventaja.",
+  "categoria": "EUROPA",
+  "cifras": "ok",
+  "enviado": "2026-12-13T00:20:14+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#Barcelona",
+   "#LaLiga",
+   "#GabrielJesus",
+   "#FerminLopez",
+   "#Malaga"
+  ],
+  "medios": [
+   "The Guardian",
+   "BBC Sport"
+  ],
+  "paleta": "zine",
+  "reemplaza": "85RY",
+  "texto": "Paliza de proporciones en La Liga. Los dirigidos por Hansi Flick pasaron por encima del colista con una aplastante victoria por seis a cero como forasteros en el estadio La Rosaleda, alcanzando diez triunfos al hilo entre todas las competencias.\n\nFermín López y Gabriel Jesus se matricularon con dos tantos cada uno, mientras que Raphinha y Karim Adeyemi completaron la faena goleadora que deja a los blaugranas a once unidades del Real Madrid.",
+  "titular": "Barcelona golea al Málaga y saca ventaja en la punta",
+  "urls": [
+   "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+   "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss"
+  ]
+ },
  "WZ4U": {
   "avisos": [
    "posible rumor ('negocia' en la fuente)"
@@ -69,7 +133,7 @@
   "categoria": "MERCADO",
   "cifras": "sin_cifras",
   "enviado": "2026-12-12T23:48:38+00:00",
-  "estado": "enviado",
+  "estado": "reemplazado",
   "hashtags": [
    "#PaquiMeneghini",
    "#FutbolChileno",
@@ -84,6 +148,40 @@
    "La Tercera"
   ],
   "paleta": "pizarra",
+  "texto": "Movimiento confirmado en los bancos criollos. Francisco Meneghini sella su regreso a la división de honor chilena tras ser ratificado como director técnico en un elenco de Primera.\n\nEl estratega ya tiene todo listo para continuar su trayectoria en el medio local tras confirmarse su incorporación.",
+  "titular": "Paqui Meneghini es confirmado en club de Primera",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0hIQTc1WkFYXzZJVkxlbUFjWHA0MVhtcWxMMi1uem0wa2lGdzNqODJHR2NkVXg1UnE0NklyLU8wV1ZDVVM2Sm9zM3A1Q0NqR3h1TFVSQ3R2U3pFUTdkcVFtTkYtQ0ZLVXZaMkhpREFiTjg3OEg3enctSmszaXBHWGVDMEJaTC0zX2NvZTZtdG9sRHdMSTBBYWRuZ3NEcHJWbWV6Q1pJZmtGUTQ1d2htUnNsUVVFS0ZobTl3Tm5aWGFFOTBpRGdHS183UWdua1XSAfABQVVfeXFMT1JCZ3hEc0pKRFI2TzlqRXB1VUxFaWFCMHR0ZGxRS0YzNmZHdG93TElaT1htSWFpZ3BDNDRqdXVjeGVmQlIyVG1QNW5TbXItVk5ReXlxZkNYMHdrUlFtZ3FkX2l2QzU5aFY0WlVWTF81azZya2tIcHZrLWZtRUs4N0hsazBpQVgyVGZUNDA5VXBPOVlPaEt5Uno1enl4OV96b2JSYmJPLUFRd2UyZ3IxMnNyMkp6ZUpYbEIyVkdqVlFjUlJyS1BMNEw4RUt1LTFuUHJPdHdwUV9zcWdZdFNoSWNWLUJ2S0FVRjdqY2lDcFp6?oc=5",
+   "https://www.lacuarta.com/deportes/noticia/meneghini-vuelve-al-futbol-chileno-paqui-fue-confirmado-como-nuevo-dt-de-un-club-de-primera/",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa2xyUWxMSkloenBVNnlRSGtJOEZqT29UTlBDZXpTYVJ1d3ExNHFpZmU4UzJpempLRGZmUVQ0bHdRSldhVXE3eElLYXJrak42ZXg4SHFUV3BEU2hwRlBqQkMtT19MckFTSzlXNkRha1NYWmFKdzk4bG1EQmladVNvR1NfTkRkR2liMDduRzFKZzJqdktvalBOdmRqcm5mV2F2THZUeDFDYVlXV29GNWdfLUdGal9ZU2JTSkFoOUNGaHFHMFotUEZHRG4ydjg1YWRJNGR2X0NrY3UySUlnWVhLR9IB9AFBVV95cUxQM1E0bnpKZ0lQa0Ixd3l0bndHT1JkMXgwZzN1dkRQVFlQc2piZFBhOHNfTFBXcmlMOURXeG1SMWc3SDV1YnBtR0ZiZks4U0sxTV8wQXM4V1hxN2p0Wk1qaS1ZZUJPaEVLNmNGdU5IVlZZRmhPekEwTnFMWnN2a0MzQkN3c3JmSjZFQlFsTmpwZHhOaE9mSFRtU0NuamtWeWZRWk5xaGVEdGJQTjU1UkF2a3JYOU1RMmk1S01WWWU1eFpfeGk0WWxTdWo4QXM0VnR3ZkRpNFNvRTdBTjQ5S0xvcXByb2tOMXkyM21FT2JMclF0NmQw?oc=5",
+   "https://www.adnradio.cl/2026/12/12/no-dirige-en-chile-hace-tres-anos-y-ahora-negocia-con-un-club-de-primera-division-sorpresa-en-el-futbol-chileno/",
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxObG5RNFZaSEx5TlRjZm5KWkRQVDgwMmF0T1JLbTE5MXVMY2pJclMxWlh6NkRtdmdjN3Y2Q2RvT0FoaGxtWUktTy0xekRBRkVqajNoYWFQWnZVbExnZzV5SUM5REZ5RGhvRkFyR2xCLTRfVTRnaFZiR0lKRWlEdDc4QXQ0SHQ4ODl6R0VUM1RLaE9BTmRyT0JJWTFhZ3k4VTlxOU1SSlVNNlg1eTJZVnBjYjdiTXBKVFlnR3huUnBpYV9TSjFlQ1gzLTNuTmRkUdIB4gFBVV95cUxNUkFFYk5ONnhIWk1LcVRmRW9WSWpzUjNDSlNmbW9SS3d3cXdBdzMtVUdPNW92ZWJvM1A1NWVKYW9LQmJZUU5VRGM0WlV5Sm9ySjh4VUxlMjBONVFZMFAwRHZBeGJqajNEa1lrLTdBNjV0d0x2dFJ0a0dwYjdIUGZaVFRjSkZ0Vi1oN0UxZ0t3aXF4RTJZeEFWTFgzQnFMblY4ZUtZNG5wckxCQlhYTjJERDYzMS1pcXBOTW9Da000ODZQN015Y2lram45Q1lUWnJ1cUJtTHc0RmFKay1HbnpuY09R?oc=5"
+  ]
+ },
+ "X2L9": {
+  "avisos": [
+   "posible rumor ('negocia' en la fuente)"
+  ],
+  "bajada": "El entrenador concretó su retorno a la máxima categoría del fútbol nacional para encarar un nuevo desafío.",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "enviado": "2026-12-13T00:20:17+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#PaquiMeneghini",
+   "#FutbolChileno",
+   "#PrimeraDivision",
+   "#MercadoDePases"
+  ],
+  "medios": [
+   "La Cuarta",
+   "ADN Radio",
+   "AS Chile",
+   "Bolavip Chile",
+   "La Tercera"
+  ],
+  "paleta": "acida",
+  "reemplaza": "WZ4U",
   "texto": "Movimiento confirmado en los bancos criollos. Francisco Meneghini sella su regreso a la división de honor chilena tras ser ratificado como director técnico en un elenco de Primera.\n\nEl estratega ya tiene todo listo para continuar su trayectoria en el medio local tras confirmarse su incorporación.",
   "titular": "Paqui Meneghini es confirmado en club de Primera",
   "urls": [
