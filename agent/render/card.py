@@ -12,7 +12,7 @@ from datetime import datetime
 from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
 
 from agent.render.palettes import ESTILOS, Estilo
 from agent.util import normalizar
@@ -141,6 +141,32 @@ def _cinta(e: Estilo, angulo: float = -3.0) -> Image.Image:
     return img.rotate(angulo, resample=Image.BICUBIC, expand=True)
 
 
+# --- foto (Wikimedia Commons, siempre estilizada) ---------------------------------------
+FOTO_ANCHO, FOTO_ALTO, FOTO_Y = 470, 500, 128
+
+
+def foto_estilizada(foto: Image.Image, e: Estilo) -> Image.Image:
+    """Duotono con los colores del estilo, marco y leve giro: nunca la foto tal cual."""
+    recorte = ImageOps.fit(foto.convert("RGB"), (FOTO_ANCHO, FOTO_ALTO), Image.LANCZOS)
+    gris = ImageOps.autocontrast(ImageOps.grayscale(recorte), cutoff=1)
+    duo = ImageOps.colorize(gris, black=e.foto_oscuro, white=e.foto_claro).convert("RGBA")
+    # trama de semitono suave sobre las sombras (look impreso)
+    trama = Image.new("RGBA", duo.size, (0, 0, 0, 0))
+    dt = ImageDraw.Draw(trama)
+    oscuro = _rgba(e.foto_oscuro)[:3]
+    for y in range(0, FOTO_ALTO, 9):
+        for x in range((y // 9 % 2) * 4, FOTO_ANCHO, 9):
+            nivel = 1 - gris.getpixel((min(x, FOTO_ANCHO - 1), min(y, FOTO_ALTO - 1))) / 255
+            r = 3.2 * nivel
+            if r > 0.6:
+                dt.ellipse([x - r, y - r, x + r, y + r], fill=(*oscuro, 70))
+    duo = Image.alpha_composite(duo, trama)
+    borde = 10
+    marco = Image.new("RGBA", (FOTO_ANCHO + 2 * borde, FOTO_ALTO + 2 * borde), _rgba(e.marco))
+    marco.paste(duo, (borde, borde))
+    return marco.rotate(3, resample=Image.BICUBIC, expand=True)
+
+
 # --- titular -----------------------------------------------------------------------------
 def _envolver(palabras: list[str], fuente, ancho_max: int, draw) -> list[list[str]]:
     lineas: list[list[str]] = []
@@ -240,6 +266,7 @@ def generar_tarjeta(
     destino: Path,
     destacar: list[str] | None = None,
     es_rumor: bool = False,
+    foto: Image.Image | None = None,
 ) -> Path:
     e = ESTILOS[clave_estilo]
     img = Image.new("RGBA", (ANCHO, ALTO), _rgba(e.fondo))
@@ -250,15 +277,18 @@ def generar_tarjeta(
     palabras = titular.upper().split()
     marcadas = destacadas(palabras, destacar or [])
     f_baj = _fuente("texto", 38, peso=500)
-    lineas_baj = _envolver_texto(bajada, f_baj, util - 40, d)[:4]
+    # con foto, el titular baja y tiene menos líneas
+    max_baj, y_tit, max_lineas, tam_max = (
+        (3, FOTO_Y + FOTO_ALTO + 50, 4, 130) if foto else (4, 330, 5, 160)
+    )
+    lineas_baj = _envolver_texto(bajada, f_baj, util - 40, d)[:max_baj]
     alto_baj = len(lineas_baj) * 50
-    y_tit = 330
     limite = 1110
-    for tam in range(160, 79, -6):
+    for tam in range(tam_max, 71, -6):
         f_tit = _fuente("titular", tam)
         n = len(_envolver(palabras, f_tit, util, d))
         alto_tit = n * int(tam * INTERLINEA)
-        if n <= 5 and y_tit + alto_tit + 40 + alto_baj <= limite:
+        if n <= max_lineas and y_tit + alto_tit + 40 + alto_baj <= limite:
             break
     y_fin_tit = y_tit + alto_tit
 
@@ -278,8 +308,14 @@ def generar_tarjeta(
             stroke_width=4,
             stroke_fill=_rgba(e.fondo_palabra),
         )
-    _semitono(capa, (640, 0, ANCHO, 380), e.semitono, "arriba-der")
+    if foto:
+        _semitono(capa, (0, 270, 560, FOTO_Y + FOTO_ALTO + 20), e.semitono, "abajo-izq")
+    else:
+        _semitono(capa, (640, 0, ANCHO, 380), e.semitono, "arriba-der")
     img = Image.alpha_composite(img, capa)
+    if foto:
+        pieza = foto_estilizada(foto, e)
+        img.alpha_composite(pieza, (ANCHO - MARGEN - pieza.width + 18, FOTO_Y - 14))
     d = ImageDraw.Draw(img)
 
     # 3. Cabecera: marca + fecha

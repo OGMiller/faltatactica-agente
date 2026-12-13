@@ -25,6 +25,10 @@ class Estilo:
     panel: str | None = None  # bloque inferior de otro color (estilo "bloque")
     grano: float = 0.10
     contorno_alterno: bool = False  # líneas del titular alternando relleno y contorno
+    # Foto (Wikimedia Commons, regla 6): duotono de sombra a luz y color del marco
+    foto_oscuro: str = "#111111"
+    foto_claro: str = "#EFEBE2"
+    marco: str = "#111111"
 
 
 ESTILOS = {
@@ -42,6 +46,9 @@ ESTILOS = {
         fondo_palabra="#11111118",
         semitono="#11111130",
         grano=0.16,
+        foto_oscuro="#141414",
+        foto_claro="#F2EEE4",
+        marco="#111111",
     ),
     "bloque": Estilo(
         nombre="Bloque",
@@ -58,6 +65,9 @@ ESTILOS = {
         semitono="#FFFFFF38",
         panel="#0E0E10",
         grano=0.10,
+        foto_oscuro="#0E0E10",
+        foto_claro="#FFE14D",
+        marco="#FFFFFF",
     ),
     "acida": Estilo(
         nombre="Ácida",
@@ -74,6 +84,9 @@ ESTILOS = {
         semitono="#C8FF2E50",
         grano=0.12,
         contorno_alterno=True,
+        foto_oscuro="#0B0B0C",
+        foto_claro="#C8FF2E",
+        marco="#C8FF2E",
     ),
 }
 

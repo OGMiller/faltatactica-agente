@@ -9,6 +9,7 @@ from datetime import UTC, datetime, timedelta
 from agent.config import Config
 from agent.datos import Datos, dato_de_respaldo, recolectar, validar_dato
 from agent.filter import agrupar, cargar_palabras, motivo_descarte, seleccionar, ya_cubierto
+from agent.fotos import Foto, Wikimedia, buscar_foto
 from agent.horario import hora_chile, turno_actual
 from agent.llm import CadenaLLM, SinProveedores, crear_cadena
 from agent.modelos import Borrador, Grupo
@@ -58,21 +59,36 @@ class FalsoLLM(CadenaLLM):
         }
 
 
-def componer_pie(texto: str, medios: list[str], hashtags: list[str], dato: str = "") -> str:
-    """Pie de foto tal como se publicaría: texto, "El dato", fuente (regla 5) y hashtags."""
+def componer_pie(
+    texto: str, medios: list[str], hashtags: list[str], dato: str = "", credito: str = ""
+) -> str:
+    """Pie de foto tal como se publicaría: texto, "El dato", fuente (regla 5), crédito de la
+    foto (regla 6) y hashtags."""
     partes = [texto.strip()]
     if dato:
         partes.append(f"📊 El dato\n{dato.strip()}")
-    partes.append(f"📰 Fuente: {', '.join(medios[:3])}")
+    fuentes = f"📰 Fuente: {', '.join(medios[:3])}"
+    partes.append(f"{fuentes}\n{credito}" if credito else fuentes)
     if hashtags:
         partes.append(" ".join(hashtags))
     return "\n\n".join(partes)
 
 
+def aviso_foto(foto: Foto | None) -> list[str]:
+    if not foto:
+        return []
+    return [
+        "",
+        f"📷 Foto de {foto.persona} (wikidata.org/wiki/{foto.qid}): revisa que sea la persona "
+        "correcta; si no, NO <id> foto mala",
+    ]
+
+
 def componer_encabezado(
-    id_: str, b: Borrador, clave_paleta: str, res: Resultado, minutos: int
+    id_: str, b: Borrador, clave_paleta: str, res: Resultado, minutos: int, foto: Foto | None = None
 ) -> str:
     lineas = [f"📝 BORRADOR {id_} · estilo {PALETAS[clave_paleta].nombre}", "", b.titular]
+    lineas += aviso_foto(foto)
     if res.avisos:
         lineas += ["", "⚠️ " + "\n⚠️ ".join(res.avisos)]
     lineas += ["", f"Responde OK {id_} o NO {id_} <motivo> (plazo {minutos // 60} h)"]
@@ -182,9 +198,16 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
     # 4b. "El dato": cifras reales (football-data o ESPN), redactadas en una sola llamada
     agregar_datos(llm, estado, Datos(fd, espn), aprobados)
 
-    # 5. Tarjeta y 6. envío a Telegram
+    # 5. Tarjeta (con foto de Wikimedia Commons si cumple la regla 6) y 6. envío a Telegram
+    wiki = Wikimedia() if cfg.fotos else None
     ahora_cl = hora_chile()
     for b, g, res, cifras in aprobados.values():
+        foto = buscar_foto(
+            wiki,
+            b.contexto.get("jugadores", []),
+            b.contexto.get("equipos", []),
+            b.tema_sensible,
+        )
         id_ = id_corto(set(estado.borradores))
         clave = paleta_para(len(estado.borradores))
         ruta = generar_tarjeta(
@@ -196,9 +219,11 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             cfg.dir_salida / f"{id_}.jpg",
             destacar=b.destacar,
             es_rumor=b.es_rumor,
+            foto=foto.imagen if foto else None,
         )
-        pie = componer_pie(b.texto, g.medios, b.hashtags, b.dato)
-        encabezado = componer_encabezado(id_, b, clave, res, cfg.minutos_aprobacion)
+        credito = foto.credito() if foto else ""
+        pie = componer_pie(b.texto, g.medios, b.hashtags, b.dato, credito)
+        encabezado = componer_encabezado(id_, b, clave, res, cfg.minutos_aprobacion, foto)
         enlaces = "\n".join(f"• {n.medio}: {n.url}" for n in g.noticias[:4])
         if tg:
             tg.enviar_borrador(ruta, encabezado, f"{pie}\n\n———\nFuentes:\n{enlaces}")
@@ -218,6 +243,7 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             "categoria": b.categoria,
             "es_rumor": b.es_rumor,
             "contexto": b.contexto,
+            "foto": foto.a_dict() if foto else None,
             "paleta": clave,
             "avisos": res.avisos,
             "medios": g.medios,

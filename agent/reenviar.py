@@ -15,8 +15,9 @@ import sys
 from datetime import UTC, datetime, timedelta
 
 from agent import config
+from agent.fotos import Wikimedia, foto_por_qid
 from agent.horario import hora_chile
-from agent.pipeline import componer_pie
+from agent.pipeline import aviso_foto, componer_pie
 from agent.render.card import generar_tarjeta
 from agent.render.palettes import PALETAS, paleta_para
 from agent.state import Estado, ahora_iso, desde_iso
@@ -47,12 +48,13 @@ def elegir(estado: Estado, pedidos: list[str], horas: int = 24) -> list[str]:
     return ids
 
 
-def encabezado(nuevo: str, original: str, b: dict, clave: str, minutos: int) -> str:
+def encabezado(nuevo: str, original: str, b: dict, clave: str, minutos: int, foto=None) -> str:
     lineas = [
         f"📝 BORRADOR {nuevo} · estilo {PALETAS[clave].nombre}",
         f"(reenvío de {original} con el diseño nuevo)",
         "",
         b["titular"],
+        *aviso_foto(foto),
     ]
     if b.get("avisos"):
         lineas += ["", "⚠️ " + "\n⚠️ ".join(b["avisos"])]
@@ -62,8 +64,15 @@ def encabezado(nuevo: str, original: str, b: dict, clave: str, minutos: int) -> 
 
 def reenviar(cfg, estado: Estado, tg: Telegram | None, ids: list[str]) -> list[str]:
     nuevos = []
+    wiki = Wikimedia() if getattr(cfg, "fotos", False) else None
     for original in ids:
         b = estado.borradores[original]
+        datos_foto = b.get("foto") or {}
+        foto = (
+            foto_por_qid(wiki, datos_foto["qid"], datos_foto.get("persona", ""))
+            if wiki and datos_foto.get("qid")
+            else None
+        )
         nuevo = id_corto(set(estado.borradores))
         clave = paleta_para(len(estado.borradores))
         ruta = generar_tarjeta(
@@ -75,13 +84,20 @@ def reenviar(cfg, estado: Estado, tg: Telegram | None, ids: list[str]) -> list[s
             cfg.dir_salida / f"{nuevo}.jpg",
             destacar=b.get("destacar") or [],
             es_rumor=b.get("es_rumor", "rumor" in b.get("avisos", [])),
+            foto=foto.imagen if foto else None,
         )
         enlaces = "\n".join(f"• {u}" for u in b.get("urls", [])[:4])
-        pie = componer_pie(b["texto"], b["medios"], b.get("hashtags", []), b.get("dato", ""))
+        pie = componer_pie(
+            b["texto"],
+            b["medios"],
+            b.get("hashtags", []),
+            b.get("dato", ""),
+            foto.credito() if foto else "",
+        )
         if tg:
             tg.enviar_borrador(
                 ruta,
-                encabezado(nuevo, original, b, clave, cfg.minutos_aprobacion),
+                encabezado(nuevo, original, b, clave, cfg.minutos_aprobacion, foto),
                 f"{pie}\n\n———\nFuentes:\n{enlaces}",
             )
         else:
@@ -92,6 +108,7 @@ def reenviar(cfg, estado: Estado, tg: Telegram | None, ids: list[str]) -> list[s
             "estado": "enviado",
             "paleta": clave,
             "reemplaza": original,
+            "foto": foto.a_dict() if foto else None,
         }
         estado.borradores[original]["estado"] = "reemplazado"
         nuevos.append(nuevo)

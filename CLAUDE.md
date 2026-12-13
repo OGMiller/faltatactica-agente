@@ -57,7 +57,7 @@ En los workflows se leen como `${{ vars.PUBLISH_MODE }}` y `${{ vars.PAUSE }}` (
 2. **Filtrar (sin IA):** deduplicación (hash de URL + similitud de títulos), palabras clave, descartar lo ya procesado (`state/`).
 3. **Redactar:** Gemini (principal) → Groq (respaldo). Agrupa varias noticias por llamada. Presupuesto: 20–40 llamadas/día.
 4. **Validar:** reglas editoriales (sección 7) + segunda pasada LLM que compara el texto generado con la fuente y rechaza datos inventados. Cifras de partidos se contrastan con football-data.org.
-5. **Diseñar tarjeta:** Python + Pillow, plantilla propia 1080×1350, **JPEG ≤ 8 MB**, sin fotos ajenas ni escudos.
+5. **Diseñar tarjeta:** Python + Pillow, plantilla propia 1080×1350, **JPEG ≤ 8 MB**, sin fotos ajenas ni escudos (salvo la excepción de Wikimedia Commons de la regla 6).
 6. **Aprobar (fases 1–2):** envío a Telegram con un ID corto. Matías responde `OK <id>` o `NO <id>`. La corrida siguiente lee las respuestas con `getUpdates` (sin servidor, sin webhook). Sin respuesta en 2 h → se descarta.
 7. **Publicar (fases 2–3):** Instagram API (ver sección 6). Máximo 6 posts/día + 1 carrusel resumen.
 8. **Registrar:** historial de noticias vistas, descartadas (con motivo) y publicadas.
@@ -83,7 +83,14 @@ Hosting de imágenes: **GitHub Pages** (rama `gh-pages`), URL pública directa a
 3. **Cifras:** marcadores, tablas y goleadores contrastados con football-data.org; si no cuadran, no se publica.
 4. **Doble pasada:** segunda llamada LLM que rechaza el texto si agrega datos ausentes en la fuente.
 5. **Redacción propia** citando la fuente en el pie. Nunca copiar párrafos ni titulares textuales (Ley 17.336, art. 71 B: solo fragmentos breves con fuente y autor).
-6. **Imágenes:** solo plantillas propias. Prohibido: fotos de agencias/medios, escudos oficiales, imágenes realistas generadas con IA.
+6. **Imágenes:** plantillas propias. Prohibido: fotos de agencias/medios, escudos oficiales como elemento gráfico, imágenes realistas generadas con IA.
+   **Excepción (decisión de Matías, 13-dic-2026): fotos con licencia libre de Wikimedia Commons**, solo si cumplen las 5 condiciones:
+   1. Es la foto principal (P18) en Wikidata de la persona correcta: humano, futbolista o entrenador, nombre exacto y un solo candidato (si hay dudas, sin foto).
+   2. Licencia de la lista blanca: dominio público, CC0, CC BY o CC BY-SA (nunca NC ni ND).
+   3. Crédito en el pie de foto: autor, licencia, "vía Wikimedia Commons (editada)".
+   4. Siempre estilizada con el diseño de la tarjeta (recorte al rostro y duotono), nunca la foto tal cual.
+   5. Nunca en temas sensibles (lesiones graves, muertes, violencia, apuestas, política).
+   Interruptor: variable `FOTOS=false` las apaga. Escudos o publicidad que aparezcan de forma incidental en la camiseta se aceptan en uso informativo; con auspiciadores, revisar derechos de imagen.
 7. **Etiqueta IA:** las tarjetas no son realistas, no requieren etiqueta. Bio sin declaración por ahora (decisión de Matías).
 8. **Temas vetados** (siempre a Telegram, nunca automático): lesiones graves, muertes, violencia, apuestas, política.
 

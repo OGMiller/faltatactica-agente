@@ -32,6 +32,7 @@ class Config:
     max_borradores_por_corrida: int = 3
     presupuesto_llm_diario: int = 40
     minutos_aprobacion: int = 120
+    fotos: bool = True  # fotos de Wikimedia Commons (regla 6); FOTOS=false las apaga
 
     @property
     def dir_estado(self) -> Path:
@@ -78,6 +79,7 @@ def cargar(dry_run: bool = False, raiz: Path | None = None) -> Config:
         groq_model=_env("GROQ_MODEL", "llama-3.3-70b-versatile"),
         local_llm_url=_env("LOCAL_LLM_URL"),
         local_llm_model=_env("LOCAL_LLM_MODEL", "qwen3:4b-instruct-2507-q4_K_M"),
+        fotos=_env("FOTOS", "true").lower() not in ("false", "0", "no"),
     )
     registrar_secretos(
         [

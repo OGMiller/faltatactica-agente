@@ -295,3 +295,21 @@ def test_confirmacion_exige_medio_curado():
     assert not Grupo([a, b]).confirmada  # dos medios, ninguno de la lista
     b.curada = True
     assert Grupo([a, b]).confirmada
+
+
+def test_tarjeta_con_foto(tmp_path):
+    from PIL import Image
+
+    foto = Image.new("RGB", (600, 700), "#777777")
+    for clave in PALETAS:
+        ruta = generar_tarjeta(
+            "Vidal renueva con el Cacique hasta 2027",
+            "Bajada de prueba.",
+            "MERCADO",
+            datetime(2026, 12, 13),
+            clave,
+            tmp_path / f"{clave}.jpg",
+            foto=foto,
+        )
+        with Image.open(ruta) as img:
+            assert img.size == (1080, 1350)

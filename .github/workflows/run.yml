@@ -52,6 +52,8 @@ jobs:
         env:
           PUBLISH_MODE: ${{ vars.PUBLISH_MODE }}
           PAUSE: ${{ vars.PAUSE }}
+          # Fotos de Wikimedia Commons (regla 6): crear la variable FOTOS=false para apagarlas
+          FOTOS: ${{ vars.FOTOS }}
           # Opcionales: fijan el modelo (si no existen, se usan los valores por defecto)
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
