@@ -229,3 +229,35 @@ def test_destacadas_y_respaldo():
     assert destacadas(palabras, ["golea"]) == {1}
     assert destacadas(palabras, ["Málaga"]) == {3}
     assert destacadas(palabras, []) == {0}  # sin indicación: la más larga
+
+
+# --- reenvío ---
+def test_reenviar_desde_estado(tmp_path):
+    from types import SimpleNamespace
+
+    from agent.reenviar import elegir, reenviar
+    from agent.state import ahora_iso
+
+    e = Estado.cargar(tmp_path)
+    base = {
+        "titular": "Barcelona golea al Málaga",
+        "bajada": "Seis a cero.",
+        "texto": "Texto.",
+        "hashtags": ["#Barca"],
+        "categoria": "EUROPA",
+        "avisos": [],
+        "medios": ["AS"],
+        "urls": ["https://as.com/x"],
+        "enviado": ahora_iso(),
+    }
+    e.borradores = {
+        "AAAA": {**base, "estado": "expirado"},
+        "BBBB": {**base, "estado": "aprobado"},
+    }
+    assert elegir(e, ["todos"]) == ["AAAA"]
+    assert elegir(e, ["aaaa", "ZZZZ", "x;rm"]) == ["AAAA"]
+    cfg = SimpleNamespace(dir_salida=tmp_path / "salida", minutos_aprobacion=120)
+    nuevos = reenviar(cfg, e, None, ["AAAA"])
+    assert len(nuevos) == 1 and e.borradores["AAAA"]["estado"] == "reemplazado"
+    assert e.borradores[nuevos[0]]["reemplaza"] == "AAAA"
+    assert (tmp_path / "salida" / f"{nuevos[0]}.jpg").exists()

@@ -15,6 +15,10 @@ on:
         description: "Correr aunque el turno ya haya corrido o esté fuera de horario"
         type: boolean
         default: true
+      reenviar:
+        description: "Solo reenviar borradores con el diseño actual: IDs separados por espacio, o 'todos'"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -52,8 +56,13 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          # El texto del usuario va por variable de entorno (nunca interpolado en el script)
+          REENVIAR: ${{ inputs.reenviar }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.forzar }}" = "true" ]; then
+          if [ -n "$REENVIAR" ]; then
+            read -ra IDS <<< "$REENVIAR"
+            python -m agent.reenviar "${IDS[@]}"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.forzar }}" = "true" ]; then
             python -m agent --forzar
           else
             python -m agent
