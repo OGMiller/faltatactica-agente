@@ -1,18 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#championship",
-  "#deporteslaserena",
-  "#felipegutierrez",
-  "#copasudamericana",
-  "#colocolo",
-  "#udechile",
-  "#copachile",
-  "#superclasico",
-  "#chelsea",
-  "#manchestercity",
-  "#colepalmer",
-  "#lucaspratto",
   "#coquimbounido",
   "#cordova",
   "#pellegrini",
@@ -50,12 +38,24 @@
   "#uruguay",
   "#sebastianmiranda",
   "#premierleague",
-  "#mateta"
+  "#mateta",
+  "#laliga",
+  "#realmadrid",
+  "#realsociedad",
+  "#osasuna",
+  "#getafe",
+  "#harrykane",
+  "#inglaterra",
+  "#bbc",
+  "#balondeoro",
+  "#milad",
+  "#anfp",
+  "#copalibertadores"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 14
+  "2026-12-13": 17
  },
- "telegram_offset": 568294922,
+ "telegram_offset": 568294925,
  "ultimo_turno": "2026-12-13T18"
 }

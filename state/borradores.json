@@ -215,6 +215,45 @@
    "https://www.skysports.com/football/hibernian-vs-rangers/report/578395"
   ]
  },
+ "BBD3": {
+  "avisos": [],
+  "bajada": "La Liga EA Sports tuvo una contundente victoria de Real Madrid sobre Osasuna y un sólido triunfo de Real Sociedad ante Getafe.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "PD",
+   "equipos": [
+    "Real Madrid",
+    "Real Sociedad"
+   ],
+   "jugadores": []
+  },
+  "dato": "El Real Madrid sigue 2° a 8 puntos del líder, Barça. Además, tiene la mejor defensa de LaLiga con 14 goles en contra. 🧱",
+  "destacar": [
+   "Real Madrid"
+  ],
+  "enviado": "2026-12-13T22:19:29+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "hashtags": [
+   "#LaLiga",
+   "#RealMadrid",
+   "#RealSociedad",
+   "#Osasuna",
+   "#Getafe"
+  ],
+  "medios": [
+   "AS",
+   "Mundo Deportivo"
+  ],
+  "paleta": "acida",
+  "texto": "En España, Real Madrid consiguió una aplastante victoria tras imponerse con claridad por 5-0 frente a Osasuna.\n\nPor su parte, en otro de los compromisos de La Liga EA Sports, Real Sociedad logró festejar luego de superar por 2-0 a Getafe.",
+  "titular": "Real Madrid goleó y Real Sociedad sumó de a tres",
+  "urls": [
+   "https://as.com/futbol/primera/real-madrid-osasuna-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+   "https://www.mundodeportivo.com/futbol/laliga/20261213/1004260769/real-sociedad-getafe-directo-sigue-partido-laliga-ea-sports-vivo.html"
+  ]
+ },
  "C2UE": {
   "avisos": [
    "posible rumor ('podria' en la fuente)"
@@ -281,6 +320,41 @@
   "titular": "Históricos de Colo Colo y la U claman por una final en paz",
   "urls": [
    "https://www.latercera.com/el-deportivo/noticia/el-urgente-llamado-a-la-paz-de-la-historia-simbolos-de-colo-colo-y-la-u-piden-una-final-sin-violencia-en-las-gradas/"
+  ]
+ },
+ "EHD9": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según ADN Radio, el presidente saliente de la ANFP defendió los planes de Córdova y abordó la programación del juego por Chile 4.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "LIB",
+   "equipos": [],
+   "jugadores": []
+  },
+  "dato": "",
+  "destacar": [
+   "Milad respaldó"
+  ],
+  "enviado": "2026-12-13T22:19:32+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "hashtags": [
+   "#Milad",
+   "#ANFP",
+   "#CopaLibertadores"
+  ],
+  "medios": [
+   "ADN Radio"
+  ],
+  "paleta": "bloque",
+  "texto": "Según informó ADN Radio, el presidente saliente de la ANFP, Milad, respaldó la gira que realiza Córdova y su encuentro con Pellegrini, afirmando que todo se encuentra dentro de la planificación establecida.\n\nEn la misma línea, el directivo entregó explicaciones sobre las razones de la demora para fijar el compromiso relativo al cupo Chile 4 de la Copa Libertadores.",
+  "titular": "Milad respaldó la gira de Córdova y su cita con Pellegrini",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/13/esta-dentro-de-la-planificacion-que-tenemos-milad-defiende-la-gira-de-cordova-y-su-reunion-con-pellegrini/"
   ]
  },
  "FCQQ": {
@@ -412,7 +486,7 @@
    "dos asistencias"
   ],
   "enviado": "2026-12-13T22:03:41+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#DarioOsorio",
    "#CrystalPalace",
@@ -425,6 +499,7 @@
    "La Tercera"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-13T22:18:06+00:00",
   "texto": "Gran actuación de Darío Osorio en la Premier League. El atacante nacional cumplió su quinta titularidad con el Crystal Palace y se transformó en pieza clave de la victoria frente al Manchester United en Selhurst Park.\n\nEl chileno se matriculó con dos asistencias para los festejos de Jean-Philippe Mateta. En la primera acción metió un pase rasante al área y luego aprovechó un descuido de Ayden Heaven para habilitar nuevamente al atacante galo, amargando al elenco de Mauricio Pochettino en la fecha 15.",
   "titular": "Darío Osorio brilló con dos asistencias ante el Manchester United",
   "urls": [
@@ -526,6 +601,45 @@
    "https://www.latercera.com/el-deportivo/noticia/no-se-le-dio-a-vicente-pizarro-river-vence-a-rosario-central-en-penales-y-es-el-campeon-del-clausura-argentino/",
    "https://www.adnradio.cl/2026/12/12/vicente-pizarro-y-rosario-central-pierden-agonicamente-el-titulo-del-futbol-argentino-ante-river-plate/",
    "https://www.latercera.com/el-deportivo/noticia/en-vivo-rosario-central-de-vicente-pizarro-se-enfrenta-a-river-plate-en-la-final-del-futbol-argentino/"
+  ]
+ },
+ "SUH5": {
+  "avisos": [],
+  "bajada": "El capitán de Inglaterra ganó la distinción de la BBC tras un 2026 donde rompió récords y se quedó con el Balón de Oro.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "WC",
+   "equipos": [],
+   "jugadores": [
+    "Harry Kane",
+    "Peter Shilton"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Harry Kane"
+  ],
+  "enviado": "2026-12-13T22:19:30+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "hashtags": [
+   "#HarryKane",
+   "#Inglaterra",
+   "#BBC",
+   "#BalondeOro"
+  ],
+  "medios": [
+   "BBC Sport",
+   "The Guardian"
+  ],
+  "paleta": "zine",
+  "texto": "Harry Kane sumó un nuevo galardón a su carrera. El capitán de Inglaterra fue coronado como la Personalidad Deportiva del Año 2026 por la BBC, además de recibir el reconocimiento a Futbolista Masculino del Año, superando a la velocista Amy Hunt y a Matt Weston.\n\nCon 33 años, es el primer jugador masculino de fútbol en conseguir este premio desde 2009. El delantero coronó un período en el que llevó a su elenco a semifinales de la Copa del Mundo, superó el registro de 125 duelos internacionales de Peter Shilton y conquistó el Balón de Oro de la FIFA.",
+  "titular": "Harry Kane fue elegido Personalidad Deportiva del Año",
+  "urls": [
+   "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty"
   ]
  },
  "U47K": {
@@ -696,7 +810,7 @@
    "anunció nómina"
   ],
   "enviado": "2026-12-13T22:03:43+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#LaRojaSub20",
    "#LaRoja",
@@ -708,6 +822,7 @@
    "lahoradekingkong.cl"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-13T22:18:06+00:00",
   "texto": "La Roja Sub 20 confirmó a sus citados para disputar dos compromisos amistosos de preparación ante Uruguay en la ciudad de Montevideo, duelos que se jugarán a puertas cerradas.\n\nLa convocatoria anunciada por el director técnico Sebastián Miranda presentó diversas novedades, entre ellas que no figuran jugadores de la U en el listado, sumado a la ausencia de Gedeón Díaz para esta expedición internacional.",
   "titular": "La Roja Sub 20 anunció nómina para amistosos frente a Uruguay",
   "urls": [
@@ -791,7 +906,7 @@
    "venció 2-1"
   ],
   "enviado": "2026-12-13T22:03:46+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#PremierLeague",
    "#Mateta"
@@ -801,6 +916,7 @@
    "Sky Sports"
   ],
   "paleta": "bloque",
+  "respuesta": "2026-12-13T22:18:06+00:00",
   "texto": "Duro tropiezo para el Manchester United en la Premier League. El elenco forastero cayó por 2-1 frente al colista Crystal Palace y continúa estancado en la zona de descenso del certamen inglés.\n\nJean-Philippe Mateta fue el protagonista excluyente de la jornada al anotar los dos tantos del conjunto vencedor. Tras el pitazo final, ambos equipos quedaron igualados con el mismo puntaje en la parte baja de la tabla.",
   "titular": "Crystal Palace venció 2-1 a Manchester United por la Premier League",
   "urls": [
