@@ -1,17 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#malaga",
-  "#riverplate",
-  "#rosariocentral",
-  "#vicentepizarro",
-  "#futbolargentino",
-  "#marceloallende",
-  "#mamelodisundowns",
-  "#palmeiras",
-  "#intercontinental",
-  "#liverpool",
-  "#leedsunited",
   "#premierleague",
   "#anfield",
   "#everton",
@@ -50,12 +39,23 @@
   "#rangersfc",
   "#hibernian",
   "#scottishleaguecup",
-  "#futbolinternacional"
+  "#futbolinternacional",
+  "#astonvilla",
+  "#nicolasjackson",
+  "#coventrycity",
+  "#sanluis",
+  "#antofagasta",
+  "#liguillaascenso",
+  "#ascensoclinicasachs",
+  "#italiasub17",
+  "#españasub17",
+  "#mundialsub17",
+  "#azzurrini"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 10
+  "2026-12-13": 12
  },
  "telegram_offset": 568294909,
- "ultimo_turno": "2026-12-13T14"
+ "ultimo_turno": "2026-12-13T16"
 }
