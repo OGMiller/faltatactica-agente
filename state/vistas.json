@@ -53,6 +53,12 @@
   "t": "A los 83 años falleció Jorge González Evans, tecladista original de Los Ángeles Negros",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "02b16df85e720a45": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Partidos de hoy en TV: fútbol del sábado 12 de diciembre y dónde verlos",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "02c1d3d4b063be2d": {
   "estado": "candidata",
   "motivo": "",
@@ -66,8 +72,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "02daf15e3edf1b5c": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador QYMX",
   "t": "Liverpool frustrated by Leeds in goalless draw at Anfield",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -113,6 +119,12 @@
   "t": "James Cameron firma un acuerdo con Skydance para desarrollar nuevas películas más allá de Avatar",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "04ca4ce71aa83323": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "La Natividad La Dolfina conquistó su tercera Triple Corona tras vencer 20-8 a La Zeta Kazak en el Abierto Argentino de Polo",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "04f3f9faaf24b02c": {
   "estado": "candidata",
   "motivo": "",
@@ -132,8 +144,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "06a5c18fd520ed50": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador R7XJ",
   "t": "Rosario Central vs. River Plate: horario y cómo ver en Chile a Vicente Pizarro por la final del Torneo Clausura de Argentina",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -173,6 +185,12 @@
   "t": "“Es como una luna de miel”: Mónica Godoy reveló dinámica de su amor a distancia con buenmozo español",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "0a2b1830605f5d85": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Con Humberto Suazo a las puertas del ascenso: el camino de los “dorados” que se pusieron el buzo de entrenador",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "0a699f7d5de77883": {
   "estado": "candidata",
   "motivo": "",
@@ -190,6 +208,12 @@
   "motivo": "no es de fútbol",
   "t": "Dentista en shock tras enigmático ataque de delincuente armado: “¿Te acuerdas de mí? Te conozco, fui mormón” y “alguien me mandó”",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "0b007613efb26735": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Las otras finales en la agenda de River Plate tras ganar el Torneo Clausura y los posibles Superclásicos que asoman en el horizonte",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "0bf72714ef4a77b4": {
   "estado": "candidata",
@@ -287,6 +311,12 @@
   "t": "Brereton rompe tres semanas sin gol y el Sheffield United deja atrás los empates",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "1390bb6b59427681": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Angélica Sepúlveda sigue con su teleserie turca tras ruptura con su galán: “Me quedé con mil preguntas”",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "13e635278575f996": {
   "estado": "candidata",
   "motivo": "",
@@ -310,6 +340,12 @@
   "motivo": "",
   "t": "Vicente Pizarro puede ser campeón: así se puede ver en Chile la final Rosario Central vs. River Plate",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "15efa0b84eeb7501": {
+  "estado": "procesada",
+  "motivo": "borrador Y5LM",
+  "t": "Muerte súbita en Doha: Marcelo Allende, el asistidor de Sundowns, va por el PSG",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "163f583107c32a9f": {
   "estado": "candidata",
@@ -473,6 +509,12 @@
   "t": "Gabriel Jesus: \"No es que no juegue porque sea malo, sino porque Raphinha está muy bien\"",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "1f1c8bf41ed3bc95": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Es cientista política y ganó una medalla para Chile en los Juegos Suramericanos 2026: “Tengo hambre de lograr mucho más”",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "1f7e8693bdba21c3": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -534,8 +576,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "23746a0972c38fa2": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "El mensaje de “Paqui” Meneghini tras asumir la banca de Palestino: lanzó una promesa para el 2027",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -587,17 +629,35 @@
   "t": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "260531c90cb9d043": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Rostros de presente y futuro: la savia nueva que deja la Liga de Primera 2026",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "26a15a96662a6e1d": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
   "t": "Actriz porno Gatita Veve lapida a Gran Hermano por posible ingreso de su expareja: “Es un psicópata narcisista”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "26dfb5f48d9b1488": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "River Plate jugará la Copa Libertadores 2027: se definieron los 7 clubes argentinos clasificados al torneo internacional",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "270b3e87f094196f": {
   "estado": "candidata",
   "motivo": "",
   "t": "Pedro Porro: “Me gustaría volver a España”",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "2759e2fe8af48c49": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "River conquista el Clausura",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "27ccd9df93affdd8": {
   "estado": "descartada",
@@ -725,6 +785,12 @@
   "t": "Imga se entrena con el grupo y apunta a la final contra Italia",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "30c13b89f35d057d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Liga de Primera 2026: Los candidatos a mejores del año",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "3239c416664f71c2": {
   "estado": "candidata",
   "motivo": "",
@@ -785,6 +851,12 @@
   "t": "La UC jugará el Chile 4 en casa, pero Everton guarda un dato de visita",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "3741f6eebdfbe4fd": {
+  "estado": "descartada",
+  "motivo": "otro deporte (golf)",
+  "t": "Drayton enjoys dream Worlds debut: 'I'm glad I chose darts instead of golf!'",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "377391a7982cd79a": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -839,6 +911,12 @@
   "t": "Con exigencias a Colo Colo y la U: el plan que convenció a Rancagua de recibir el Superclásico en la final de Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "396041d11c455613": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Las batallas que marcaron el adiós de Ricardo Acuña en Estados Unidos",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "397504c45fa42dc7": {
   "estado": "candidata",
   "motivo": "",
@@ -852,9 +930,9 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "3a2253c53498998f": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "Rosario Central - River Plate, en directo: final del Torneo Clausura, en vivo hoy",
+  "estado": "procesada",
+  "motivo": "borrador R7XJ",
+  "t": "Rosario Central 0 (2) - 0 (4) River Plate: goles, resumen y resultado",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "3a4794528a478931": {
@@ -1019,6 +1097,12 @@
   "t": "Participante de La Casa de Cristal de Gran Hermano confesó íntimo roce con futbolista de La Roja: “¿Por qué saben?”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "46e0de04febf6b72": {
+  "estado": "procesada",
+  "motivo": "borrador R7XJ",
+  "t": "No se le dio a Vicente Pizarro: River vence a Rosario Central en penales y es el campeón del Clausura argentino",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "473e8680b03bf415": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -1086,8 +1170,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "4a34c11570140d1c": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "“Fue de los puntos más altos”: Palestino oficializa a Paqui Meneghini para 2027",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1121,6 +1205,12 @@
   "t": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "4c667dba9be9e215": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Sujeto fue detenido por homicidio de adulto mayor en Purén: Cadáver fue hallado en el patio de su casa",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "4c7d46facdc8006f": {
   "estado": "candidata",
   "motivo": "",
@@ -1146,8 +1236,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "4e61d262bd67384b": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador QYMX",
   "t": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1169,6 +1259,12 @@
   "t": "Ortiz confirma una baja para la final contra la U y lanza duro descargo: “Si digo lo que pienso, puede ser que me multen”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "4fc50eae722b963b": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Coquimbo Unido pierde a 4 jugadores para la temporada 2027",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "50cd91e9991c01e2": {
   "estado": "candidata",
   "motivo": "",
@@ -1180,6 +1276,12 @@
   "motivo": "",
   "t": "Amigo de Manuel Pellegrini reacciona a palabras sobre la selección chilena: “Da esperanza”",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "538884475f31f3d6": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El modelo opuesto a España es un milagro de talento",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "5388f58bd32788b9": {
   "estado": "candidata",
@@ -1216,6 +1318,12 @@
   "motivo": "",
   "t": "Bostezos e impericia en duelo de chilenos: Sevilla del capitán Suazo no se hace daño con el Elche del suplente Cepeda",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "56b23b9c7c05830b": {
+  "estado": "procesada",
+  "motivo": "borrador R7XJ",
+  "t": "Vicente Pizarro y Rosario Central pierden agónicamente el título del fútbol argentino ante River Plate",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "56c589eb9c24d716": {
   "estado": "candidata",
@@ -1265,6 +1373,12 @@
   "t": "El Atlético confirma cuatro bajas sensibles para medirse al Valencia, y un regreso",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "59000b35e6895307": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Is Fernandez-Pardo the solution for Newcastle's striker problem?",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "590d3dcdc5cd682e": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -1277,11 +1391,23 @@
   "t": "Injustice 3: Batman y Superman volverán a enfrentarse en el videojuego que cerrará la trilogía de DC",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "598ddb3310d9f386": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Superclásico: el mejor partido posible para definir al campeón de la Copa Chile",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "59e1c07ea0b84ab3": {
   "estado": "candidata",
   "motivo": "",
   "t": "Reafirmación del Dortmund y presión para el Bayern",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "5a8f87b6b1efd642": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Alexis y los “12 o 13” que, según el nuevo DT de Montréal, pueden hacer lo mismo",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "5abe39df176e232c": {
   "estado": "descartada",
@@ -1331,6 +1457,12 @@
   "t": "El Deportivo afronta \"un partido vital\" contra el Athletic",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "5d024b5a3726dc40": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ni un partido en la banca y aun así Sergio Felipe deja Wanderers",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "5d32185cc4685d04": {
   "estado": "candidata",
   "motivo": "",
@@ -1374,8 +1506,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "5f96182ac9219c3f": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador Y5LM",
   "t": "0-0/4-5: Mamelodi sorprende a Palmeiras en los penaltis y se las verá con el PSG en la final",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -1468,6 +1600,12 @@
   "motivo": "no es de fútbol",
   "t": "“Se va a enojar este hue...”: Fernando González desclasifica hilarante anécdota con Nicolás Massú",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "678b7f0a9a4208f5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Superclásico: el mejor partido posible para definir al campeón de la Copa Chile",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "6856e0b7296995b4": {
   "estado": "candidata",
@@ -1992,8 +2130,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "8cd0ddcc8e6a110d": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador Y5LM",
   "t": "Histórico: Mamelodi Sundowns de Marcelo Allende jugará la final de la Intercontinental contra el PSG",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2020,6 +2158,12 @@
   "motivo": "no es de fútbol",
   "t": "Hombre fue asesinado a puñaladas en la cabeza en Puente Alto",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "8ec850bda0b4c333": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Fernando Aguad: “No aspiraba a ser candidato... si no es por la llamada de Abumohor, no estaría en esto”",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "8f063568926c8aa4": {
   "estado": "descartada",
@@ -2060,7 +2204,7 @@
  "90651c6d8c0496d9": {
   "estado": "candidata",
   "motivo": "",
-  "t": "La lupa sobre el gol de Rosario Cnetral que anuló el VAR por fuera de juego: el roce en un futbolista antes del cabezazo de Copetti",
+  "t": "La lupa sobre el gol de Rosario Central que anuló el VAR por fuera de juego: el roce en un futbolista antes del cabezazo de Copetti",
   "ts": "2026-12-12T23:41:00+00:00"
  },
  "90c8903f9876cd7c": {
@@ -2104,6 +2248,12 @@
   "motivo": "",
   "t": "Former France and Spurs keeper Lloris retires at 39",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "944f8d3c1eb5aa78": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Masiva convocatoria en Puerto Montt por el nuevo Pasaporte Desafío Carretera Austral",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "946cba5aadd0edb0": {
   "estado": "candidata",
@@ -2154,10 +2304,16 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "9a00098c6b5b0b88": {
+  "estado": "procesada",
+  "motivo": "borrador R7XJ",
+  "t": "River Plate venció por penales a Rosario Central y se consagró campeón del Torneo Clausura",
+  "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "9a22bc2afaa739c5": {
   "estado": "candidata",
   "motivo": "",
-  "t": "River Plate y Rosario Central empatan por la final del Torneo Clausura: anularon un gol para cada equipo",
-  "ts": "2026-12-12T23:15:56+00:00"
+  "t": "“Va a tener un precio para todo alcance”: el nuevo negocio en que incursionará Arturo Vidal",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "9b02991d6337bb93": {
   "estado": "candidata",
@@ -2303,6 +2459,12 @@
   "t": "Champions Cup: Munster hold on to win at Bristol as Sale stun Leinster in Dublin",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "a22d4c75d17df0c5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "“Tenemos 12 o 13 jugadores que pueden hacer lo mismo que él”: nuevo DT de Alexis Sánchez en la MLS enciende dudas sobre el futuro del chilen",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "a248c60292967123": {
   "estado": "procesada",
   "motivo": "borrador B6P2",
@@ -2332,6 +2494,12 @@
   "motivo": "",
   "t": "Confirman acercamiento entre Colo Colo y Bruno Barticciotto: el delantero ya se despidió de su club",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "a3c6be341cbfba8a": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Should Liverpool be concerned about a lack of goals at home?",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "a3dc83104db1ef70": {
   "estado": "descartada",
@@ -2468,7 +2636,7 @@
  "abf7047690d130e4": {
   "estado": "candidata",
   "motivo": "",
-  "t": "Rangers contacta a Emiliano Astorga y el DT sorprende con su respuesta",
+  "t": "🔴⚫ Rangers contacta a Emiliano Astorga y el DT sorprende con su respuesta",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "aca36c75671ad3dc": {
@@ -2488,6 +2656,12 @@
   "motivo": "no es de fútbol",
   "t": "Anthony Joshua se habría fracturado la mandíbula durante la pelea en la que derrotó a Tyson Fury",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "acdfa8571968c846": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "El golazo que le anularon a Thiago Almada en la final River-Rosario Central con el fuera de juego semiautomático",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "ad7a471daedede3c": {
   "estado": "candidata",
@@ -2615,6 +2789,12 @@
   "t": "El desgarrador video que expuso el extremo sufrimiento de una estrella de UFC para “cortar el peso” horas antes de su pelea",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "b471b1e860b85400": {
+  "estado": "procesada",
+  "motivo": "borrador R7XJ",
+  "t": "Los dos penales que tapó Santiago Beltrán en la definición que consagró a River Plate como campeón del Torneo Clausura",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "b4ae3562d2dd8fd2": {
   "estado": "candidata",
   "motivo": "",
@@ -2741,6 +2921,12 @@
   "t": "'A moment I'll never forget' - Greaves' emotional interview after first win at Worlds",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "bdf1276f53a99152": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Los puntajes de River Plate en la final que lo consagró campeón del Torneo Clausura",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "bea286536dc5212b": {
   "estado": "candidata",
   "motivo": "",
@@ -2814,8 +3000,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "c27a902178fd1819": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador Y5LM",
   "t": "Histórico: Mamelodi Sundowns venció por penales a Palmeiras y enfrentará a PSG en la final de la Copa Intercontinental",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -2927,6 +3113,12 @@
   "t": "Los futbolistas de Boca Juniors que deberán buscarse club luego de confirmarse la salida de Agustín Marchesín",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "ccaae80e75b52d5c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Portada MD Bizkaia-Araba de hoy domingo",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "ccb9f37018a75e53": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -2999,11 +3191,23 @@
   "t": "1-1: El Betis paga su falta de puntería ante un buen Racing",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "cf5351f2e8b8216f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Presidente de Unión Santa Fe siembra dudas con Thiago Cardozo: “No sé si lo busca U de Chile o U Católica”",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "cf8a1a1a275687aa": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
   "t": "Siete personas detenidas por emisión de más de 20 mil licencias médicas fraudulentas",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "cfc44ad6745240c5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Los 6 campeones del año en el fútbol argentino y el título que se definirá el próximo fin de semana",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "cfd1952d271983b3": {
   "estado": "descartada",
@@ -3035,6 +3239,12 @@
   "t": "Sinaka cierra el año con “CLICK”, su nuevo disco de estudio",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "d1644fb9b08e2ff5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Uno es prioridad: los dos porteros que busca la U para 2027",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "d242096f33f7445d": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -3050,7 +3260,7 @@
  "d2d242f953eafe06": {
   "estado": "candidata",
   "motivo": "",
-  "t": "Match of the Day",
+  "t": "Catch up on Saturday's Match of the Day",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "d2ee81caedb57f88": {
@@ -3174,8 +3384,8 @@
   "ts": "2026-12-12T23:41:00+00:00"
  },
  "da760afee6193dfc": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador Y5LM",
   "t": "El Mamelodi Sundowns de Marcelo Allende sorprende al mundo: borra al Palmeiras y se medirá con el PSG por la Copa Intercontinental",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -3360,9 +3570,9 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "e991cbf276111455": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "En vivo: Rosario Central de Vicente Pizarro se enfrenta a River Plate en la final del fútbol argentino",
+  "estado": "procesada",
+  "motivo": "borrador R7XJ",
+  "t": "Repasa la coronación de River Plate en la final del fútbol argentino ante el Rosario Central de Vicente Pizarro",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "e9a5d99d2384be9c": {
@@ -3376,6 +3586,18 @@
   "motivo": "no es de fútbol",
   "t": "Periodista confirma abrupto quiebre tras cinco años de relación con famosa comunicadora: ella tiene nuevo pololo",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "ec832fd147fe8013": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Harrods y Deportes Racionales jugarán la final del Interclubes Pro AAT masculino",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
+ "ecb1dc26124f3ddb": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Rostros de presente y futuro: la savia nueva que deja la Liga de Primera 2026",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "ed724f6ab785725d": {
   "estado": "candidata",
@@ -3497,11 +3719,23 @@
   "t": "Vuelco total en el último partido del año en el fútbol chileno",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "f57d3c7b653b96b4": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Poder Judicial incorporó nuevas medidas de seguridad a los diplomas de título de abogados",
+  "ts": "2026-12-13T01:39:17+00:00"
+ },
  "f5cde5f1fdfa7deb": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Real Oviedo - Real Sociedad B, en directo | LaLiga Hypermotion de fútbol: Segunda división",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "f639b1aa1ff15c0f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Universidad Católica cuestiona el partido por el Chile 4: «No se debiese ni jugar»",
+  "ts": "2026-12-13T01:39:17+00:00"
  },
  "f7256df3202ea404": {
   "estado": "candidata",
@@ -3690,8 +3924,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "ffdaf76921bb172f": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador Y5LM",
   "t": "Marcelo Allende es héroe en histórica clasificación del Mamelodi Sundowns a la final de la Copa Intercontinental",
   "ts": "2026-12-12T23:15:56+00:00"
  }

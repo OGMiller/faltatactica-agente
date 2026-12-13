@@ -13,11 +13,24 @@
   "#laliga",
   "#gabrieljesus",
   "#ferminlopez",
-  "#malaga"
+  "#malaga",
+  "#riverplate",
+  "#rosariocentral",
+  "#vicentepizarro",
+  "#futbolargentino",
+  "#marceloallende",
+  "#mamelodisundowns",
+  "#palmeiras",
+  "#intercontinental",
+  "#liverpool",
+  "#leedsunited",
+  "#premierleague",
+  "#anfield"
  ],
  "llamadas_llm": {
-  "2026-12-12": 8
+  "2026-12-12": 8,
+  "2026-12-13": 2
  },
  "telegram_offset": 568294900,
- "ultimo_turno": ""
+ "ultimo_turno": "2026-12-12T22"
 }
