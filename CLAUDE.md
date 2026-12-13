@@ -62,7 +62,7 @@ En los workflows se leen como `${{ vars.PUBLISH_MODE }}` y `${{ vars.PAUSE }}` (
 7. **Publicar (fases 2–3):** Instagram API (ver sección 6). Máximo 6 posts/día + 1 carrusel resumen.
 8. **Registrar:** historial de noticias vistas, descartadas (con motivo) y publicadas.
 
-Orquestador: **GitHub Actions** con cron cada 2 h entre 08:00 y 23:00 hora de Chile. El cron va en **UTC**: Chile es UTC-3 en horario de verano y UTC-4 en invierno; documenta la conversión elegida. Cada corrida hace **commit de `state/`** para que GitHub no desactive el workflow (lo hace tras 60 días sin actividad en repos públicos). Agrega también `workflow_dispatch` para correr a mano.
+Orquestador: **GitHub Actions** con cron cada 2 h entre 08:00 y 23:00 hora de Chile. El cron va en **UTC**: Chile es UTC-3 en horario de verano y UTC-4 en invierno; documenta la conversión elegida. Cada corrida commitea `state/` en la rama **`estado`** (no en main, desde el 13-dic-2026; ver `scripts/estado.sh`). Para que GitHub no desactive los cron (lo hace tras 60 días sin actividad en repos públicos), el chequeo diario los re-habilita por la API. Agrega también `workflow_dispatch` para correr a mano.
 
 Hosting de imágenes: **GitHub Pages** (rama `gh-pages`), URL pública directa al `.jpg`. Borra imágenes con más de 7 días.
 
@@ -109,7 +109,7 @@ Hosting de imágenes: **GitHub Pages** (rama `gh-pages`), URL pública directa a
   ```
   agent/            # sources/, filter.py, llm/, validate.py, render/, telegram.py, instagram.py, state.py
   templates/        # plantillas y fuentes tipográficas con licencia libre
-  state/            # historial JSON (se commitea en cada corrida)
+  state/            # historial JSON: vive en la rama `estado` (en main está en .gitignore)
   tests/
   .github/workflows/  # run.yml (cron), healthcheck.yml
   ```

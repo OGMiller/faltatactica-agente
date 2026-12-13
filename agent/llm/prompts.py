@@ -22,9 +22,10 @@ Formato de cada post:
 - "titular": máximo 70 caracteres, directo, sin punto final.
 - "bajada": 1 o 2 frases, máximo 180 caracteres.
 - "texto": 2 a 4 párrafos cortos para el pie de foto (máximo 900 caracteres). No incluyas hashtags ni la fuente (se agregan aparte).
+  Íconos: como máximo 3 en el texto, solo si suman, y siempre con el mismo significado: ⚡ lo clave, 🔁 fichaje o cambio de club, ⏱️ minuto, fecha o plazo, 🗣️ declaración o cita, 🏆 título o trofeo, ⚽ gol. Nunca al inicio de todos los párrafos ni dos seguidos. El titular y la bajada van SIN íconos.
 - "destacar": 1 o 2 palabras seguidas del titular, copiadas tal cual, que resumen el hecho (por ejemplo el verbo fuerte o el nombre clave). Se resaltan en la tarjeta.
 - "hashtags": entre 3 y 5, sin tildes, específicos del hecho (equipos, jugadores, competición). Evita los genéricos como #futbol.
-- "contexto": para buscar estadísticas (no se publica): "competicion" es el código de la competición principal del hecho ({CODIGOS}); "equipos" son hasta 2 equipos protagonistas, con el nombre del club y no el apodo (por ejemplo "Universidad de Chile", no "la U"); "jugadores" son hasta 2 jugadores protagonistas, con nombre y apellido como aparecen en las fuentes. Listas vacías si no hay.
+- "contexto": para buscar estadísticas (no se publica): "competicion" es el código de la competición de la que trata el hecho ({CODIGOS}); si el hecho no es de una competición (selección, dirigentes, premios, temas institucionales), usa OTRA; "equipos" son hasta 2 equipos protagonistas, con el nombre del club y no el apodo (por ejemplo "Universidad de Chile", no "la U"); "jugadores" son hasta 2 jugadores protagonistas, con nombre y apellido como aparecen en las fuentes. Listas vacías si no hay.
 - "categoria": "CHILE", "LA ROJA", "CHILENOS AFUERA", "EUROPA", "CHAMPIONS" o "MERCADO".
 
 Responde SOLO con JSON válido, sin texto adicional:

@@ -36,6 +36,20 @@ copy .env.example .env   # y completa las claves (nunca se sube)
 
 Sin claves de LLM, `--dry-run` usa textos de prueba para revisar el flujo y el diseño.
 
+### Historial (`state/`)
+
+Vive en la rama **`estado`**, no en `main`: así `main` solo tiene cambios de código. Los workflows
+la traen y la guardan con `scripts/estado.sh`. Para revisarla o probar con el historial real:
+
+```powershell
+git fetch origin estado
+git show origin/estado:state/borradores.json
+git archive origin/estado state | tar -x   # copia el historial real a state/ local (ignorado por git)
+```
+
+Respuestas en Telegram: `OK <id>` o `NO <id> <motivo>` (el motivo es opcional y aparece en el
+resumen diario).
+
 ## Interruptores (GitHub → Settings → Secrets and variables → Actions → Variables)
 
 - `PAUSE=true`: la corrida termina sin hacer nada.

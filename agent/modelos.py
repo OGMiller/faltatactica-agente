@@ -19,6 +19,7 @@ class Noticia:
     region: str  # "chile" | "europa"
     publicada: datetime | None = None
     oficial: bool = False
+    curada: bool = True  # False: medio que solo llegó vía Google News (fuera de la lista)
 
 
 @dataclass
@@ -46,8 +47,8 @@ class Grupo:
 
     @property
     def confirmada(self) -> bool:
-        """Regla 1: fuente oficial o al menos 2 medios distintos."""
-        return self.oficial or len(self.medios) >= 2
+        """Regla 1: fuente oficial, o al menos 2 medios distintos con uno de la lista curada."""
+        return self.oficial or (len(self.medios) >= 2 and any(n.curada for n in self.noticias))
 
     @property
     def region(self) -> str:

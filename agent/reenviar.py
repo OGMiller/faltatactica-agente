@@ -56,7 +56,7 @@ def encabezado(nuevo: str, original: str, b: dict, clave: str, minutos: int) -> 
     ]
     if b.get("avisos"):
         lineas += ["", "⚠️ " + "\n⚠️ ".join(b["avisos"])]
-    lineas += ["", f"Responde OK {nuevo} o NO {nuevo} (plazo {minutos // 60} h)"]
+    lineas += ["", f"Responde OK {nuevo} o NO {nuevo} <motivo> (plazo {minutos // 60} h)"]
     return "\n".join(lineas)
 
 

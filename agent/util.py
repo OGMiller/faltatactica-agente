@@ -109,3 +109,29 @@ def extraer_json(texto: str) -> dict:
             if profundidad == 0:
                 return json.loads(texto[inicio : i + 1])
     raise ValueError("JSON incompleto en la respuesta")
+
+
+# Emojis y símbolos pictográficos (con selector de variación o unión opcional)
+EMOJI = re.compile(
+    "[\U0001f000-\U0001faff\u2190-\u21ff\u2300-\u23ff\u2600-\u27bf\u2b00-\u2bff][\ufe0f\u200d]*"
+)
+
+
+def contar_emojis(texto: str) -> int:
+    return len(EMOJI.findall(texto))
+
+
+def sin_emojis(texto: str) -> str:
+    return re.sub(r"\s{2,}", " ", EMOJI.sub("", texto)).strip()
+
+
+def limitar_emojis(texto: str, maximo: int) -> str:
+    """Deja los primeros `maximo` emojis y borra el resto."""
+    vistos = 0
+
+    def cortar(m):
+        nonlocal vistos
+        vistos += 1
+        return m.group() if vistos <= maximo else ""
+
+    return re.sub(r"[ \t]{2,}", " ", EMOJI.sub(cortar, texto)).strip()

@@ -224,3 +224,6 @@ __marimo__/
 
 # Agente Faltatactica
 salida/
+# El historial vive en la rama "estado" (ver scripts/estado.sh); state/ local es solo para pruebas
+state/
+.estado/

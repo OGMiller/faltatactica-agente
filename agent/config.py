@@ -35,7 +35,9 @@ class Config:
 
     @property
     def dir_estado(self) -> Path:
-        return self.raiz / "state"
+        # En GitHub Actions el historial viene de la rama "estado" (DIR_ESTADO=.estado/state)
+        otro = os.environ.get("DIR_ESTADO", "").strip()
+        return (self.raiz / otro) if otro else self.raiz / "state"
 
     @property
     def dir_salida(self) -> Path:

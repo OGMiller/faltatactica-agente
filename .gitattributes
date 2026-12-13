@@ -1,0 +1,5 @@
+# Finales de línea LF en el repo y en la copia local (evita los avisos LF/CRLF en Windows)
+* text=auto eol=lf
+*.ttf binary
+*.jpg binary
+*.png binary

@@ -15,7 +15,7 @@ from agent.modelos import Borrador
 from agent.sources import espn
 from agent.sources.equipos import canonico
 from agent.sources.football_data import FootballData
-from agent.util import log, normalizar
+from agent.util import contar_emojis, log, normalizar
 
 NOMBRE_COMPETICION = {
     "PL": "la Premier League",
@@ -224,7 +224,6 @@ def recolectar(datos: Datos | None, b: Borrador) -> list[str]:
 
 
 # --- validación del dato redactado -------------------------------------------------------
-_EMOJI = re.compile("[\U0001f300-\U0001faff☀-➿⭐⬆↔-↪]")
 _PALABRA = re.compile(r"[A-Za-zÁÉÍÓÚÑÜáéíóúñü][\wÁÉÍÓÚÑÜáéíóúñü'-]*")
 
 
@@ -243,7 +242,7 @@ def validar_dato(dato: str, hechos: list[str], b: Borrador) -> list[str]:
     sobran = _numeros(dato) - _numeros(base)
     if sobran:
         problemas.append(f"cifras sin respaldo: {', '.join(sorted(sobran))}")
-    if len(_EMOJI.findall(dato)) > MAX_EMOJIS:
+    if contar_emojis(dato) > MAX_EMOJIS:
         problemas.append("demasiados íconos")
     permitidas = set(normalizar(f"{base} {b.titular} {b.bajada} {b.texto}").split())
     for m in _PALABRA.finditer(dato):

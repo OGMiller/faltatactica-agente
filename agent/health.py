@@ -51,10 +51,17 @@ def resumen_fase1(estado: Estado, horas: int = 24) -> str:
     total = len(estado.borradores)
     ok_total = sum(1 for b in estado.borradores.values() if b["estado"] == "aprobado")
     no_total = sum(1 for b in estado.borradores.values() if b["estado"] == "rechazado")
+    motivos = [
+        f"• {b['titular'][:50]}: {b['motivo']}"
+        for b in recientes
+        if b["estado"] == "rechazado" and b.get("motivo")
+    ]
+    detalle = ("Motivos de los NO:\n" + "\n".join(motivos) + "\n") if motivos else ""
     return (
         f"📊 Resumen últimas {horas} h: {len(recientes)} borradores\n"
         f"OK {cuenta['aprobado']} · NO {cuenta['rechazado']} · sin respuesta {cuenta['expirado']} · pendientes {cuenta['enviado']}\n"
         f"Acumulado: {total} borradores, OK {ok_total}, NO {no_total}\n"
+        f"{detalle}"
         f"Checkpoint Fase 1: 3 días con menos de 1 error cada 10."
     )
 

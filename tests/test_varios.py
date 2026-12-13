@@ -144,7 +144,7 @@ def test_respuestas_solo_del_chat_autorizado():
         {"update_id": 2, "message": {"chat": {"id": 99}, "text": "OK ZZZZ"}},
         {"update_id": 3, "message": {"chat": {"id": 42}, "text": "hola"}},
     ]
-    assert parsear_respuestas(updates, "42") == [("OK", "AB3D"), ("NO", "XY7Z")]
+    assert [r[:2] for r in parsear_respuestas(updates, "42")] == [("OK", "AB3D"), ("NO", "XY7Z")]
     nuevo = id_corto({"AAAA"})
     assert len(nuevo) == 4 and nuevo != "AAAA"
 
@@ -261,3 +261,37 @@ def test_reenviar_desde_estado(tmp_path):
     assert len(nuevos) == 1 and e.borradores["AAAA"]["estado"] == "reemplazado"
     assert e.borradores[nuevos[0]]["reemplaza"] == "AAAA"
     assert (tmp_path / "salida" / f"{nuevos[0]}.jpg").exists()
+
+
+# --- motivo del NO, íconos y regla de medios curados ---
+def test_no_con_motivo():
+    updates = [
+        {"message": {"chat": {"id": 42}, "text": "NO AB3D dato malo\nok xy7z\nNO QW12: tono raro"}},
+    ]
+    assert parsear_respuestas(updates, "42") == [
+        ("NO", "AB3D", "dato malo"),
+        ("OK", "XY7Z", ""),
+        ("NO", "QW12", "tono raro"),
+    ]
+
+
+def test_limites_de_iconos():
+    from agent.util import contar_emojis, limitar_emojis, sin_emojis
+
+    texto = "⚡ Golazo. 🔁 Fichaje. ⏱️ Al 90'. 🗣️ Dijo algo. 🏆 Campeón."
+    assert contar_emojis(texto) == 5
+    assert contar_emojis(limitar_emojis(texto, 3)) == 3
+    assert "🗣" not in limitar_emojis(texto, 3)
+    assert sin_emojis("⚡ Colo-Colo campeón 🏆") == "Colo-Colo campeón"
+
+
+def test_confirmacion_exige_medio_curado():
+    from agent.modelos import Grupo
+    from tests.conftest import noticia
+
+    a = noticia("Hecho", medio="Tropicalisima.cl")
+    b = noticia("Hecho", medio="Radio Pudahuel")
+    a.curada = b.curada = False
+    assert not Grupo([a, b]).confirmada  # dos medios, ninguno de la lista
+    b.curada = True
+    assert Grupo([a, b]).confirmada

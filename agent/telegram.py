@@ -14,7 +14,9 @@ import requests
 
 API = "https://api.telegram.org"
 ALFABETO = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"  # sin O/0/I/1 para no confundir
-PATRON_RESPUESTA = re.compile(r"^\s*(OK|NO)\s+#?([A-Za-z0-9]{4,6})\b", re.IGNORECASE)
+PATRON_RESPUESTA = re.compile(
+    r"^\s*(OK|NO)\s+#?([A-Za-z0-9]{4,6})\b\s*[:\-–—]?\s*(.*)$", re.IGNORECASE
+)
 LIMITE_CAPTION = 1024
 LIMITE_MENSAJE = 4096
 
@@ -30,8 +32,11 @@ def id_corto(existentes: set[str], largo: int = 4) -> str:
             return nuevo
 
 
-def parsear_respuestas(updates: list[dict], chat_id: str) -> list[tuple[str, str]]:
-    """Extrae (OK|NO, ID) de los mensajes del chat de Matías. Ignora otros chats."""
+def parsear_respuestas(updates: list[dict], chat_id: str) -> list[tuple[str, str, str]]:
+    """Extrae (OK|NO, ID, motivo) de los mensajes del chat de Matías. Ignora otros chats.
+
+    El motivo es opcional ("NO AB12 dato malo") y sirve para medir el checkpoint de la Fase 1.
+    """
     respuestas = []
     for u in updates:
         msg = u.get("message") or u.get("edited_message") or {}
@@ -40,7 +45,9 @@ def parsear_respuestas(updates: list[dict], chat_id: str) -> list[tuple[str, str
         for linea in (msg.get("text") or "").splitlines():
             m = PATRON_RESPUESTA.match(linea)
             if m:
-                respuestas.append((m.group(1).upper(), m.group(2).upper()))
+                respuestas.append(
+                    (m.group(1).upper(), m.group(2).upper(), m.group(3).strip()[:200])
+                )
     return respuestas
 
 
@@ -93,7 +100,7 @@ class Telegram:
     def alerta(self, texto: str) -> None:
         self.enviar_mensaje(f"⚠️ Agente Faltatactica\n{texto}")
 
-    def leer_respuestas(self, offset: int) -> tuple[list[tuple[str, str]], int]:
+    def leer_respuestas(self, offset: int) -> tuple[list[tuple[str, str, str]], int]:
         updates = (
             self._llamar(
                 "getUpdates",

@@ -10,6 +10,9 @@ import json
 from agent.llm import CadenaLLM
 from agent.llm.prompts import SISTEMA_DATO, SISTEMA_REDACCION, SISTEMA_REVISION
 from agent.modelos import Borrador, Grupo
+from agent.util import limitar_emojis, sin_emojis
+
+MAX_ICONOS_TEXTO = 3
 
 
 def _fuentes(grupo: Grupo) -> list[dict]:
@@ -93,9 +96,10 @@ def redactar(llm: CadenaLLM, grupos: dict[str, Grupo]) -> dict[str, Borrador]:
             continue
         borradores[gid] = Borrador(
             id_grupo=gid,
-            titular=_texto(item.get("titular"), 120).rstrip("."),
-            bajada=_texto(item.get("bajada"), 300),
-            texto=_texto(item.get("texto"), 1500),
+            # la tarjeta no dibuja emojis: titular y bajada van sin íconos
+            titular=sin_emojis(_texto(item.get("titular"), 120)).rstrip("."),
+            bajada=sin_emojis(_texto(item.get("bajada"), 300)),
+            texto=limitar_emojis(_texto(item.get("texto"), 1500), MAX_ICONOS_TEXTO),
             hashtags=_hashtags(item.get("hashtags")),
             categoria=_texto(item.get("categoria"), 20).upper() or "NOTICIA",
             es_rumor=bool(item.get("es_rumor")),

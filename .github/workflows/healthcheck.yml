@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # para mantener habilitados los workflows (ver último paso)
 
 concurrency:
   group: estado-agente
@@ -17,9 +18,15 @@ concurrency:
 jobs:
   chequear:
     runs-on: ubuntu-latest
+    env:
+      DIR_ESTADO: .estado/state
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+
+      # El historial vive en la rama "estado" para no llenar main de commits automáticos
+      - name: Traer estado
+        run: bash scripts/estado.sh traer
 
       - uses: actions/setup-python@v5
         with:
@@ -37,16 +44,14 @@ jobs:
 
       - name: Guardar estado
         if: always()
+        run: bash scripts/estado.sh guardar "chequeo diario"
+
+      # GitHub desactiva los cron tras 60 días sin actividad en repos públicos; habilitarlos por
+      # la API reinicia ese contador (los commits van a la rama "estado", no a main).
+      - name: Mantener workflows activos
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/
-          if git diff --cached --quiet; then
-            exit 0
-          fi
-          git commit -m "estado: chequeo diario $(date -u +%Y-%m-%d)"
-          for i in 1 2 3; do
-            git pull --rebase --quiet && git push --quiet && exit 0
-            sleep 5
-          done
-          exit 1
+          gh workflow enable run.yml
+          gh workflow enable healthcheck.yml

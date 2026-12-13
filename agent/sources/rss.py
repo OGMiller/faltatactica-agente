@@ -14,7 +14,7 @@ import requests
 import yaml
 
 from agent.modelos import Noticia
-from agent.util import hash_corto, limpiar_html, log
+from agent.util import clave_medio, hash_corto, limpiar_html, log
 
 AGENTE_HTTP = "Mozilla/5.0 (compatible; FaltatacticaBot/1.0; +https://github.com/OGMiller/faltatactica-agente)"
 HORAS_MAXIMAS = 36
@@ -88,6 +88,7 @@ def parsear(feed: Feed, contenido: bytes, ahora: datetime | None = None) -> list
                 region=feed.region,
                 publicada=publicada,
                 oficial=feed.oficial,
+                curada=feed.tipo != "google_news",
             )
         )
     return noticias
@@ -127,6 +128,11 @@ def buscar(feeds: list[Feed]) -> tuple[list[Noticia], dict[str, str]]:
             if error:
                 log.warning("Feed %s falló: %s", feed.id, error)
             noticias.extend(items)
+    # un medio de la lista que llega vía Google News sigue contando como curado
+    curados = {clave_medio(f.nombre) for f in feeds if f.tipo != "google_news"}
+    for n in noticias:
+        if not n.curada and clave_medio(n.medio) in curados:
+            n.curada = True
     # misma URL en dos feeds (p. ej. AS portada e internacional): quedarse con una
     unicas = {n.id: n for n in reversed(noticias)}
     log.info("Feeds: %d noticias recientes de %d feeds", len(unicas), len(feeds))

@@ -75,7 +75,7 @@ def componer_encabezado(
     lineas = [f"📝 BORRADOR {id_} · estilo {PALETAS[clave_paleta].nombre}", "", b.titular]
     if res.avisos:
         lineas += ["", "⚠️ " + "\n⚠️ ".join(res.avisos)]
-    lineas += ["", f"Responde OK {id_} o NO {id_} (plazo {minutos // 60} h)"]
+    lineas += ["", f"Responde OK {id_} o NO {id_} <motivo> (plazo {minutos // 60} h)"]
     return "\n".join(lineas)
 
 
@@ -85,11 +85,13 @@ def procesar_respuestas(tg: Telegram | None, estado: Estado, minutos: int) -> No
     if tg:
         respuestas, offset = tg.leer_respuestas(estado.control["telegram_offset"])
         estado.control["telegram_offset"] = offset
-        for orden, id_ in respuestas:
+        for orden, id_, motivo in respuestas:
             b = estado.borradores.get(id_)
             if b and b["estado"] == "enviado":
                 b["estado"] = "aprobado" if orden == "OK" else "rechazado"
                 b["respuesta"] = ahora_iso()
+                if motivo:
+                    b["motivo"] = motivo
                 registradas.append(f"{orden} {id_}")
     for id_, b in estado.borradores.items():
         if b["estado"] == "enviado" and ahora - desde_iso(b["enviado"]) > timedelta(
