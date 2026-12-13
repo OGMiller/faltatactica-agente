@@ -1,176 +1,340 @@
-"""Paso 5: tarjeta 1080x1350 con plantilla propia (sin fotos ajenas ni escudos).
+"""Paso 5: tarjeta 1080x1350 con diseño propio (sin fotos ajenas ni escudos).
 
-Tipografías: se buscan en templates/fonts (licencia libre, OFL). Si no están, se usa
-DejaVu (incluida en Ubuntu de GitHub Actions) o la fuente por defecto de Pillow.
+Estilo póster/zine: titular gigante condensado con palabras resaltadas, etiqueta tipo sticker,
+palabra de fondo en contorno, semitono, grano y una cinta inferior con la marca.
+Tipografías OFL en templates/fonts: Anton, Bricolage Grotesque y Space Mono.
 """
 
 from __future__ import annotations
 
+import math
 from datetime import datetime
+from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
-from agent.render.palettes import PALETAS, Paleta
+from agent.render.palettes import ESTILOS, Estilo
+from agent.util import normalizar
 
 ANCHO, ALTO = 1080, 1350
-MARGEN = 72
+MARGEN = 64
 MAX_BYTES = 8 * 1024 * 1024
 DIR_FUENTES = Path(__file__).resolve().parents[2] / "templates" / "fonts"
+INTERLINEA = 1.03
+MARCA = "FALTATÁCTICA"
+HANDLE = "@FALTATACTICA.CL"
 
-FUENTES = {
-    "titular": ["Anton-Regular.ttf", "BebasNeue-Regular.ttf", "Oswald-Bold.ttf"],
-    "negrita": ["Inter-Bold.ttf", "Montserrat-Bold.ttf", "Roboto-Bold.ttf"],
-    "normal": ["Inter-Regular.ttf", "Montserrat-Regular.ttf", "Roboto-Regular.ttf"],
+PALABRA_FONDO = {
+    "CHILE": "CHILE",
+    "LA ROJA": "ROJA",
+    "CHILENOS AFUERA": "AFUERA",
+    "EUROPA": "EUROPA",
+    "CHAMPIONS": "UCL",
+    "MERCADO": "MERCADO",
 }
-RESPALDO = {
-    "titular": [
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-        "C:/Windows/Fonts/arialbd.ttf",
-    ],
-    "negrita": [
-        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-        "C:/Windows/Fonts/arialbd.ttf",
-    ],
-    "normal": ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf"],
-}
-MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
 
-def _fuente(tipo: str, tamano: int) -> ImageFont.FreeTypeFont:
-    candidatos = [DIR_FUENTES / f for f in FUENTES[tipo]] + [Path(p) for p in RESPALDO[tipo]]
-    for ruta in candidatos:
-        if ruta.exists():
-            return ImageFont.truetype(str(ruta), tamano)
-    return ImageFont.load_default(tamano)
+# --- tipografías -------------------------------------------------------------------------
+@lru_cache(maxsize=64)
+def _fuente(nombre: str, tam: int, peso: int = 500) -> ImageFont.FreeTypeFont:
+    archivos = {
+        "titular": "Anton-Regular.ttf",
+        "mono": "SpaceMono-Bold.ttf",
+        "texto": "BricolageGrotesque.ttf",
+    }
+    ruta = DIR_FUENTES / archivos[nombre]
+    if not ruta.exists():
+        return ImageFont.load_default(tam)
+    f = ImageFont.truetype(str(ruta), tam)
+    if nombre == "texto":
+        # ejes de Bricolage: tamaño óptico, peso y ancho
+        valores = []
+        for a in f.get_variation_axes():
+            if a["name"] == b"Optical size":
+                valores.append(max(a["minimum"], min(a["maximum"], tam)))
+            elif a["name"] == b"Weight":
+                valores.append(max(a["minimum"], min(a["maximum"], peso)))
+            else:
+                valores.append(a["default"])
+        if valores:
+            f.set_variation_by_axes(valores)
+    return f
 
 
-def _ancho(draw: ImageDraw.ImageDraw, texto: str, fuente) -> float:
-    return draw.textlength(texto, font=fuente)
+def _rgba(color: str) -> tuple[int, int, int, int]:
+    c = color.lstrip("#")
+    r, g, b = int(c[0:2], 16), int(c[2:4], 16), int(c[4:6], 16)
+    a = int(c[6:8], 16) if len(c) == 8 else 255
+    return r, g, b, a
 
 
-def envolver(draw: ImageDraw.ImageDraw, texto: str, fuente, ancho_max: int) -> list[str]:
-    lineas: list[str] = []
-    actual = ""
-    for palabra in texto.split():
-        prueba = f"{actual} {palabra}".strip()
-        if _ancho(draw, prueba, fuente) <= ancho_max or not actual:
-            actual = prueba
-        else:
+# --- piezas gráficas ---------------------------------------------------------------------
+def _destello(draw: ImageDraw.ImageDraw, cx: float, cy: float, r: float, color) -> None:
+    """Estrella de 4 puntas (no existe como glifo en las tipografías)."""
+    puntos = []
+    for i in range(8):
+        ang = math.pi / 4 * i - math.pi / 2
+        radio = r if i % 2 == 0 else r * 0.28
+        puntos.append((cx + radio * math.cos(ang), cy + radio * math.sin(ang)))
+    draw.polygon(puntos, fill=color)
+
+
+def _grano(img: Image.Image, intensidad: float) -> Image.Image:
+    ruido = Image.effect_noise((ANCHO, ALTO), 70).convert("RGB")
+    base = img.convert("RGB")
+    return Image.blend(base, ImageChops.overlay(base, ruido), intensidad)
+
+
+def _semitono(capa: Image.Image, caja: tuple[int, int, int, int], color: str, hacia: str) -> None:
+    """Puntos de semitono que crecen hacia la esquina indicada ('abajo-izq' o 'arriba-der')."""
+    d = ImageDraw.Draw(capa)
+    x0, y0, x1, y1 = caja
+    paso = 22
+    for y in range(y0, y1, paso):
+        for x in range(x0, x1, paso):
+            if hacia == "arriba-der":
+                t = ((x - x0) / (x1 - x0) + (y1 - y) / (y1 - y0)) / 2
+            else:
+                t = ((x1 - x) / (x1 - x0) + (y - y0) / (y1 - y0)) / 2
+            r = 9 * t**1.6
+            if r > 0.8:
+                d.ellipse([x - r, y - r, x + r, y + r], fill=_rgba(color))
+
+
+def _sticker(
+    texto: str, fondo: str, tinta: str, angulo: float, borde: str | None = None
+) -> Image.Image:
+    f = _fuente("mono", 30)
+    medida = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    ancho = int(medida.textlength(texto, font=f)) + 52
+    alto = 62
+    img = Image.new("RGBA", (ancho + 8, alto + 8), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle(
+        [4, 4, ancho + 4, alto + 4],
+        radius=alto // 2,
+        fill=_rgba(fondo),
+        outline=_rgba(borde) if borde else None,
+        width=3 if borde else 0,
+    )
+    d.text((ancho / 2 + 4, alto / 2 + 5), texto, font=f, fill=_rgba(tinta), anchor="mm")
+    return img.rotate(angulo, resample=Image.BICUBIC, expand=True)
+
+
+def _cinta(e: Estilo, angulo: float = -3.0) -> Image.Image:
+    alto = 88
+    largo = ANCHO + 400
+    img = Image.new("RGBA", (largo, alto), _rgba(e.cinta))
+    d = ImageDraw.Draw(img)
+    f = _fuente("titular", 46)
+    x = -40.0
+    textos = [MARCA, HANDLE]
+    i = 0
+    while x < largo:
+        t = textos[i % 2]
+        d.text((x, alto / 2), t, font=f, fill=_rgba(e.tinta_cinta), anchor="lm")
+        x += d.textlength(t, font=f) + 34
+        _destello(d, x, alto / 2, 17, _rgba(e.tinta_cinta))
+        x += 34
+        i += 1
+    return img.rotate(angulo, resample=Image.BICUBIC, expand=True)
+
+
+# --- titular -----------------------------------------------------------------------------
+def _envolver(palabras: list[str], fuente, ancho_max: int, draw) -> list[list[str]]:
+    lineas: list[list[str]] = []
+    actual: list[str] = []
+    for p in palabras:
+        prueba = " ".join([*actual, p])
+        if actual and draw.textlength(prueba, font=fuente) > ancho_max:
             lineas.append(actual)
-            actual = palabra
+            actual = [p]
+        else:
+            actual.append(p)
     if actual:
         lineas.append(actual)
     return lineas
 
 
-def _fondo(p: Paleta) -> Image.Image:
-    # degradado vertical suave
-    arriba = Image.new("RGB", (ANCHO, ALTO), p.fondo)
-    abajo = Image.new("RGB", (ANCHO, ALTO), p.fondo2)
-    mascara = Image.linear_gradient("L").resize((ANCHO, ALTO))
-    img = Image.composite(abajo, arriba, mascara)
+def _envolver_texto(texto: str, fuente, ancho_max: int, draw) -> list[str]:
+    return [" ".join(lin) for lin in _envolver(texto.split(), fuente, ancho_max, draw)]
+
+
+def destacadas(palabras: list[str], destacar: list[str]) -> set[int]:
+    """Índices de las palabras del titular que van con marcador."""
+    objetivo = {t for d in destacar for t in normalizar(d).split() if len(t) > 1}
+    idx = {i for i, p in enumerate(palabras) if normalizar(p) in objetivo}
+    if not idx and palabras:
+        # sin indicación: la palabra más larga
+        idx = {max(range(len(palabras)), key=lambda i: len(palabras[i]))}
+    return idx
+
+
+def _dibujar_titular(
+    img: Image.Image,
+    e: Estilo,
+    palabras: list[str],
+    marcadas: set[int],
+    fuente,
+    tam: int,
+    x0: int,
+    y0: int,
+    ancho_max: int,
+) -> None:
     d = ImageDraw.Draw(img)
-    # líneas de cancha (pizarra táctica): medio campo, círculo central y área
-    grosor = 4
-    cx, cy = ANCHO // 2, int(ALTO * 0.62)
-    d.line([(0, cy), (ANCHO, cy)], fill=p.lineas, width=grosor)
-    d.ellipse([cx - 190, cy - 190, cx + 190, cy + 190], outline=p.lineas, width=grosor)
-    d.ellipse([cx - 9, cy - 9, cx + 9, cy + 9], fill=p.lineas)
-    d.rectangle([cx - 330, ALTO - 230, cx + 330, ALTO + 10], outline=p.lineas, width=grosor)
-    d.rectangle([cx - 150, ALTO - 110, cx + 150, ALTO + 10], outline=p.lineas, width=grosor)
-    # flechas tácticas
-    d.arc([140, cy - 420, 520, cy - 40], start=200, end=320, fill=p.lineas, width=grosor)
-    for x, y in ((210, cy + 120), (860, cy - 300), (300, cy - 360)):
-        d.line([(x - 18, y - 18), (x + 18, y + 18)], fill=p.lineas, width=grosor + 2)
-        d.line([(x - 18, y + 18), (x + 18, y - 18)], fill=p.lineas, width=grosor + 2)
-    d.ellipse([760, cy + 70, 810, cy + 120], outline=p.lineas, width=grosor)
-    return img
+    lineas = _envolver(palabras, fuente, ancho_max, d)
+    interlinea = int(tam * INTERLINEA)
+    espacio = d.textlength(" ", font=fuente)
+    _, top, _, base = fuente.getbbox("H")  # alto de mayúsculas (sin tildes) para el marcador
+    idx = 0
+    y = y0
+    for num_linea, linea in enumerate(lineas):
+        contorno = e.contorno_alterno and num_linea % 2 == 1
+        x = float(x0)
+        posiciones = []
+        for p in linea:
+            w = d.textlength(p, font=fuente)
+            posiciones.append((idx, p, x, w))
+            x += w + espacio
+            idx += 1
+        # marcadores: tramos seguidos de palabras destacadas
+        tramo: list[tuple[float, float]] = []
+        for i, _p, px, w in [*posiciones, (None, "", 0.0, 0.0)]:
+            if i is not None and i in marcadas:
+                tramo.append((px, w))
+                continue
+            if tramo:
+                xa = tramo[0][0] - 12
+                xb = tramo[-1][0] + tramo[-1][1] + 12
+                ya, yb = y + top - 4, y + base + 8
+                d.polygon(
+                    [(xa + 6, ya), (xb, ya + 4), (xb - 6, yb), (xa, yb - 4)],
+                    fill=_rgba(e.marcador),
+                )
+                tramo = []
+        for i, p, px, _w in posiciones:
+            if i in marcadas:
+                d.text((px, y), p, font=fuente, fill=_rgba(e.tinta_marcador))
+            elif contorno:
+                d.text(
+                    (px, y),
+                    p,
+                    font=fuente,
+                    fill=_rgba(e.fondo),
+                    stroke_width=3,
+                    stroke_fill=_rgba(e.tinta),
+                )
+            else:
+                d.text((px, y), p, font=fuente, fill=_rgba(e.tinta))
+        y += interlinea
 
 
-def _fecha(fecha: datetime) -> str:
-    return f"{fecha.day} {MESES[fecha.month - 1]} {fecha.year}"
-
-
+# --- tarjeta -----------------------------------------------------------------------------
 def generar_tarjeta(
     titular: str,
     bajada: str,
     categoria: str,
-    fuentes: list[str],
     fecha: datetime,
-    clave_paleta: str,
+    clave_estilo: str,
     destino: Path,
+    destacar: list[str] | None = None,
+    es_rumor: bool = False,
 ) -> Path:
-    p = PALETAS[clave_paleta]
-    img = _fondo(p)
+    e = ESTILOS[clave_estilo]
+    img = Image.new("RGBA", (ANCHO, ALTO), _rgba(e.fondo))
     d = ImageDraw.Draw(img)
     util = ANCHO - 2 * MARGEN
 
-    # Cabecera: marca + chip de categoría
-    marca = _fuente("titular", 46)
-    d.text((MARGEN, 70), "FALTATÁCTICA", font=marca, fill=p.texto)
-    d.rectangle([MARGEN, 132, MARGEN + 90, 138], fill=p.acento)
-    chip = _fuente("negrita", 28)
-    texto_chip = categoria.upper()[:22]
-    ancho_chip = _ancho(d, texto_chip, chip) + 44
-    x_chip = ANCHO - MARGEN - ancho_chip
-    d.rounded_rectangle([x_chip, 70, ANCHO - MARGEN, 122], radius=26, fill=p.acento)
-    d.text((x_chip + 22, 96), texto_chip, font=chip, fill=p.chip_texto, anchor="lm")
-
-    # Titular: el tamaño más grande que quepa en 5 líneas y ~560 px de alto
-    y = 250
-    for tam in range(104, 51, -4):
+    # 1. Medir titular y bajada para decidir el tamaño del titular
+    palabras = titular.upper().split()
+    marcadas = destacadas(palabras, destacar or [])
+    f_baj = _fuente("texto", 38, peso=500)
+    lineas_baj = _envolver_texto(bajada, f_baj, util - 40, d)[:4]
+    alto_baj = len(lineas_baj) * 50
+    y_tit = 330
+    limite = 1110
+    for tam in range(160, 79, -6):
         f_tit = _fuente("titular", tam)
-        lineas = envolver(d, titular.upper(), f_tit, util)
-        if len(lineas) <= 5 and len(lineas) * tam * 1.08 <= 560:
+        n = len(_envolver(palabras, f_tit, util, d))
+        alto_tit = n * int(tam * INTERLINEA)
+        if n <= 5 and y_tit + alto_tit + 40 + alto_baj <= limite:
             break
-    alto_linea = int(tam * 1.08)
-    for linea in lineas[:5]:
-        d.text((MARGEN, y), linea, font=f_tit, fill=p.texto)
-        y += alto_linea
+    y_fin_tit = y_tit + alto_tit
 
-    # Separador y bajada
-    y += 30
-    d.rectangle([MARGEN, y, MARGEN + 140, y + 10], fill=p.acento)
-    y += 50
-    f_baj = _fuente("normal", 40)
-    for linea in envolver(d, bajada, f_baj, util)[:5]:
-        d.text((MARGEN, y), linea, font=f_baj, fill=p.texto_suave)
-        y += 54
+    # 2. Fondo: panel (estilo bloque), palabra gigante en contorno y semitono
+    if e.panel:
+        d.rectangle([0, y_fin_tit + 26, ANCHO, ALTO], fill=_rgba(e.panel))
+    capa = Image.new("RGBA", (ANCHO, ALTO), (0, 0, 0, 0))
+    cat = categoria.upper().strip()
+    palabra = "RUMOR" if es_rumor else PALABRA_FONDO.get(cat, cat.split()[0] if cat else "")
+    if palabra:
+        ImageDraw.Draw(capa).text(
+            (ANCHO + 30, 150),
+            palabra,
+            font=_fuente("titular", 380),
+            anchor="ra",
+            fill=(0, 0, 0, 0),
+            stroke_width=4,
+            stroke_fill=_rgba(e.fondo_palabra),
+        )
+    _semitono(capa, (640, 0, ANCHO, 380), e.semitono, "arriba-der")
+    img = Image.alpha_composite(img, capa)
+    d = ImageDraw.Draw(img)
 
-    # Pie: fuente y fecha
-    f_pie = _fuente("normal", 28)
-    f_pie_b = _fuente("negrita", 28)
-    texto_fuentes = "Fuente: " + ", ".join(fuentes[:3])
-    lineas_fuente = envolver(d, texto_fuentes, f_pie, util)[:2]
-    y_pie = ALTO - 70 - 40 * len(lineas_fuente)
-    for linea in lineas_fuente:
-        d.text((MARGEN, y_pie), linea, font=f_pie, fill=p.texto_suave)
-        y_pie += 40
-    d.text((MARGEN, ALTO - 62), _fecha(fecha), font=f_pie, fill=p.texto_suave)
-    d.text(
-        (ANCHO - MARGEN, ALTO - 62), "@faltatactica.cl", font=f_pie_b, fill=p.acento, anchor="ra"
-    )
+    # 3. Cabecera: marca + fecha
+    f_marca = _fuente("titular", 40)
+    d.text((MARGEN, 58), MARCA, font=f_marca, fill=_rgba(e.tinta))
+    w_marca = d.textlength(MARCA, font=f_marca)
+    _destello(d, MARGEN + w_marca + 26, 82, 15, _rgba(e.marcador))
+    f_mono = _fuente("mono", 26)
+    d.text((ANCHO - MARGEN, 82), f"{fecha:%d.%m.%y}", font=f_mono, fill=_rgba(e.tinta), anchor="rm")
 
+    # 4. Stickers de categoría (y rumor)
+    borde = e.tinta_sticker if e.sticker == e.fondo else None
+    s1 = _sticker(cat[:20] or "NOTICIA", e.sticker, e.tinta_sticker, 4, borde)
+    img.alpha_composite(s1, (MARGEN - 6, 190))
+    if es_rumor:
+        s2 = _sticker("RUMOR", e.marcador, e.tinta_marcador, -3)
+        img.alpha_composite(s2, (MARGEN + s1.width + 6, 196))
+
+    # 5. Titular con marcadores
+    _dibujar_titular(img, e, palabras, marcadas, f_tit, tam, MARGEN, y_tit, util)
+    d = ImageDraw.Draw(img)
+
+    # 6. Bajada con una barra a la izquierda
+    y = y_fin_tit + (70 if e.panel else 44)
+    d.rectangle([MARGEN, y + 6, MARGEN + 8, y + alto_baj - 14], fill=_rgba(e.marcador))
+    for linea in lineas_baj:
+        d.text((MARGEN + 34, y), linea, font=f_baj, fill=_rgba(e.texto))
+        y += 50
+
+    # 7. Cinta inferior inclinada con la marca
+    cinta = _cinta(e)
+    img.alpha_composite(cinta, ((ANCHO - cinta.width) // 2, ALTO - 106 - cinta.height // 2))
+
+    final = _grano(img, e.grano)
     destino.parent.mkdir(parents=True, exist_ok=True)
     for calidad in (92, 85, 75, 65):
-        img.save(destino, "JPEG", quality=calidad, optimize=True, progressive=True)
+        final.save(destino, "JPEG", quality=calidad, optimize=True, progressive=True)
         if destino.stat().st_size <= MAX_BYTES:
             break
     return destino
 
 
 if __name__ == "__main__":
-    # python -m agent.render.card -> genera una muestra de cada paleta en salida/
+    # python -m agent.render.card -> una muestra de cada estilo en salida/
     salida = Path(__file__).resolve().parents[2] / "salida"
-    for clave in PALETAS:
-        ruta = generar_tarjeta(
-            "Colo-Colo gana el Superclásico y se acerca a la cima del torneo",
-            "El Cacique se impuso en el Monumental y quedó a dos puntos del líder a falta de tres fechas.",
-            "CHILE",
-            ["La Tercera", "ADN Radio"],
-            datetime.now(),
-            clave,
-            salida / f"muestra_{clave}.jpg",
+    for clave in ESTILOS:
+        print(
+            generar_tarjeta(
+                "Barcelona golea al Málaga y saca ventaja en la punta",
+                "El conjunto culé venció 6-0 en La Rosaleda con dobletes de Fermín López y "
+                "Gabriel Jesus para sacar once puntos de ventaja.",
+                "EUROPA",
+                datetime.now(),
+                clave,
+                salida / f"muestra_{clave}.jpg",
+                destacar=["golea"],
+            )
         )
-        print(ruta)

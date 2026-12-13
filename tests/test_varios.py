@@ -156,10 +156,11 @@ def test_tarjeta_jpeg_1080x1350(tmp_path, clave):
         "Un titular bastante largo para probar que el texto se ajusta bien en varias líneas",
         "Bajada de prueba.",
         "EUROPA",
-        ["AS", "BBC Sport"],
         datetime(2026, 12, 12),
         clave,
         tmp_path / "t.jpg",
+        destacar=["titular"],
+        es_rumor=clave == "zine",
     )
     with Image.open(ruta) as img:
         assert img.format == "JPEG" and img.size == (1080, 1350)
@@ -219,3 +220,12 @@ def test_cambia_de_modelo_si_no_esta_disponible():
 
     p = P("viejo")
     assert p.generar("s", "u") == "{}" and p.modelo == "bueno"
+
+
+def test_destacadas_y_respaldo():
+    from agent.render.card import destacadas
+
+    palabras = ["BARCELONA", "GOLEA", "AL", "MÁLAGA"]
+    assert destacadas(palabras, ["golea"]) == {1}
+    assert destacadas(palabras, ["Málaga"]) == {3}
+    assert destacadas(palabras, []) == {0}  # sin indicación: la más larga

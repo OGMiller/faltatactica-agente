@@ -65,7 +65,7 @@ def componer_pie(b: Borrador, g: Grupo) -> str:
 def componer_encabezado(
     id_: str, b: Borrador, clave_paleta: str, res: Resultado, minutos: int
 ) -> str:
-    lineas = [f"📝 BORRADOR {id_} · paleta {PALETAS[clave_paleta].nombre}", "", b.titular]
+    lineas = [f"📝 BORRADOR {id_} · estilo {PALETAS[clave_paleta].nombre}", "", b.titular]
     if res.avisos:
         lineas += ["", "⚠️ " + "\n⚠️ ".join(res.avisos)]
     lineas += ["", f"Responde OK {id_} o NO {id_} (plazo {minutos // 60} h)"]
@@ -174,10 +174,11 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             b.titular,
             b.bajada,
             b.categoria,
-            g.medios,
             ahora_cl,
             clave,
             cfg.dir_salida / f"{id_}.jpg",
+            destacar=b.destacar,
+            es_rumor=b.es_rumor,
         )
         pie = componer_pie(b, g)
         encabezado = componer_encabezado(id_, b, clave, res, cfg.minutos_aprobacion)
@@ -195,6 +196,7 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             "bajada": b.bajada,
             "texto": b.texto,
             "hashtags": b.hashtags,
+            "destacar": b.destacar,
             "categoria": b.categoria,
             "paleta": clave,
             "avisos": res.avisos,

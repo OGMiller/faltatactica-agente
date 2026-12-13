@@ -13,7 +13,7 @@ tarjeta y la manda a Telegram. No publica en Instagram.
 3. **Redactar:** Gemini → Groq (respaldo). Una llamada para todas las noticias de la corrida.
 4. **Validar:** reglas editoriales + segunda pasada LLM contra la fuente + marcadores contrastados
    con football-data.org.
-5. **Tarjeta:** 1080×1350 JPEG, plantilla propia, 3 paletas que rotan en la Fase 1.
+5. **Tarjeta:** 1080×1350 JPEG, diseño propio (tipografías OFL Anton, Bricolage Grotesque y Space Mono), 3 estilos que rotan en la Fase 1: Zine, Bloque y Ácida.
 6. **Telegram:** responde `OK <id>` o `NO <id>`; sin respuesta en 2 h se marca como expirado.
 
 Corre en GitHub Actions (`.github/workflows/run.yml`): un turno cada 2 horas entre las 08:00 y las
@@ -26,7 +26,7 @@ py -V:3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 copy .env.example .env   # y completa las claves (nunca se sube)
 .\.venv\Scripts\python.exe -m agent --dry-run        # todo local, sin Telegram ni cambios en state/
-.\.venv\Scripts\python.exe -m agent.render.card      # muestras de las 3 paletas en salida/
+.\.venv\Scripts\python.exe -m agent.render.card      # muestras de los 3 estilos en salida/
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\ruff.exe check . ; .\.venv\Scripts\ruff.exe format .
 ```

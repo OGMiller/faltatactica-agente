@@ -48,6 +48,14 @@ def _hashtags(valor) -> list[str]:
     return limpios
 
 
+def _destacar(valor) -> list[str]:
+    if isinstance(valor, str):
+        valor = [valor]
+    if not isinstance(valor, list):
+        return []
+    return [str(v).strip()[:40] for v in valor if str(v).strip()][:2]
+
+
 def _partido(valor) -> dict | None:
     if not isinstance(valor, dict):
         return None
@@ -78,6 +86,7 @@ def redactar(llm: CadenaLLM, grupos: dict[str, Grupo]) -> dict[str, Borrador]:
             es_rumor=bool(item.get("es_rumor")),
             tema_sensible=bool(item.get("tema_sensible")),
             partido=_partido(item.get("partido")),
+            destacar=_destacar(item.get("destacar")),
         )
     return borradores
 

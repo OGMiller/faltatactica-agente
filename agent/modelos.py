@@ -69,3 +69,4 @@ class Borrador:
     es_rumor: bool
     tema_sensible: bool
     partido: dict | None = None
+    destacar: list[str] = field(default_factory=list)

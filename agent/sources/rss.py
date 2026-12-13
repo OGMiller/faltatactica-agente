@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import calendar
+import re
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
@@ -54,6 +55,9 @@ def _medio_y_titulo(feed: Feed, entrada) -> tuple[str, str]:
         base, sufijo = titulo.rsplit(" - ", 1)
         medio = medio or sufijo.strip()
         titulo = base.strip()
+    if medio.startswith("http"):
+        # a veces Google News entrega la URL del medio en vez del nombre
+        medio = re.sub(r"^https?://(www\.)?", "", medio).strip("/")
     return medio or "Google News", titulo
 
 

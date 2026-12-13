@@ -19,11 +19,12 @@ Formato de cada post:
 - "titular": máximo 70 caracteres, directo, sin punto final.
 - "bajada": 1 o 2 frases, máximo 180 caracteres.
 - "texto": 2 a 4 párrafos cortos para el pie de foto (máximo 900 caracteres). No incluyas hashtags ni la fuente (se agregan aparte).
+- "destacar": 1 o 2 palabras seguidas del titular, copiadas tal cual, que resumen el hecho (por ejemplo el verbo fuerte o el nombre clave). Se resaltan en la tarjeta.
 - "hashtags": entre 3 y 5, sin tildes, específicos del hecho (equipos, jugadores, competición). Evita los genéricos como #futbol.
 - "categoria": "CHILE", "LA ROJA", "CHILENOS AFUERA", "EUROPA", "CHAMPIONS" o "MERCADO".
 
 Responde SOLO con JSON válido, sin texto adicional:
-{{"borradores": [{{"id": "<id del grupo>", "titular": "...", "bajada": "...", "texto": "...", "hashtags": ["#..."], "categoria": "...", "es_rumor": false, "tema_sensible": false, "partido": {{"local": "...", "visita": "...", "goles_local": 0, "goles_visita": 0, "codigo_competicion": "PL", "fecha": "AAAA-MM-DD"}}}}]}}"""
+{{"borradores": [{{"id": "<id del grupo>", "titular": "...", "destacar": "...", "bajada": "...", "texto": "...", "hashtags": ["#..."], "categoria": "...", "es_rumor": false, "tema_sensible": false, "partido": {{"local": "...", "visita": "...", "goles_local": 0, "goles_visita": 0, "codigo_competicion": "PL", "fecha": "AAAA-MM-DD"}}}}]}}"""
 
 SISTEMA_REVISION = """Eres el verificador de datos de @Faltatactica.cl. Tu trabajo es evitar que se publiquen datos inventados.
 
