@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 
 from agent.llm import CadenaLLM
-from agent.llm.prompts import SISTEMA_REDACCION, SISTEMA_REVISION
+from agent.llm.prompts import SISTEMA_DATO, SISTEMA_REDACCION, SISTEMA_REVISION
 from agent.modelos import Borrador, Grupo
 
 
@@ -56,6 +56,21 @@ def _destacar(valor) -> list[str]:
     return [str(v).strip()[:40] for v in valor if str(v).strip()][:2]
 
 
+def _contexto(valor) -> dict:
+    if not isinstance(valor, dict):
+        return {}
+
+    def lista(clave):
+        v = valor.get(clave)
+        return [str(x).strip()[:60] for x in v if str(x).strip()][:2] if isinstance(v, list) else []
+
+    return {
+        "competicion": _texto(valor.get("competicion"), 10).upper(),
+        "equipos": lista("equipos"),
+        "jugadores": lista("jugadores"),
+    }
+
+
 def _partido(valor) -> dict | None:
     if not isinstance(valor, dict):
         return None
@@ -87,6 +102,7 @@ def redactar(llm: CadenaLLM, grupos: dict[str, Grupo]) -> dict[str, Borrador]:
             tema_sensible=bool(item.get("tema_sensible")),
             partido=_partido(item.get("partido")),
             destacar=_destacar(item.get("destacar")),
+            contexto=_contexto(item.get("contexto")),
         )
     return borradores
 
@@ -113,3 +129,22 @@ def revisar(
             problemas = [str(p) for p in item.get("problemas") or []]
             resultados[gid] = (item.get("ok") is True and not problemas, problemas)
     return resultados
+
+
+def redactar_datos(
+    llm: CadenaLLM, borradores: dict[str, Borrador], hechos: dict[str, list[str]]
+) -> dict[str, str]:
+    """Una llamada para todos: redacta "El dato" a partir de los hechos con cifras reales."""
+    casos = [
+        {"id": gid, "titular": borradores[gid].titular, "hechos": h}
+        for gid, h in hechos.items()
+        if h
+    ]
+    if not casos:
+        return {}
+    respuesta = llm.json(SISTEMA_DATO, json.dumps({"casos_dato": casos}, ensure_ascii=False))
+    return {
+        str(item.get("id", "")): _texto(item.get("dato"), 400)
+        for item in respuesta.get("datos", [])
+        if str(item.get("id", "")) in hechos
+    }

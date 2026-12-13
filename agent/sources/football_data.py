@@ -13,6 +13,8 @@ from datetime import date, timedelta
 import requests
 from rapidfuzz import fuzz
 
+from agent.sources import espn as espn_mod
+from agent.sources.equipos import canonico
 from agent.util import log, normalizar
 
 BASE = "https://api.football-data.org/v4"
@@ -80,7 +82,7 @@ class FootballData:
 
 
 def _coincide_equipo(nombre: str, equipo: dict) -> bool:
-    objetivo = normalizar(nombre)
+    objetivo = canonico(nombre)
     if not objetivo:
         return False
     for campo in ("name", "shortName", "tla"):
@@ -93,7 +95,10 @@ def _coincide_equipo(nombre: str, equipo: dict) -> bool:
 
 
 def contrastar(
-    partido: dict | None, fd: FootballData | None, hoy: date | None = None
+    partido: dict | None,
+    fd: FootballData | None,
+    hoy: date | None = None,
+    espn: espn_mod.ESPN | None = None,
 ) -> tuple[str, str]:
     """Compara el marcador redactado con football-data.
 
@@ -107,10 +112,18 @@ def contrastar(
     if not partido or partido.get("goles_local") is None or partido.get("goles_visita") is None:
         return "sin_cifras", ""
     codigo = (partido.get("codigo_competicion") or "").upper()
-    if codigo not in COMPETICIONES_GRATIS:
-        return "no_contrastable", "competición sin cobertura en football-data (gratis)"
-    if fd is None or not fd.token:
-        return "no_contrastable", "sin token de football-data"
+    if codigo in espn_mod.LIGAS:
+        if espn is None:
+            return "no_contrastable", "ESPN no disponible"
+        fuente = "ESPN"
+        buscar = espn.partidos
+    elif codigo in COMPETICIONES_GRATIS:
+        if fd is None or not fd.token:
+            return "no_contrastable", "sin token de football-data"
+        fuente = "football-data"
+        buscar = fd.partidos
+    else:
+        return "no_contrastable", "competición sin cobertura de datos (gratis)"
 
     hoy = hoy or date.today()
     try:
@@ -118,14 +131,14 @@ def contrastar(
     except ValueError:
         referencia = hoy
     try:
-        partidos = fd.partidos(
+        partidos = buscar(
             codigo,
             referencia - timedelta(days=4),
             min(referencia + timedelta(days=1), hoy + timedelta(days=1)),
         )
     except Exception as ex:
-        log.warning("football-data falló: %s", type(ex).__name__)
-        return "no_contrastable", "football-data no respondió"
+        log.warning("%s falló: %s", fuente, type(ex).__name__)
+        return "no_contrastable", f"{fuente} no respondió"
 
     local, visita = partido.get("local", ""), partido.get("visita", "")
     gl, gv = int(partido["goles_local"]), int(partido["goles_visita"])
@@ -143,5 +156,5 @@ def contrastar(
         nombre = f"{casa.get('shortName') or casa.get('name')} {real[0]}-{real[1]} {fuera.get('shortName') or fuera.get('name')}"
         if real == esperado:
             return "ok", nombre
-        return "no_cuadra", f"football-data dice {nombre}"
-    return "no_contrastable", "partido no encontrado en football-data"
+        return "no_cuadra", f"{fuente} dice {nombre}"
+    return "no_contrastable", f"partido no encontrado en {fuente}"

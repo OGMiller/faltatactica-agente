@@ -13,6 +13,9 @@ tarjeta y la manda a Telegram. No publica en Instagram.
 3. **Redactar:** Gemini → Groq (respaldo). Una llamada para todas las noticias de la corrida.
 4. **Validar:** reglas editoriales + segunda pasada LLM contra la fuente + marcadores contrastados
    con football-data.org.
+   **El dato:** agrega "📊 El dato" con cifras reales: football-data.org para Europa (tabla y
+   goleadores) y los datos públicos de ESPN para la liga chilena, Libertadores y Sudamericana. El LLM solo redacta; cada número y nombre se valida
+   contra la API y, si algo no cuadra, se usa la cifra base tal cual.
 5. **Tarjeta:** 1080×1350 JPEG, diseño propio (tipografías OFL Anton, Bricolage Grotesque y Space Mono), 3 estilos que rotan en la Fase 1: Zine, Bloque y Ácida.
 6. **Telegram:** responde `OK <id>` o `NO <id>`; sin respuesta en 2 h se marca como expirado.
 

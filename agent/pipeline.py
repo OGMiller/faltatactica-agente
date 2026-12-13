@@ -7,21 +7,23 @@ import traceback
 from datetime import UTC, datetime, timedelta
 
 from agent.config import Config
+from agent.datos import Datos, dato_de_respaldo, recolectar, validar_dato
 from agent.filter import agrupar, cargar_palabras, motivo_descarte, seleccionar, ya_cubierto
 from agent.horario import hora_chile, turno_actual
 from agent.llm import CadenaLLM, SinProveedores, crear_cadena
 from agent.modelos import Borrador, Grupo
-from agent.redaccion import redactar, revisar
+from agent.redaccion import redactar, redactar_datos, revisar
 from agent.render.card import generar_tarjeta
 from agent.render.palettes import PALETAS, paleta_para
 from agent.sources import rss
+from agent.sources.espn import ESPN
 from agent.sources.football_data import FootballData, contrastar
 from agent.state import Estado, ahora_iso, desde_iso
 from agent.telegram import Telegram, id_corto
 from agent.util import log, ocultar_secretos
 from agent.validate import Resultado, filtrar_hashtags, validar
 
-LLAMADAS_POR_CORRIDA = 2  # redacción + revisión (cada una agrupa todas las noticias)
+LLAMADAS_POR_CORRIDA = 3  # redacción + revisión + "El dato" (cada una agrupa todas las noticias)
 
 
 class FalsoLLM(CadenaLLM):
@@ -49,16 +51,21 @@ class FalsoLLM(CadenaLLM):
                     for i, g in enumerate(datos["grupos"])
                 ]
             }
+        if "casos_dato" in datos:
+            return {"datos": [{"id": c["id"], "dato": c["hechos"][0]} for c in datos["casos_dato"]]}
         return {
             "resultados": [{"id": c["id"], "ok": True, "problemas": []} for c in datos["casos"]]
         }
 
 
-def componer_pie(b: Borrador, g: Grupo) -> str:
-    """Pie de foto tal como se publicaría: texto + fuente (regla 5) + hashtags."""
-    partes = [b.texto.strip(), f"📰 Fuente: {', '.join(g.medios[:3])}"]
-    if b.hashtags:
-        partes.append(" ".join(b.hashtags))
+def componer_pie(texto: str, medios: list[str], hashtags: list[str], dato: str = "") -> str:
+    """Pie de foto tal como se publicaría: texto, "El dato", fuente (regla 5) y hashtags."""
+    partes = [texto.strip()]
+    if dato:
+        partes.append(f"📊 El dato\n{dato.strip()}")
+    partes.append(f"📰 Fuente: {', '.join(medios[:3])}")
+    if hashtags:
+        partes.append(" ".join(hashtags))
     return "\n\n".join(partes)
 
 
@@ -151,23 +158,31 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
     finally:
         estado.sumar_llamadas(llm.llamadas)
 
-    # 4. Validar, 5. tarjeta y 6. envío a Telegram
+    # 4. Validar (reglas editoriales + revisión + marcador contra football-data)
     fd = FootballData(cfg.football_data_token) if cfg.football_data_token else None
-    ahora_cl = hora_chile()
+    espn = ESPN()
+    aprobados: dict[str, tuple[Borrador, Grupo, Resultado, tuple[str, str]]] = {}
     for gid, g in por_id.items():
         b = borradores.get(gid)
         if not b:
             _marcar_grupo(estado, g, "el LLM no lo redactó")
             continue
         b.hashtags = filtrar_hashtags(b.hashtags, estado.control["hashtags_recientes"])
-        cifras = contrastar(b.partido, fd)
+        cifras = contrastar(b.partido, fd, espn=espn)
         res = validar(b, g, kw, revisiones.get(gid, (False, ["sin revisión"])), cifras)
         if not res.ok:
             motivo = "; ".join(res.motivos)
             log.info("Descartado '%s': %s", b.titular, motivo)
             _marcar_grupo(estado, g, motivo)
             continue
+        aprobados[gid] = (b, g, res, cifras)
 
+    # 4b. "El dato": cifras reales (football-data o ESPN), redactadas en una sola llamada
+    agregar_datos(llm, estado, Datos(fd, espn), aprobados)
+
+    # 5. Tarjeta y 6. envío a Telegram
+    ahora_cl = hora_chile()
+    for b, g, res, cifras in aprobados.values():
         id_ = id_corto(set(estado.borradores))
         clave = paleta_para(len(estado.borradores))
         ruta = generar_tarjeta(
@@ -180,7 +195,7 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             destacar=b.destacar,
             es_rumor=b.es_rumor,
         )
-        pie = componer_pie(b, g)
+        pie = componer_pie(b.texto, g.medios, b.hashtags, b.dato)
         encabezado = componer_encabezado(id_, b, clave, res, cfg.minutos_aprobacion)
         enlaces = "\n".join(f"• {n.medio}: {n.url}" for n in g.noticias[:4])
         if tg:
@@ -195,15 +210,44 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             "titular": b.titular,
             "bajada": b.bajada,
             "texto": b.texto,
+            "dato": b.dato,
             "hashtags": b.hashtags,
             "destacar": b.destacar,
             "categoria": b.categoria,
+            "es_rumor": b.es_rumor,
+            "contexto": b.contexto,
             "paleta": clave,
             "avisos": res.avisos,
             "medios": g.medios,
             "urls": [n.url for n in g.noticias[:5]],
             "cifras": cifras[0],
         }
+
+
+def agregar_datos(llm: CadenaLLM, estado: Estado, datos: Datos | None, aprobados: dict) -> None:
+    """Completa b.dato en cada borrador con cobertura. Nunca bloquea el envío del borrador."""
+    hechos = {gid: recolectar(datos, b) for gid, (b, *_resto) in aprobados.items()}
+    hechos = {gid: h for gid, h in hechos.items() if h}
+    if not hechos:
+        return
+    log.info("Datos: %d noticias con cifras reales", len(hechos))
+    redactados: dict[str, str] = {}
+    previas = llm.llamadas
+    try:
+        redactados = redactar_datos(llm, {gid: aprobados[gid][0] for gid in hechos}, hechos)
+    except Exception as ex:
+        log.warning("No se pudo redactar el dato: %s", ocultar_secretos(str(ex))[:200])
+    finally:
+        estado.sumar_llamadas(llm.llamadas - previas)
+    for gid, h in hechos.items():
+        b = aprobados[gid][0]
+        dato = redactados.get(gid, "")
+        problemas = validar_dato(dato, h, b) if dato else ["sin respuesta"]
+        if problemas and dato:
+            log.info(
+                "Dato de '%s' reemplazado por el hecho base: %s", b.titular, "; ".join(problemas)
+            )
+        b.dato = dato if not problemas else dato_de_respaldo(h)
 
 
 def _marcar_grupo(estado: Estado, g: Grupo, motivo: str) -> None:

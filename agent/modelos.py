@@ -70,3 +70,5 @@ class Borrador:
     tema_sensible: bool
     partido: dict | None = None
     destacar: list[str] = field(default_factory=list)
+    contexto: dict = field(default_factory=dict)  # competición, equipos y jugadores (para datos)
+    dato: str = ""  # sección "📊 El dato" (cifras de football-data)

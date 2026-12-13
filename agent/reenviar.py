@@ -16,6 +16,7 @@ from datetime import UTC, datetime, timedelta
 
 from agent import config
 from agent.horario import hora_chile
+from agent.pipeline import componer_pie
 from agent.render.card import generar_tarjeta
 from agent.render.palettes import PALETAS, paleta_para
 from agent.state import Estado, ahora_iso, desde_iso
@@ -46,13 +47,6 @@ def elegir(estado: Estado, pedidos: list[str], horas: int = 24) -> list[str]:
     return ids
 
 
-def pie_de_foto(b: dict) -> str:
-    partes = [b["texto"].strip(), f"📰 Fuente: {', '.join(b['medios'][:3])}"]
-    if b.get("hashtags"):
-        partes.append(" ".join(b["hashtags"]))
-    return "\n\n".join(partes)
-
-
 def encabezado(nuevo: str, original: str, b: dict, clave: str, minutos: int) -> str:
     lineas = [
         f"📝 BORRADOR {nuevo} · estilo {PALETAS[clave].nombre}",
@@ -80,14 +74,15 @@ def reenviar(cfg, estado: Estado, tg: Telegram | None, ids: list[str]) -> list[s
             clave,
             cfg.dir_salida / f"{nuevo}.jpg",
             destacar=b.get("destacar") or [],
-            es_rumor="rumor" in b.get("avisos", []),
+            es_rumor=b.get("es_rumor", "rumor" in b.get("avisos", [])),
         )
         enlaces = "\n".join(f"• {u}" for u in b.get("urls", [])[:4])
+        pie = componer_pie(b["texto"], b["medios"], b.get("hashtags", []), b.get("dato", ""))
         if tg:
             tg.enviar_borrador(
                 ruta,
                 encabezado(nuevo, original, b, clave, cfg.minutos_aprobacion),
-                f"{pie_de_foto(b)}\n\n———\nFuentes:\n{enlaces}",
+                f"{pie}\n\n———\nFuentes:\n{enlaces}",
             )
         else:
             log.info("[dry-run] %s -> %s (%s) %s", original, nuevo, clave, ruta)

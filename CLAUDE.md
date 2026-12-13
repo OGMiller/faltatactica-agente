@@ -16,7 +16,8 @@ Costo objetivo: **USD 0/mes** (solo planes gratuitos).
 
 - **Fase 0 (cuentas) completada el 12-dic-2026:** 7 secretos y 2 variables cargados en GitHub.
 - **Fase 1 · solo borradores: implementada el 12-dic-2026** (17 feeds aprobados, Python 3.12 en `.venv`). El agente NO publica en Instagram; envía cada borrador a Telegram. Pendiente: primera corrida real en Actions y 3 días de borradores para el checkpoint.
-- football-data.org gratis no cubre liga chilena, Libertadores ni Sudamericana: esas cifras van a Telegram con aviso "no contrastable" (decisión de Matías, 12-dic-2026).
+- football-data.org gratis no cubre liga chilena, Libertadores ni Sudamericana. Desde el 13-dic-2026 esas tablas y marcadores salen de los datos públicos de ESPN (sin clave, no oficial; API-Football gratis no sirve: solo temporadas 2022–2024). Si ESPN falla, las cifras van a Telegram con aviso "no contrastable" (decisión de Matías, 12-dic-2026).
+- "📊 El dato" (13-dic-2026): análisis con cifras reales de football-data o ESPN, validado número por número. Nada del agente puede depender del PC de Matías: todo corre en GitHub.
 - No avances de fase sin confirmación explícita de Matías.
 
 ## 3. Secretos (GitHub → Settings → Secrets and variables → Actions)
