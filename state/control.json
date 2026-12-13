@@ -33,12 +33,22 @@
   "#brereton",
   "#sheffieldunited",
   "#burnley",
-  "#championship"
+  "#championship",
+  "#deporteslaserena",
+  "#felipegutierrez",
+  "#copasudamericana",
+  "#colocolo",
+  "#udechile",
+  "#copachile",
+  "#superclasico",
+  "#chelsea",
+  "#manchestercity",
+  "#colepalmer"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 4
+  "2026-12-13": 6
  },
- "telegram_offset": 568294907,
- "ultimo_turno": "2026-12-13T08"
+ "telegram_offset": 568294909,
+ "ultimo_turno": "2026-12-13T10"
 }
