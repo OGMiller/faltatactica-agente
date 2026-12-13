@@ -118,6 +118,45 @@
    "https://www.latercera.com/el-deportivo/noticia/italia-supera-a-espana-y-gana-el-primer-mundial-sub-17-de-su-historia/"
   ]
  },
+ "9PAR": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según Teletrece, se instaló la duda sobre un presunto autogol de Vozinha en la apertura de la cuenta para la U en la final.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Universidad de Chile"
+   ],
+   "jugadores": [
+    "Vozinha"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "abrió la cuenta"
+  ],
+  "enviado": "2026-12-13T22:31:21+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "hashtags": [
+   "#UniversidadDeChile",
+   "#Vozinha",
+   "#FutbolChileno"
+  ],
+  "medios": [
+   "Teletrece"
+  ],
+  "paleta": "bloque",
+  "texto": "⚡ La apertura del marcador para Universidad de Chile en el duelo decisivo generó debate. Según expuso Teletrece, la conquista que significó el 1-0 azul dejó dudas sobre la autoría del tanto, planteando si la acción concluyó en autogol de Vozinha.",
+  "titular": "La U abrió la cuenta en la final con jugada de Vozinha",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQW9ncXczYkJaMF9ZLTlWRlR1cllRWXRuU1BzTDZrN1d0eEdERTZyZ1JqYm5WbFpleTV5NTdDUmdpbmFnZ3dPRHdMZEd0NTJqM3FYVm0xN2hMYmNmOXhoeTFiTUpvTm9ieUVwQXFsc3JNa24xVGx3cy1WNmFZNUdhcTBjMXgzVTU5SUE?oc=5"
+  ]
+ },
  "AUQ7": {
   "avisos": [
    "posible rumor ('candidato' en la fuente)"
@@ -234,7 +273,7 @@
   ],
   "enviado": "2026-12-13T22:19:29+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#LaLiga",
    "#RealMadrid",
@@ -247,11 +286,52 @@
    "Mundo Deportivo"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-13T22:29:37+00:00",
   "texto": "En España, Real Madrid consiguió una aplastante victoria tras imponerse con claridad por 5-0 frente a Osasuna.\n\nPor su parte, en otro de los compromisos de La Liga EA Sports, Real Sociedad logró festejar luego de superar por 2-0 a Getafe.",
   "titular": "Real Madrid goleó y Real Sociedad sumó de a tres",
   "urls": [
    "https://as.com/futbol/primera/real-madrid-osasuna-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
    "https://www.mundodeportivo.com/futbol/laliga/20261213/1004260769/real-sociedad-getafe-directo-sigue-partido-laliga-ea-sports-vivo.html"
+  ]
+ },
+ "BUNC": {
+  "avisos": [],
+  "bajada": "La delantera del Liverpool anotó cuatro tantos en apenas 16 minutos durante la victoria sobre Birmingham City.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Liverpool",
+    "Birmingham City"
+   ],
+   "jugadores": [
+    "Beata Olsson"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "récord histórico"
+  ],
+  "enviado": "2026-12-13T22:31:18+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "hashtags": [
+   "#Liverpool",
+   "#BeataOlsson",
+   "#WSL",
+   "#ManchesterCity"
+  ],
+  "medios": [
+   "BBC Sport",
+   "The Guardian"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ Una jornada brillante se vivió en la Women’s Super League. Beata Olsson se transformó en la gran figura de la fecha tras convertir cuatro goles en apenas 16 minutos de la etapa inicial, estableciendo un nuevo récord en el certamen durante el festejo de Liverpool ante Birmingham City.\n\n⚽ El fin de semana en Inglaterra también estuvo marcado por el tropiezo del Manchester City, elenco que igualó 2-2 frente a Crystal Palace y quedó a cuatro unidades de distancia del Chelsea.",
+  "titular": "Beata Olsson firma un récord histórico en Inglaterra",
+  "urls": [
+   "https://www.bbc.co.uk/sport/football/videos/cqglr79yz5dlo?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl"
   ]
  },
  "C2UE": {
@@ -290,6 +370,43 @@
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZU9ucGVOd1pLcXZWX3lhSXZWdGEteUh3N0JUT1dPaVN4U29nd0xxQktUcUgxYzNKbml1UUZhY0Qya2hRN3NCZGhHZ3l6THA5MEx3MFU4Zk5YVy1DeUd4dFRCRGpfWU92cjFpa1NiLUxwYTFJZS1WZ2pvTF82MEVCeVB1aGtrRzVmcko5LUR0Wnc0R2QxYkNtTndjX0xVUmpiREVqVGN4cEbSAa4BQVVfeXFMT3FHQlVhLUV5QkJuTnFtUi12M05mcHdyQjgyZnBJdGpITVk1LW5VWmNOZ2ZESjFhZjdmUWFqMjFNX2hYRzFiT3ZJekFMUTVqeXhRcDZ3eTRkRDlYYWh6cmZvaEh6UFdZTkQ1QVkzdWxMUjBncjZHMkdTLVlYeWdHVndOMGdkaUJ3SEs2c3MtejN5ZVE1VkNpdnh0bzV3d1hvdWJJYnUtODBHbVJ4d213?oc=5",
    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFNhRnlxMDhLc1BBSkREOTZoSll1eUNwelZPLVBQZW12d01jUy0xU0Q3Z3VuSVEzUXY0ZWFsVjduSjZFSjNucGRtbjJPUW1LdnBtd1JSbUZ2S2JWUlRNQUdhT1JCSHZ5NFZMRzZRVVNsZXhFeVBWY21vaVA4TDNNVHY4MmJ0NWZGU21FRmhleDVWTWh5eC1rTExaWWN3bTZlSnZ0aHJEcEVtZXBwdDFLQ3pvVU96SXF4TmpfZWRBTTFGaXR0TU85Y01aTWMwRlFTZ1FDZXd0SlZCaXdBX1RKM2s5TdIB9wFBVV95cUxPcjhfRUkyRUw4UE9INDZ4Y2dNclRRdEp6SFN6ajFfdUY4WFF2SFd2aExWVTJaSGlNcm1OZGpyN1RBaU84NmJHa1RtdUZ5MW9OVVppWnBNUnluWXRqd3pSVlFOcllQRGdMZlBpcVVOYjRNdE5wVklOT1h5d3AxT0Q2NjJGOXpBa2NDcFEwaWROTnp5NVNXZ3RYZWdyUTVZZGRFb1JEQkdwdmItS1ZpRWdwUUlveTBsWldVSlNkMjBJNGRYbWtzS1gzLS1Eekd2ZEdSZjZnS2FIOTk0MHBqUEFfbkhwblZnclhFVU41SjdwNk5QNmFnMExN?oc=5",
    "https://www.adnradio.cl/2026/12/11/pellegrini-explica-su-reunion-con-cordova-y-entrega-dato-clave-que-podria-acercarlo-a-la-roja-el-primero-de-enero/"
+  ]
+ },
+ "CML2": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según Bolavip Chile, un futbolista albo fue blanco de duros cuestionamientos durante la primera mitad del choque frente a la U.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Colo Colo",
+    "Universidad de Chile"
+   ],
+   "jugadores": []
+  },
+  "dato": "Colo Colo es 1° del Campeonato Nacional con 65 puntos y tiene el mejor ataque con 64 goles, sacándole 8 puntos a U de Chile. 🎯",
+  "destacar": [
+   "críticas"
+  ],
+  "enviado": "2026-12-13T22:31:20+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "hashtags": [
+   "#ColoColo",
+   "#UniversidadDeChile"
+  ],
+  "medios": [
+   "Bolavip Chile"
+  ],
+  "paleta": "zine",
+  "texto": "🗣️ De acuerdo a lo publicado por Bolavip Chile, un jugador del Cacique concentró los reproches de los hinchas a lo largo del primer tiempo en el compromiso ante Universidad de Chile.\n\nEl medio expuso las reacciones de los fanáticos, donde incluso se afirmó que el futbolista en cuestión no está para competir en la Copa Libertadores.",
+  "titular": "Lluvia de críticas contra jugador de Colo Colo ante la U",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONDJIc3pucGhrV1M0VzhMYlU3WHBSd0NWUWtERF9waHNpeEJhQkdndTFUaENZVzFXSFFCTnpnMzQ1LUt2eERzMm1HS3VXQ2gyZnJmT3pzVTlfWWpSNy1FMExkMnU2NzJpUkpvNUhNZmM1RTNHMFdLX3kyYmtEQlpaQ1lyT3NmVzlEUmcyb3p0ejZVNDJEOGh1dTY0MWFhR1UxSmJtVm42LWQ2UHBsSXpmdHpieVBaU1RRSzI3LW4yRVA4T3JrZU1XbGNNbVh0blVoTVHSAdcBQVVfeXFMTkpwbFN1R0piWl9XWlVDSE5KRXZ4SU9wbGh2UkhfTWZlZlMwR21EU1hqOUR2QWdvXzhKMXExOFFySThMQW9Dam4zZmxvckd0VExHMURzTGk0S19sUVctZnd0RXRnZDRQandtMGl0aTZWSmlNejFmMnRJZU5rVWdwb2E0eWF2eFh3QUc0cXhqUUZsUXZiX2ZfaDY1c2xjYWZLTHZLUkdMaUxWWFVzMTMxd0hyZmFrNGh6enhQVnduYy1ySnNWeUM3ZkxGQnMyMTRmZ1ZHdFdTZ28?oc=5"
   ]
  },
  "DT4P": {
@@ -341,7 +458,7 @@
   ],
   "enviado": "2026-12-13T22:19:32+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#Milad",
    "#ANFP",
@@ -351,6 +468,7 @@
    "ADN Radio"
   ],
   "paleta": "bloque",
+  "respuesta": "2026-12-13T22:29:37+00:00",
   "texto": "Según informó ADN Radio, el presidente saliente de la ANFP, Milad, respaldó la gira que realiza Córdova y su encuentro con Pellegrini, afirmando que todo se encuentra dentro de la planificación establecida.\n\nEn la misma línea, el directivo entregó explicaciones sobre las razones de la demora para fijar el compromiso relativo al cupo Chile 4 de la Copa Libertadores.",
   "titular": "Milad respaldó la gira de Córdova y su cita con Pellegrini",
   "urls": [
@@ -622,7 +740,7 @@
   ],
   "enviado": "2026-12-13T22:19:30+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#HarryKane",
    "#Inglaterra",
@@ -634,6 +752,7 @@
    "The Guardian"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-13T22:29:37+00:00",
   "texto": "Harry Kane sumó un nuevo galardón a su carrera. El capitán de Inglaterra fue coronado como la Personalidad Deportiva del Año 2026 por la BBC, además de recibir el reconocimiento a Futbolista Masculino del Año, superando a la velocista Amy Hunt y a Matt Weston.\n\nCon 33 años, es el primer jugador masculino de fútbol en conseguir este premio desde 2009. El delantero coronó un período en el que llevó a su elenco a semifinales de la Copa del Mundo, superó el registro de 125 duelos internacionales de Peter Shilton y conquistó el Balón de Oro de la FIFA.",
   "titular": "Harry Kane fue elegido Personalidad Deportiva del Año",
   "urls": [

@@ -17,6 +17,12 @@
   "t": "Manu Fernández: “Ahora captamos jugadores más temprano para mejorar a la Sub-17”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "006b8e8f9c3a3d2d": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "El Manchester United perdió con el último de la Premier League y continúa en zona de descenso: el gesto del final de Pochettino",
+  "ts": "2026-12-13T22:29:41+00:00"
+ },
  "01199361b77266fc": {
   "estado": "candidata",
   "motivo": "",
@@ -2112,8 +2118,8 @@
   "ts": "2026-12-13T18:03:02+00:00"
  },
  "4996e7348d80c98d": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador CML2",
   "t": "Este es el jugador de Colo Colo más criticado en el primer tiempo ante la U: “No está para la Libertadores”",
   "ts": "2026-12-13T22:18:09+00:00"
  },
@@ -2266,6 +2272,12 @@
   "motivo": "",
   "t": "Terzic: \"El trabajo duro se está convirtiendo en resultados\"",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "4f23e718d61df8f9": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "\"Jugando para ellos\": el \"villano\" de los hinchas en la final Colo Colo vs. Universidad de Chile",
+  "ts": "2026-12-13T22:29:41+00:00"
  },
  "4f2797656e2b6d2d": {
   "estado": "candidata",
@@ -2772,8 +2784,8 @@
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "5f9046120d8a5c05": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador 9PAR",
   "t": "¿Autogol de Vozinha?: Así fue el 1-0 de la \"U\" en la final",
   "ts": "2026-12-13T22:18:09+00:00"
  },
@@ -2786,7 +2798,7 @@
  "5ff42c88337e1c2a": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
-  "t": "Las tortasde dulces__victoria2 también fueron aplaudidas en la Gala del Copihue",
+  "t": "Las tortas de dulces__victoria2 también fueron aplaudidas en la Gala del Copihue",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "60d98fb3004afb22": {
@@ -2928,8 +2940,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "658547be45b6705e": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador BUNC",
   "t": "Olsson scores four in 16 minutes as Liverpool beat Birmingham",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -3749,6 +3761,12 @@
   "t": "España - Italia: resultado, resumen y goles | Final Mundial sub-17 de fútbol",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "828d0216bc755d37": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Papers: Man Utd legend says players are in a relegation dogfight",
+  "ts": "2026-12-13T22:29:41+00:00"
+ },
  "82aa28b7da4804cc": {
   "estado": "procesada",
   "motivo": "borrador B6P2",
@@ -4492,6 +4510,12 @@
   "motivo": "",
   "t": "Joshua avoids broken jaw during win over Fury",
   "ts": "2026-12-13T18:03:02+00:00"
+ },
+ "a17db77cdea64673": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Impacto: trabajador agrícola encuentra restos humanos en predio de Los Ángeles",
+  "ts": "2026-12-13T22:29:41+00:00"
  },
  "a18b3e516b3314bc": {
   "estado": "candidata",
@@ -5364,8 +5388,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "bc7f652a8dddbbde": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador BUNC",
   "t": "WSL roundup: Manchester City falter again and Olsson hits four in 16 minutes for Liverpool",
   "ts": "2026-12-13T15:04:39+00:00"
  },
@@ -6172,6 +6196,12 @@
   "motivo": "",
   "t": "El selecto club de los que no conocen el abismo",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "d883422919d7772e": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+  "ts": "2026-12-13T22:29:41+00:00"
  },
  "d8bea0bb4a5dba59": {
   "estado": "candidata",
