@@ -1,12 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#mls",
-  "#chilenosporelmundo",
-  "#arturovidal",
-  "#cacique",
-  "#vamoscolocolo",
-  "#rangersfc",
   "#hibernian",
   "#scottishleaguecup",
   "#futbolinternacional",
@@ -50,12 +44,18 @@
   "#universidaddechile",
   "#universidaddechile",
   "#vozinha",
-  "#futbolchileno"
+  "#futbolchileno",
+  "#copachile",
+  "#copachile2026",
+  "#atleticodemadrid",
+  "#valenciacf",
+  "#ohiggins",
+  "#capodeprovincia"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 20
+  "2026-12-13": 23
  },
- "telegram_offset": 568294928,
+ "telegram_offset": 568294931,
  "ultimo_turno": "2026-12-13T18"
 }

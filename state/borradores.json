@@ -1,4 +1,41 @@
 {
+ "22UG": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según RedGol, uno de los máximos anotadores del Capo de Provincia cerró su etapa con sentidas palabras de despedida.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "O'Higgins"
+   ],
+   "jugadores": []
+  },
+  "dato": "O'Higgins es 12° del Campeonato Nacional con 35 puntos en 30 partidos (10 triunfos, 5 empates y 15 derrotas).",
+  "destacar": [
+   "dice adiós"
+  ],
+  "enviado": "2026-12-13T23:01:29+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#OHiggins",
+   "#CapoDeProvincia"
+  ],
+  "medios": [
+   "RedGol"
+  ],
+  "paleta": "bloque",
+  "texto": "🗣️ \"Viví momentos hermosos y durísimos\", expresó uno de los artilleros que integró el podio de goleadores de O’Higgins al momento de sellar su salida de la institución rancagüina.\n\nSegún reportó RedGol, el atacante culminó su vínculo con la escuadra celeste, dejando un registro destacado entre los máximos anotadores recientes antes de tomar un nuevo rumbo.",
+  "titular": "Goleador dice adiós a O'Higgins tras su paso celeste",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaHBYYllVSV82ck5hX0lubXZVU05PYnpURXpTRVBUOTlxc2NUVGt2Z0dad1kwV1kzQVRlOEFYZlZtNzUxNG5IaFVwUVg4bUJycDBlMTNLdmVaR1FxdS10VHhENm5EUWgwMGg3c3Bja3dJMnlBLXZBd05PdWVxOTRmeExTLWRrTFJ1RXlaX3hJY3NsVjZBbDhQMjh2THpaMzctVWFWajR1ZEPSAa4BQVVfeXFMTmVlSmtPaFpqTVFiMmhIX3ljSGtwUGlPbFRjRnMyaHFsYmNXQXJqNDNNNDc3UWxCaVBNaUtGRV9DWXFFekVSWUVoOUx3Z3lBNU5YMjNfUV9mMTc2bTJGOXgwSVBZNHI2emlZYzZncUx5X0JOUGJSUG15b3VIbUFuZlFITFFYbWxZRHNTNThaczlSeUZtbDRxcThuR0dkSVg4Y2NacGVOTlBPb3lLYy1R?oc=5"
+  ]
+ },
  "4DGV": {
   "avisos": [],
   "bajada": "Los viñamarinos aceptaron disputar el cupo al Chile 4 ante la UC en Las Condes, aunque criticaron que no sea en cancha neutral.",
@@ -118,6 +155,51 @@
    "https://www.latercera.com/el-deportivo/noticia/italia-supera-a-espana-y-gana-el-primer-mundial-sub-17-de-su-historia/"
   ]
  },
+ "9FQG": {
+  "avisos": [],
+  "bajada": "La escuadra dirigida por Diego Pablo Simeone no logró imponerse y firmó tablas frente a los ches en el Metropolitano.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "PD",
+   "equipos": [
+    "Atlético de Madrid",
+    "Valencia"
+   ],
+   "jugadores": [
+    "Diego Pablo Simeone"
+   ]
+  },
+  "dato": "Con este resultado, el Atleti marcha 3° de LaLiga con 35 puntos en 17 partidos y queda a 13 puntos del líder, Barça. 📉",
+  "destacar": [
+   "igualó"
+  ],
+  "enviado": "2026-12-13T23:01:27+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "25th Laureus World Sports Awards - Red Carpet - Diego Simeone - 240422 192621-2 (cropped).jpg",
+   "autor": "Barcex",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Diego Pablo Simeone",
+   "qid": "Q258115"
+  },
+  "hashtags": [
+   "#AtleticoDeMadrid",
+   "#ValenciaCF"
+  ],
+  "medios": [
+   "Mundo Deportivo",
+   "AS"
+  ],
+  "paleta": "zine",
+  "texto": "⚡ El Atlético de Madrid de Diego Pablo Simeone no pudo desequilibrar el trámite y terminó igualando frente al Valencia en el Estadio Metropolitano.\n\nEl cruce entre ambos elencos trajo al recuerdo a grandes figuras de la historia que lucieron las dos casaquillas a lo largo de sus trayectorias profesionales, entre ellos David Villa, Rubén Baraja y Enrique Collar.",
+  "titular": "Atlético de Madrid igualó con Valencia en casa",
+  "urls": [
+   "https://www.mundodeportivo.com/futbol/atletico-madrid/20261213/1004262592/1x1-atletico-madrid-valencia.html",
+   "https://as.com/futbol/fotorrelato/jugadores-que-han-defendido-la-camiseta-del-atletico-de-madrid-y-del-valencia-f202612-f/"
+  ]
+ },
  "9PAR": {
   "avisos": [
    "una sola fuente: atribuido como rumor",
@@ -141,7 +223,7 @@
   ],
   "enviado": "2026-12-13T22:31:21+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#UniversidadDeChile",
    "#Vozinha",
@@ -151,6 +233,7 @@
    "Teletrece"
   ],
   "paleta": "bloque",
+  "respuesta": "2026-12-13T22:59:58+00:00",
   "texto": "⚡ La apertura del marcador para Universidad de Chile en el duelo decisivo generó debate. Según expuso Teletrece, la conquista que significó el 1-0 azul dejó dudas sobre la autoría del tanto, planteando si la acción concluyó en autogol de Vozinha.",
   "titular": "La U abrió la cuenta en la final con jugada de Vozinha",
   "urls": [
@@ -315,7 +398,7 @@
   ],
   "enviado": "2026-12-13T22:31:18+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#Liverpool",
    "#BeataOlsson",
@@ -327,6 +410,7 @@
    "The Guardian"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-13T22:59:58+00:00",
   "texto": "⚡ Una jornada brillante se vivió en la Women’s Super League. Beata Olsson se transformó en la gran figura de la fecha tras convertir cuatro goles en apenas 16 minutos de la etapa inicial, estableciendo un nuevo récord en el certamen durante el festejo de Liverpool ante Birmingham City.\n\n⚽ El fin de semana en Inglaterra también estuvo marcado por el tropiezo del Manchester City, elenco que igualó 2-2 frente a Crystal Palace y quedó a cuatro unidades de distancia del Chelsea.",
   "titular": "Beata Olsson firma un récord histórico en Inglaterra",
   "urls": [
@@ -394,7 +478,7 @@
   ],
   "enviado": "2026-12-13T22:31:20+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#ColoColo",
    "#UniversidadDeChile"
@@ -403,6 +487,7 @@
    "Bolavip Chile"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-13T22:59:58+00:00",
   "texto": "🗣️ De acuerdo a lo publicado por Bolavip Chile, un jugador del Cacique concentró los reproches de los hinchas a lo largo del primer tiempo en el compromiso ante Universidad de Chile.\n\nEl medio expuso las reacciones de los fanáticos, donde incluso se afirmó que el futbolista en cuestión no está para competir en la Copa Libertadores.",
   "titular": "Lluvia de críticas contra jugador de Colo Colo ante la U",
   "urls": [
@@ -473,6 +558,41 @@
   "titular": "Milad respaldó la gira de Córdova y su cita con Pellegrini",
   "urls": [
    "https://www.adnradio.cl/2026/12/13/esta-dentro-de-la-planificacion-que-tenemos-milad-defiende-la-gira-de-cordova-y-su-reunion-con-pellegrini/"
+  ]
+ },
+ "EY5C": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según 365Scores, se analiza el incentivo que obtendrá el equipo que logre levantar el trofeo en la edición 2026 del certamen criollo.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [],
+   "jugadores": []
+  },
+  "dato": "",
+  "destacar": [
+   "Copa Chile"
+  ],
+  "enviado": "2026-12-13T23:01:19+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#CopaChile",
+   "#CopaChile2026"
+  ],
+  "medios": [
+   "365Scores"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ La edición de Copa Chile 2026 pone sobre la mesa el tema de los beneficios que tendrá el flamante monarca de la competición tradicional.\n\nSegún detalló 365Scores, surge la incógnita sobre la recompensa deportiva y económica que se otorgará al cuadro que termine festejando en dicho certamen criollo.",
+  "titular": "Copa Chile 2026 y el premio para el monarca",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE91NXRQSk5DbVpJQXhadmJ3M194b2NvdlBwZ0RBaVBTeEZDSlVhOEw4cXBuUldRVWpKdnpKQUU4a3VnMFRsTnJKYi0wcUVBU2xrbDM1SV9VWTYyU2FIVk5JaHA3bDRfdjRZVzlJN1ZHVWpDaWwy?oc=5"
   ]
  },
  "FCQQ": {

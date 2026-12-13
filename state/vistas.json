@@ -65,6 +65,18 @@
   "t": "A los 83 años falleció Jorge González Evans, tecladista original de Los Ángeles Negros",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "01d58c058ee39e23": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Raúl Moro: \"Nos han sometido durante casi todo el partido\"",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
+ "02ae60696dd95b0a": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Gouiri lidera el triunfo del Marsella en Lyon",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "02b16df85e720a45": {
   "estado": "candidata",
   "motivo": "",
@@ -204,8 +216,8 @@
   "ts": "2026-12-13T15:04:39+00:00"
  },
  "0592f3b7a67c1166": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador 22UG",
   "t": "Estuvo en el podio de goleadores de O’Higgins y se despide del club: “Viví momentos hermosos y durísimos”",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -322,6 +334,12 @@
   "motivo": "no es de fútbol",
   "t": "“Es como una luna de miel”: Mónica Godoy reveló dinámica de su amor a distancia con buenmozo español",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "097cb042ee0b3a12": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Este es el único canal de TV que transmite Universidad Católica - Everton: a qué hora juega, TV, canal y cómo",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "09b2a5de46b08464": {
   "estado": "candidata",
@@ -929,6 +947,12 @@
   "t": "La medida que deberán cumplir los hinchas de Colo Colo y la U para entrar a la final de la Copa Chile",
   "ts": "2026-12-12T23:41:00+00:00"
  },
+ "1fc1adc6c9c6f8cc": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Gabriel Castellón atajó penal de Romero en la final: Mira el video",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "1fd51032ef217d26": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -1428,8 +1452,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "327e2c0676497124": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "Polémica, análisis y reacciones del Real Madrid 5-0 Osasuna de LaLiga EA Sports",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -1570,6 +1594,12 @@
   "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "“Estuve cerca de volver a la selección chilena... Quería tener un último baile con Vidal, Alexis, Bravo y Arán",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "37f96f00724fffa0": {
+  "estado": "procesada",
+  "motivo": "borrador EY5C",
+  "t": "Copa Chile 2026: qué premio recibe el campeón",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "38616a51a3670105": {
   "estado": "descartada",
@@ -1786,6 +1816,12 @@
   "motivo": "no es de fútbol",
   "t": "“La decisión de hacer pública mi separación…”: la petición de Daniela Nicolás tras anunciar su quiebre matrimonial",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "3c93a8edd4f23e8c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El FC Barcelona y el presidente Laporta dan su pésame por la muerte de Pasqual Maragall",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "3d2981f3ae76fab5": {
   "estado": "descartada",
@@ -2027,6 +2063,12 @@
   "t": "Osorio, figura en Crystal Palace: aprovecha insólito error de la saga del Manchester United para sumar su segunda asistencia en el partido",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "46c33abe839357e2": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Real Madrid - Osasuna, en imágenes",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "46e0de04febf6b72": {
   "estado": "procesada",
   "motivo": "borrador R7XJ",
@@ -2044,6 +2086,12 @@
   "motivo": "no es de fútbol",
   "t": "La indignación de Pamela Lagos tras rumor sobre programa de Carmen Gloria Arroyo: “Difunden mentiras”",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "474889237b8ad4e1": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "EN VIVO | San Luis vs D. Antofagasta por Campeonato Ascenso: minuto a minuto",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "479b171cec35855e": {
   "estado": "descartada",
@@ -2099,6 +2147,12 @@
   "t": "“Para clasificar al mundial del 2082”: hinchas temen que Chile queme a Pellegrini",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "48de279c1fb4fc4d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Dos golazos de Arnu dan un sufrido triunfo al Valladolid",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "48e7a93bf9bb6322": {
   "estado": "candidata",
   "motivo": "",
@@ -2122,6 +2176,12 @@
   "motivo": "borrador CML2",
   "t": "Este es el jugador de Colo Colo más criticado en el primer tiempo ante la U: “No está para la Libertadores”",
   "ts": "2026-12-13T22:18:09+00:00"
+ },
+ "49a8aa2d3d8f613b": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Darío Osorio brilla en la Premier y activa millonaria cláusula en el Crystal Palace: la U se frota las manos",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "49d5d048993af052": {
   "estado": "candidata",
@@ -2230,6 +2290,12 @@
   "motivo": "",
   "t": "1-2: El Barça gana con sufrimiento al colista Valencia",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "4cd72116951d418a": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Copa Chile 2026: Colo Colo y U de Chile confirman sus formaciones para la final",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "4cefd16239a238c9": {
   "estado": "procesada",
@@ -2795,6 +2861,12 @@
   "t": "0-0/4-5: Mamelodi sorprende a Palmeiras en los penaltis y se las verá con el PSG en la final",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "5f9b0b78db7b88ce": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Osorio da dos asistencias ante el United y activa su compra en el Palace",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "5ff42c88337e1c2a": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -2939,6 +3011,12 @@
   "t": "Tras protagonizar tres accidentes consecutivos, Jack Doohan volvió a probar en la Súper Fórmula de Japón: “Intenté de verdad controlar el ri",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "65263901f6cb0e25": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "El 1X1 del Real Madrid ante Osasuna",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "658547be45b6705e": {
   "estado": "procesada",
   "motivo": "borrador BUNC",
@@ -3076,6 +3154,12 @@
   "motivo": "",
   "t": "1-0. El Madrileño se vuelve de vacío del mejor local del campeonato",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "6c0320a9e24381aa": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Mucho Arnu para un Tenerife inofensivo",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "6c1dcdc3f35a6cba": {
   "estado": "candidata",
@@ -3485,6 +3569,12 @@
   "t": "¿Quién transmite Crystal Palace vs Manchester United? Horario, canal y dónde ver EN VIVO por la Premier League 2026",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "7965d8d184656e68": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Cómo ver hoy el Superclásico entre Universidad de Chile y Colo Colo",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "797a1526b9121138": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -3692,7 +3782,7 @@
  "7f8933d05d964909": {
   "estado": "candidata",
   "motivo": "",
-  "t": "\"Estoy preocupado igual que la gente, el club y el ambiente”",
+  "t": "Simeone: “Yo estoy preocupado igual que la gente, el club y el ambiente”",
   "ts": "2026-12-13T18:03:02+00:00"
  },
  "7fea8ca7c6935409": {
@@ -3773,6 +3863,12 @@
   "t": "Manuel Pellegrini confirmó reunión con Nicolás Córdova y así reaccionaron en España",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "82da9f423f297974": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ferland Mendy vuelve a jugar después de más de siete meses",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "830aec1378b536e9": {
   "estado": "candidata",
   "motivo": "",
@@ -3832,6 +3928,12 @@
   "motivo": "",
   "t": "Burnham releases list of 54 events showing dealings with Manchester City",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "855730877bfa9b9d": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Italia derrotó a España por 3-1 y ganó por primera vez el Mundial Sub 17: la participación de un árbitro argentino",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "856af5d42ed9bd6f": {
   "estado": "candidata",
@@ -4379,6 +4481,12 @@
   "t": "Crystal Palace vs. Manchester United: horario y dónde ver en Chile a Darío Osorio por la Premier League",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "9d34f1916683ff76": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Dos partidos cierran la jornada 16 en el grupo 2 de Primera Federación. Vencen Murcia y Hércules",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "9d717609c96d2dff": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -4390,6 +4498,12 @@
   "motivo": "",
   "t": "Iraola se topa con Trafford",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "9e1bf2df9a27c3c4": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Carlos Espí: \"Intento estar preparado y aprovechar las oportunidades\"",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "9e4210859accd455": {
   "estado": "candidata",
@@ -4859,6 +4973,12 @@
   "t": "Las previas de los partidos de este domingo en 2ª Federación. El Terrassa juega en casa y el Olot y el Girona B, fuera",
   "ts": "2026-12-12T23:41:00+00:00"
  },
+ "abe105bf3103ce0c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Match of the Day",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "abe52f6d57bc11c7": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -4967,6 +5087,12 @@
   "t": "Yastin Cuevas podría dejar Colo-Colo en 2027",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "ae5f8477f68fb81d": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Resumen y goles del Real Madrid vs. Osasuna, jornada 16 de LaLiga EA Sports",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "ae98214254820a25": {
   "estado": "candidata",
   "motivo": "",
@@ -5032,6 +5158,12 @@
   "motivo": "",
   "t": "Surgió en Central, jugó en River y una lesión lo obligó a retirarse joven: hoy se dedica a la ayuda social mientras espera volver a dirigir",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "afa252057d5bf3ea": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El madridismo pide 'un' Vinicius por Navidad",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "afc0540964f5795a": {
   "estado": "candidata",
@@ -5513,6 +5645,12 @@
   "t": "Braulio confirma el caso Elliott",
   "ts": "2026-12-13T15:04:39+00:00"
  },
+ "c0d5e4278531b532": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Van Veen and Anderson breeze through with dominant wins at Ally Pally",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "c0e502b435a34b50": {
   "estado": "candidata",
   "motivo": "",
@@ -5766,9 +5904,9 @@
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "ca549ccda940c9d2": {
-  "estado": "candidata",
-  "motivo": "",
-  "t": "El Madrid se gusta ante Osasuna",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Real Madrid - Osasuna | Resultado, resumen y clasificación de LaLiga EA Sports Primera división de fútbol",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "ca5d083538ed34da": {
@@ -6083,6 +6221,12 @@
   "t": "Carlos Soler recoge el guante de Matarazzo",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "d45516e031106a6c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Cuando Maragall puso paz entre Laporta y Dani antes del ‘Delapeñazo’",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "d4ca26e35b591290": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -6302,7 +6446,7 @@
  "dac8fcb7be64c852": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
-  "t": "Real Valladolid - Tenerife, en directo",
+  "t": "Real Valladolid - Tenerife, en directo | LaLiga Hypermotion: Segunda división",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "dae889cd11777f45": {
@@ -6461,6 +6605,12 @@
   "t": "Pesadilla antes de Navidad para Arbeloa",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "e00d3ff12b8b8699": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Así está la clasificación de Primera y así estaría sin el VAR: 16ª jornada",
+  "ts": "2026-12-13T23:00:03+00:00"
+ },
  "e056245b4b78a4a3": {
   "estado": "candidata",
   "motivo": "",
@@ -6480,8 +6630,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "e0d7f8a4579440b9": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador 9FQG",
   "t": "El 1x1 del Atlético de Madrid ante el Valencia",
   "ts": "2026-12-13T18:03:02+00:00"
  },
@@ -6522,8 +6672,8 @@
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "e33c063230ef3708": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "El árbitro argentino elegido para dirigir la final del Mundial Sub 17 se quebró ante la cámara al repasar su designación",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -6540,8 +6690,8 @@
   "ts": "2026-12-13T12:04:40+00:00"
  },
  "e3b129270ac0fc14": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador 9FQG",
   "t": "Jugadores que han defendido la camiseta del Atlético de Madrid y del Valencia",
   "ts": "2026-12-12T23:15:56+00:00"
  },
@@ -6610,6 +6760,12 @@
   "motivo": "",
   "t": "Greaves dominates Wade in historic victory at the Worlds",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "e732a26232a13cba": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "“Somos los mejores mojitos y llegamos a la puerta de tu casa y de tu carrete”: @maipujitoo refrescó la Gala del Copihue",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "e73af88db85ec183": {
   "estado": "candidata",
@@ -6994,6 +7150,12 @@
   "motivo": "",
   "t": "Universidad Católica cuestiona el partido por el Chile 4: «No se debiese ni jugar»",
   "ts": "2026-12-13T01:39:17+00:00"
+ },
+ "f7195577836a4a1a": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Poch: Man Utd 'good enough' to stay up despite dropping joint-bottom",
+  "ts": "2026-12-13T23:00:03+00:00"
  },
  "f7256df3202ea404": {
   "estado": "candidata",
