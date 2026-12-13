@@ -1,17 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#laroja",
-  "#nicolascordova",
-  "#seleccionchilena",
-  "#paquimeneghini",
-  "#futbolchileno",
-  "#primeradivision",
-  "#mercadodepases",
-  "#barcelona",
-  "#laliga",
-  "#gabrieljesus",
-  "#ferminlopez",
   "#malaga",
   "#riverplate",
   "#rosariocentral",
@@ -50,12 +39,23 @@
   "#seriea",
   "#lazio",
   "#roma",
-  "#derbydellacapitale"
+  "#derbydellacapitale",
+  "#alexissanchez",
+  "#cfmontreal",
+  "#mls",
+  "#chilenosporelmundo",
+  "#arturovidal",
+  "#cacique",
+  "#vamoscolocolo",
+  "#rangersfc",
+  "#hibernian",
+  "#scottishleaguecup",
+  "#futbolinternacional"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 8
+  "2026-12-13": 10
  },
  "telegram_offset": 568294909,
- "ultimo_turno": "2026-12-13T12"
+ "ultimo_turno": "2026-12-13T14"
 }

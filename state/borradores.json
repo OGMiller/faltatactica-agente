@@ -67,7 +67,7 @@
    "deja sorpresivamente"
   ],
   "enviado": "2026-12-13T13:25:25+00:00",
-  "estado": "enviado",
+  "estado": "expirado",
   "hashtags": [
    "#DeportesLaSerena",
    "#FelipeGutierrez",
@@ -98,7 +98,7 @@
    "define plazos"
   ],
   "enviado": "2026-12-13T15:06:29+00:00",
-  "estado": "enviado",
+  "estado": "expirado",
   "hashtags": [
    "#Cordova",
    "#Pellegrini"
@@ -153,6 +153,36 @@
    "https://www.adnradio.cl/2026/12/11/pellegrini-explica-su-reunion-con-cordova-y-entrega-dato-clave-que-podria-acercarlo-a-la-roja-el-primero-de-enero/"
   ]
  },
+ "B94D": {
+  "avisos": [
+   "cifras no contrastables: competición sin cobertura en football-data (gratis)"
+  ],
+  "bajada": "Con Derek McInnes al mando, superaron 3-1 a Hibernian y conquistaron un título tras tres años de espera.",
+  "categoria": "EUROPA",
+  "cifras": "no_contrastable",
+  "destacar": [
+   "Rangers"
+  ],
+  "enviado": "2026-12-13T18:05:44+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#RangersFC",
+   "#Hibernian",
+   "#ScottishLeagueCup",
+   "#FutbolInternacional"
+  ],
+  "medios": [
+   "The Guardian",
+   "Sky Sports"
+  ],
+  "paleta": "bloque",
+  "texto": "Festejo total para Rangers en Hampden Park. La escuadra dirigida por Derek McInnes se impuso con autoridad por 3-1 a Hibernian y logró coronarse en la final de la Copa de la Liga escocesa.\n\nEl triunfo permitió al club quebrar una racha de tres temporadas sin trofeos, superando con claridad a un adversario que jugó con diez hombres.",
+  "titular": "Rangers corta su sequía y levanta la Copa de la Liga",
+  "urls": [
+   "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report",
+   "https://www.skysports.com/football/hibernian-vs-rangers/report/578395"
+  ]
+ },
  "C2UE": {
   "avisos": [
    "posible rumor ('podria' en la fuente)"
@@ -204,7 +234,7 @@
    "en paz"
   ],
   "enviado": "2026-12-13T13:25:27+00:00",
-  "estado": "enviado",
+  "estado": "expirado",
   "hashtags": [
    "#ColoColo",
    "#UdeChile",
@@ -221,6 +251,38 @@
    "https://www.latercera.com/el-deportivo/noticia/el-urgente-llamado-a-la-paz-de-la-historia-simbolos-de-colo-colo-y-la-u-piden-una-final-sin-violencia-en-las-gradas/"
   ]
  },
+ "FCQQ": {
+  "avisos": [
+   "posible rumor ('segun' en la fuente)"
+  ],
+  "bajada": "Juan Guerra asumió en la banca del club de la MLS y dejó una llamativa frase sobre el atacante chileno tras su última temporada.",
+  "categoria": "CHILENOS AFUERA",
+  "cifras": "sin_cifras",
+  "destacar": [
+   "Alexis Sánchez"
+  ],
+  "enviado": "2026-12-13T18:05:39+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#AlexisSanchez",
+   "#CFMontreal",
+   "#MLS",
+   "#ChilenosPorElMundo"
+  ],
+  "medios": [
+   "La Cuarta",
+   "ADN Radio",
+   "Al Aire Libre"
+  ],
+  "paleta": "acida",
+  "texto": "El panorama de Alexis Sánchez en el CF Montréal sumó una inesperada advertencia. En su presentación como nuevo estratega, Juan Guerra sorprendió a todos al referirse a la situación del tocopillano en el plantel.\n\nEl entrenador aseguró que cuenta con doce o trece futbolistas con capacidad para realizar la misma labor que el chileno, instalando la incertidumbre sobre su titularidad tras un discreto paso por la liga estadounidense.",
+  "titular": "Nuevo técnico de Montréal pone en duda a Alexis Sánchez",
+  "urls": [
+   "https://www.lacuarta.com/deportes/noticia/feroz-ninguneo-recibio-alexis-sanchez-de-parte-de-su-nuevo-dt-tenemos-12-o-13-jugadores-que-pueden-hacer-lo-mismo/",
+   "https://www.adnradio.cl/2026/12/12/tenemos-12-o-13-jugadores-que-pueden-hacer-lo-mismo-que-el-nuevo-dt-de-alexis-sanchez-en-la-mls-enciende-dudas-sobre-el-futuro-del-chileno/",
+   "https://www.alairelibre.cl/futbol/alexis-sanchez-juan-guerra-cf-montreal-respuesta/"
+  ]
+ },
  "FFVD": {
   "avisos": [],
   "bajada": "Con un penal decisivo de Mattia Zaccagni, el elenco de Gennaro Gattuso venció 2-1 a Roma en un caliente derbi capitalino.",
@@ -230,7 +292,7 @@
    "se quedó"
   ],
   "enviado": "2026-12-13T15:06:32+00:00",
-  "estado": "enviado",
+  "estado": "expirado",
   "hashtags": [
    "#SerieA",
    "#Lazio",
@@ -249,6 +311,35 @@
    "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football"
   ]
  },
+ "G2V2": {
+  "avisos": [],
+  "bajada": "El volante de 39 años extendió su vínculo por una temporada más con el Cacique a horas del crucial choque ante la U.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "destacar": [
+   "Arturo Vidal"
+  ],
+  "enviado": "2026-12-13T18:05:42+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#ArturoVidal",
+   "#Cacique",
+   "#VamosColoColo"
+  ],
+  "medios": [
+   "La Tercera",
+   "ADN Radio",
+   "AS Chile"
+  ],
+  "paleta": "zine",
+  "texto": "Se acabó la teleserie en Macul. Colo Colo confirmó la continuidad de Arturo Vidal, quien seguirá defendiendo la camiseta alba luego de alcanzar un acuerdo con la dirigencia que comanda Aníbal Mosa.\n\nEl volante de 39 años prolongó su estadía por una temporada, brindando una inyección anímica justo antes de disputar la definición frente a Universidad de Chile.",
+  "titular": "Arturo Vidal renueva su contrato con Colo Colo",
+  "urls": [
+   "https://www.latercera.com/el-deportivo/noticia/el-rey-se-queda-en-casa-colo-colo-anuncia-la-renovacion-de-arturo-vidal-antes-de-la-final-con-la-u/",
+   "https://www.adnradio.cl/2026/12/13/fin-a-la-teleserie-de-arturo-vidal-en-colo-colo-albos-anuncian-la-renovacion-del-king-a-horas-de-la-final-contra-la-u/",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVY2VTZvRlhzYnhlYVpxQmlHelJiSUIydVhNUUZuQzhUNU5ISU1zeDBZazN0N1ZSV3J1SXhURXNFZnlYRlQtZHBkMUVHU0dfZTRJcGFublhwQzhWRDRDUWluNVVhelNCS21hbC1xUVo0R3c1U2lsLVpXeEJ5UVZTWG1uanRZWFBIT0FEbHFoNFRwbm5iUEpV0gGrAUFVX3lxTE4xVFpZeUJMR0dZV0N5Q21YMFlmOEl0ZzA4c2t0alVMRUdXUzZJQjdJZ0c4dC1qRUdkMzQtelBGaHBseFprX0RkcVE1T09hc2Z6QVQxNlNnTmtEZTlBajNxcjhxNFFwcHBrWWNjcE5ZUmlmeGRtcmZ0ZkRweTg2eW1td2RoVml0MUthalNPZldaM0I5M0tLaU5yNEFycjJNMFppaDR1X0FlLUw3OA?oc=5"
+  ]
+ },
  "N4PK": {
   "avisos": [],
   "bajada": "El delantero argentino no extendió su contrato con el cuadro pirata y compartió un sentido mensaje de despedida en sus redes sociales.",
@@ -258,7 +349,7 @@
    "su salida"
   ],
   "enviado": "2026-12-13T15:06:27+00:00",
-  "estado": "enviado",
+  "estado": "expirado",
   "hashtags": [
    "#LucasPratto",
    "#CoquimboUnido"
@@ -478,7 +569,7 @@
    "responden"
   ],
   "enviado": "2026-12-13T13:25:30+00:00",
-  "estado": "enviado",
+  "estado": "expirado",
   "hashtags": [
    "#Chelsea",
    "#ManchesterCity",
