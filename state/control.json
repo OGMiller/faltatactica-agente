@@ -1,15 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#premierleague",
-  "#anfield",
-  "#everton",
-  "#universidadcatolica",
-  "#chile4",
-  "#anfp",
-  "#brereton",
-  "#sheffieldunited",
-  "#burnley",
   "#championship",
   "#deporteslaserena",
   "#felipegutierrez",
@@ -50,12 +41,21 @@
   "#italiasub17",
   "#españasub17",
   "#mundialsub17",
-  "#azzurrini"
+  "#azzurrini",
+  "#darioosorio",
+  "#crystalpalace",
+  "#manchesterunited",
+  "#larojasub20",
+  "#laroja",
+  "#uruguay",
+  "#sebastianmiranda",
+  "#premierleague",
+  "#mateta"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 12
+  "2026-12-13": 14
  },
- "telegram_offset": 568294909,
- "ultimo_turno": "2026-12-13T16"
+ "telegram_offset": 568294922,
+ "ultimo_turno": "2026-12-13T18"
 }
