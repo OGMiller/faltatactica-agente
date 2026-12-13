@@ -1,7 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#manuelpellegrini",
   "#laroja",
   "#nicolascordova",
   "#seleccionchilena",
@@ -43,12 +42,20 @@
   "#superclasico",
   "#chelsea",
   "#manchestercity",
-  "#colepalmer"
+  "#colepalmer",
+  "#lucaspratto",
+  "#coquimbounido",
+  "#cordova",
+  "#pellegrini",
+  "#seriea",
+  "#lazio",
+  "#roma",
+  "#derbydellacapitale"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 6
+  "2026-12-13": 8
  },
  "telegram_offset": 568294909,
- "ultimo_turno": "2026-12-13T10"
+ "ultimo_turno": "2026-12-13T12"
 }
