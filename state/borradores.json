@@ -1,4 +1,36 @@
 {
+ "4DGV": {
+  "avisos": [],
+  "bajada": "Los viñamarinos aceptaron disputar el cupo al Chile 4 ante la UC en Las Condes, aunque criticaron que no sea en cancha neutral.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "destacar": [
+   "disparó contra"
+  ],
+  "enviado": "2026-12-13T12:06:14+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#Everton",
+   "#UniversidadCatolica",
+   "#Chile4",
+   "#ANFP"
+  ],
+  "medios": [
+   "En Cancha",
+   "ADN Radio",
+   "La Tercera",
+   "ESPN Chile"
+  ],
+  "paleta": "zine",
+  "texto": "Ya quedó fijada la fecha para definir el Chile 4. La ANFP programó el cruce entre Universidad Católica y Everton para el próximo lunes en el Claro Arena.\n\nPese a confirmar que disputarán el compromiso, en el cuadro viñamarino manifestaron un duro reclamo contra el organismo rector del fútbol nacional por tener que presentarse como visitantes.\n\nDesde el conjunto ruletero apuntaron a que un cruce a partido único debía llevarse a cabo obligatoriamente en un recinto neutral y no en la casa de los cruzados.",
+  "titular": "Everton jugará en el Claro Arena pero disparó contra la ANFP",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaDRLT2tTcG9SbWZub3RhSUlwcE1GMlpfMXc3WWI2RDR0dU1LSVFwSU9BYl9nTXpSem1QOFozdDc0NWhfd1Q3WUtnM2tkQm9TU2x5RkZERU4xSlNJWmhBdVZ3R2VPUmhFTXdwTHpac1NDRnZtTTJzbmh4eDY1UVZuaEtiMERvYmFrQ2NnNDNBa3B4a3pBYW50YVN6NldKQXhJNUZKS1N6QUF6dDdqc0xtaUFVVWVsaTRJWG1OX1VyZ1BPLUI0?oc=5",
+   "https://www.adnradio.cl/2026/12/11/everton-alza-la-voz-tras-la-confirmacion-del-claro-arena-para-la-definicion-del-chile-4-claro-mensaje-a-la-anfp/",
+   "https://www.latercera.com/el-deportivo/noticia/un-partido-unico-debia-disputarse-en-un-recinto-neutral-la-respuesta-de-everton-a-la-programacion-del-chile-4-en-el-claro-arena/",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1BLMGd6Z24tczlhbUpZV1JxcGhsQUh4enNMT05ETEg5emlSZy1lbDNPTUw1V0tXSnVaWGRVSmRBbW1Ha215TmlrLWxienVnSFJkcWRuUG81TVNQN0pCemVoNHNYc2RIZmlTdmxHREYyTWRLQ1BNNU9sa0NoeHlOTzB5SGhVZkdJaW5fWkNUYXg5YVJiSVU3RXl3OGoxUQ?oc=5"
+  ]
+ },
  "85RY": {
   "avisos": [],
   "bajada": "El conjunto culé venció 6-0 en La Rosaleda con dobletes de Fermín López y Gabriel Jesus para sacar once puntos de ventaja.",
@@ -69,7 +101,7 @@
   "categoria": "LA ROJA",
   "cifras": "sin_cifras",
   "enviado": "2026-12-13T00:20:16+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#ManuelPellegrini",
    "#LaRoja",
@@ -88,6 +120,7 @@
   ],
   "paleta": "bloque",
   "reemplaza": "B6P2",
+  "respuesta": "2026-12-13T12:04:37+00:00",
   "texto": "Manuel Pellegrini confirmó públicamente su junta con Nicolás Córdova en territorio sevillano, abordando de frente las especulaciones sobre la Roja.\n\nEl adiestrador nacional entregó luces sobre el momento en que se podría definir su situación profesional, apuntando a una fecha clave al inicio de año para resolver su panorama.",
   "titular": "Pellegrini aclara cita con Córdova y proyecta su futuro",
   "urls": [
@@ -107,7 +140,7 @@
    "enredó puntos"
   ],
   "enviado": "2026-12-13T01:40:45+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#Liverpool",
    "#LeedsUnited",
@@ -119,6 +152,7 @@
    "Sky Sports"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-13T12:04:37+00:00",
   "texto": "Tarde amarga en Merseyside. Liverpool no pudo romper el cerco defensivo de Leeds United y firmó un deslucido 0-0 en Anfield por la Premier League.\n\nEl elenco local profundizó su momento irregular y llegó a tres partidos seguidos sin victorias considerando todas las competencias. El flojo rendimiento colmó la paciencia de las tribunas, que despidieron al equipo entre sonoras pifias tras el pitazo final.",
   "titular": "Liverpool enredó puntos con Leeds entre pifias en Anfield",
   "urls": [
@@ -137,7 +171,7 @@
    "gritó campeón"
   ],
   "enviado": "2026-12-13T01:40:40+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#RiverPlate",
    "#RosarioCentral",
@@ -151,6 +185,7 @@
    "AS"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-13T12:04:37+00:00",
   "texto": "Final de infarto en La Plata. Tras igualar 0-0 durante los 120 minutos, River Plate superó por 4-2 a Rosario Central en la definición desde los doce pasos y se consagró como el flamante monarca del Torneo Clausura trasandino.\n\nEl arquero Santiago Beltrán se transformó en la gran figura al contener los remates de Jaminton Campaz y Enzo Copetti, mientras que Thiago Almada selló el tiro decisivo para la celebración riverplatense, que además le dio boletos a la Libertadores 2027 y al Trofeo de Campeones frente a Belgrano.\n\nPor el lado del Canalla, Vicente Pizarro fue titular y cumplió una destacada actuación en el mediocampo hasta que fue reemplazado al minuto 101, teniendo que conformarse con el subcampeonato.",
   "titular": "River Plate gritó campeón tras superar a Rosario Central en penales",
   "urls": [
@@ -167,7 +202,7 @@
   "categoria": "EUROPA",
   "cifras": "ok",
   "enviado": "2026-12-13T00:20:14+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#Barcelona",
    "#LaLiga",
@@ -181,11 +216,42 @@
   ],
   "paleta": "zine",
   "reemplaza": "85RY",
+  "respuesta": "2026-12-13T12:04:37+00:00",
   "texto": "Paliza de proporciones en La Liga. Los dirigidos por Hansi Flick pasaron por encima del colista con una aplastante victoria por seis a cero como forasteros en el estadio La Rosaleda, alcanzando diez triunfos al hilo entre todas las competencias.\n\nFermín López y Gabriel Jesus se matricularon con dos tantos cada uno, mientras que Raphinha y Karim Adeyemi completaron la faena goleadora que deja a los blaugranas a once unidades del Real Madrid.",
   "titular": "Barcelona golea al Málaga y saca ventaja en la punta",
   "urls": [
    "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
    "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss"
+  ]
+ },
+ "VX94": {
+  "avisos": [],
+  "bajada": "El atacante nacional se hizo presente con el 2-0 parcial en el triunfo 3-0 frente al Burnley por la Championship.",
+  "categoria": "CHILENOS AFUERA",
+  "cifras": "ok",
+  "destacar": [
+   "Brereton brilló"
+  ],
+  "enviado": "2026-12-13T12:06:17+00:00",
+  "estado": "enviado",
+  "hashtags": [
+   "#Brereton",
+   "#SheffieldUnited",
+   "#Burnley",
+   "#Championship"
+  ],
+  "medios": [
+   "Al Aire Libre",
+   "La Cuarta",
+   "La Tercera"
+  ],
+  "paleta": "bloque",
+  "texto": "Jornada redonda para Ben Brereton Díaz en el fútbol británico. El delantero se reencontró con las redes y aportó con un tanto en la sólida victoria de su elenco.\n\nEl seleccionado nacional anotó el 2-0 transitorio en la goleada por 3-0 sobre el Burnley en el Championship. Con este golazo, alcanzó su cuarta conquista del curso y terminó con una sequía de tres semanas.\n\nGracias a esta victoria, los Blades también consiguieron dejar atrás una racha de cuatro empates al hilo en el certamen.",
+  "titular": "Brereton brilló con gol en la victoria del Sheffield United",
+  "urls": [
+   "https://www.alairelibre.cl/futbol/brereton-gol-sheffield-united-burnley-racha-empates/",
+   "https://www.lacuarta.com/deportes/noticia/ben-brereton-se-reencontro-con-el-gol-el-delantero-marco-un-golazo-en-la-victoria-del-sheffield-united/",
+   "https://www.latercera.com/el-deportivo/noticia/ben-brereton-vuelve-a-brillar-en-el-championship-con-un-gol-en-la-victoria-de-sheffield-united-sobre-burnley/"
   ]
  },
  "WZ4U": {
@@ -229,7 +295,7 @@
   "categoria": "MERCADO",
   "cifras": "sin_cifras",
   "enviado": "2026-12-13T00:20:17+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#PaquiMeneghini",
    "#FutbolChileno",
@@ -245,6 +311,7 @@
   ],
   "paleta": "acida",
   "reemplaza": "WZ4U",
+  "respuesta": "2026-12-13T12:04:37+00:00",
   "texto": "Movimiento confirmado en los bancos criollos. Francisco Meneghini sella su regreso a la división de honor chilena tras ser ratificado como director técnico en un elenco de Primera.\n\nEl estratega ya tiene todo listo para continuar su trayectoria en el medio local tras confirmarse su incorporación.",
   "titular": "Paqui Meneghini es confirmado en club de Primera",
   "urls": [
@@ -267,7 +334,7 @@
    "avanzan a"
   ],
   "enviado": "2026-12-13T01:40:41+00:00",
-  "estado": "enviado",
+  "estado": "aprobado",
   "hashtags": [
    "#MarceloAllende",
    "#MamelodiSundowns",
@@ -283,6 +350,7 @@
    "La Tercera"
   ],
   "paleta": "bloque",
+  "respuesta": "2026-12-13T12:04:37+00:00",
   "texto": "Tremendo hito en Qatar. Mamelodi Sundowns dio el batacazo al superar por 5-4 en penales a Palmeiras, luego de una intensa igualdad 0-0 en los 90 minutos, y selló una clasificación histórica a la final de la Copa Intercontinental.\n\nEl chileno Marcelo Allende se puso la capa de héroe al convertir el penal decisivo en la muerte súbita para desatar los festejos sudafricanos. La otra gran muralla fue el portero Ronwen Williams, quien sostuvo a su escuadra con dos notables atajadas ante los disparos de Gustavo Gómez y Felipe Anderson.\n\nAhora, el conjunto de Allende disputará la corona intercontinental el próximo miércoles frente al París Saint-Germain.",
   "titular": "Marcelo Allende y Mamelodi Sundowns avanzan a la gran final",
   "urls": [

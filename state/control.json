@@ -25,12 +25,20 @@
   "#liverpool",
   "#leedsunited",
   "#premierleague",
-  "#anfield"
+  "#anfield",
+  "#everton",
+  "#universidadcatolica",
+  "#chile4",
+  "#anfp",
+  "#brereton",
+  "#sheffieldunited",
+  "#burnley",
+  "#championship"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 2
+  "2026-12-13": 4
  },
- "telegram_offset": 568294900,
- "ultimo_turno": "2026-12-12T22"
+ "telegram_offset": 568294907,
+ "ultimo_turno": "2026-12-13T08"
 }
