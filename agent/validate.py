@@ -17,6 +17,8 @@ from agent.modelos import Borrador, Grupo
 from agent.util import normalizar
 
 MAX_HASHTAGS = 5
+MAX_PALABRAS_CITA = 30  # cita textual breve (Ley 17.336, art. 71 B)
+CITA = re.compile(r"[“\"«]([^”\"»]{8,400})[”\"»]")
 LARGO_COPIA = 10  # palabras seguidas idénticas a la fuente...
 MIN_PALABRAS_PROPIAS = 4  # ...de las cuales al menos 4 son redacción (no nombres ni "de", "la")
 SIMILITUD_TITULAR = 85
@@ -64,6 +66,22 @@ def copia_textual(redactado: str, fuentes: list[str], n: int = LARGO_COPIA) -> s
     return ""
 
 
+def _plano(texto: str) -> str:
+    return " ".join(re.sub(r"[^a-z0-9ñ]+", " ", normalizar(texto)).split())
+
+
+def revisar_citas(redactado: str, fuentes: list[str]) -> list[str]:
+    """Las citas entre comillas deben ser breves y aparecer tal cual en alguna fuente."""
+    problemas = []
+    todo = " ".join(_plano(f) for f in fuentes)
+    for cita in CITA.findall(redactado):
+        if len(cita.split()) > MAX_PALABRAS_CITA:
+            problemas.append(f"cita de más de {MAX_PALABRAS_CITA} palabras")
+        elif _plano(cita) not in todo:
+            problemas.append(f"cita que no aparece textual en la fuente: «{cita[:60]}»")
+    return problemas
+
+
 def titular_copiado(titular: str, titulos_fuente: list[str]) -> bool:
     t = normalizar(titular)
     return any(fuzz.ratio(t, normalizar(f)) >= SIMILITUD_TITULAR for f in titulos_fuente)
@@ -86,12 +104,12 @@ def validar(
     redactado = f"{borrador.titular} {borrador.bajada} {borrador.texto}"
     atribuido = "segun" in normalizar(redactado)
 
-    # 1. Confirmación: oficial o 2 medios. Si no, debe ir atribuido ("Según X") como rumor.
+    # 1. Confirmación: oficial o 2 medios. Si no, debe ir atribuido ("Según X").
     if not grupo.confirmada:
         if not atribuido:
             res.motivos.append("una sola fuente no oficial y no está atribuido con 'Según'")
         else:
-            res.avisos.append("una sola fuente: atribuido como rumor")
+            res.avisos.append("una sola fuente: redactado con 'Según'")
 
     # 2. Rumores: siempre "Según [medio]…" y nunca en automático.
     senales = coincidencias(" ".join(n.titulo for n in grupo.noticias), kw.rumor)
@@ -118,8 +136,10 @@ def validar(
     titulos = [n.titulo for n in grupo.noticias]
     if titular_copiado(borrador.titular, titulos):
         res.motivos.append("titular casi idéntico al de la fuente")
-    fuentes = titulos + [n.resumen for n in grupo.noticias]
-    copiado = copia_textual(redactado, fuentes)
+    fuentes = titulos + [n.resumen for n in grupo.noticias] + [n.cuerpo for n in grupo.noticias]
+    res.motivos += revisar_citas(redactado, fuentes)
+    # las citas textuales (breves, entre comillas y atribuidas) no cuentan como copia
+    copiado = copia_textual(CITA.sub(" ", redactado), fuentes)
     if copiado:
         res.motivos.append(f"copia textual de la fuente: «{copiado}»")
 

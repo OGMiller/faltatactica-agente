@@ -6,6 +6,7 @@ import json
 import traceback
 from datetime import UTC, datetime, timedelta
 
+from agent.articulo import completar_cuerpos
 from agent.config import Config
 from agent.datos import Datos, dato_de_respaldo, recolectar, validar_dato
 from agent.filter import agrupar, cargar_palabras, motivo_descarte, seleccionar, ya_cubierto
@@ -169,6 +170,9 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
     if not llm.proveedores and cfg.dry_run:
         log.info("Dry-run sin claves de LLM: uso respuestas de prueba")
         llm = FalsoLLM()
+    # Leer el artículo completo de los medios curados: detalles y citas para la redacción
+    leidos = completar_cuerpos(elegidos)
+    log.info("Artículos leídos completos: %d", leidos)
     por_id = {f"g{i + 1}": g for i, g in enumerate(elegidos)}
     try:
         borradores = redactar(llm, por_id)
@@ -207,6 +211,7 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             b.contexto.get("jugadores", []),
             b.contexto.get("equipos", []),
             b.tema_sensible,
+            b.titular,
         )
         id_ = id_corto(set(estado.borradores))
         clave = estilo_para(b.categoria, b.es_rumor)

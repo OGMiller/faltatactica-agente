@@ -125,3 +125,16 @@ def test_estilo_por_tipo_de_noticia():
     assert estilo_para("CHAMPIONS") == estilo_para("EUROPA") == "acida"
     assert estilo_para("OTRA") == "zine"
     assert len(ESTILOS) == 5
+
+
+def test_foto_solo_del_protagonista_del_titular():
+    from agent.fotos import protagonistas
+
+    personas = ["Marcelo Morales", "Javier Correa"]
+    assert protagonistas(personas, "El picante festejo de Marcelo Morales") == ["Marcelo Morales"]
+    assert protagonistas(personas, "Correa y Morales celebran") == personas
+    # el titular no nombra a nadie: solo el primero de la lista, nunca el secundario
+    assert protagonistas(["Pablo Guede", "Esteban Pavez"], "La U queda en el bombo 3") == [
+        "Pablo Guede"
+    ]
+    assert protagonistas([], "Algo") == []

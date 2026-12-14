@@ -20,6 +20,7 @@ class Noticia:
     publicada: datetime | None = None
     oficial: bool = False
     curada: bool = True  # False: medio que solo llegó vía Google News (fuera de la lista)
+    cuerpo: str = ""  # texto del artículo (agent/articulo.py); vacío si no se pudo leer
 
 
 @dataclass

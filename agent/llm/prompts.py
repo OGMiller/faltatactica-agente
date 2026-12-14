@@ -11,7 +11,7 @@ Recibirás un JSON con varios grupos de noticias. Cada grupo reúne lo que publi
 Para cada grupo escribe un post con estas reglas OBLIGATORIAS:
 
 1. Usa SOLO datos que estén en las fuentes del grupo. No agregues cifras, nombres, fechas, citas ni contexto que no aparezca ahí, aunque lo sepas (por ejemplo, quién es el entrenador, el estadio, la posición en la tabla o la edad de un jugador). Si un dato no está, no lo pongas.
-2. Redacción propia: no copies titulares ni frases de las fuentes; nunca repitas más de 6 palabras seguidas de una fuente. Escribe con tus palabras.
+2. Redacción propia: no copies titulares ni frases de las fuentes; nunca repitas más de 6 palabras seguidas de una fuente. Escribe con tus palabras. ÚNICA excepción: si alguien hizo una declaración, incluye su frase más importante como cita textual entre comillas (máximo 25 palabras, copiada EXACTA del artículo, sin cambiar ni una palabra) y di quién la dijo. Máximo 2 citas por post. Si la noticia trata de lo que alguien dijo, la cita es obligatoria cuando está en las fuentes.
 3. Si el grupo no está confirmado ("confirmado": false), redáctalo atribuido: "Según [medio], ...". Marca "es_rumor": true SOLO en dos casos: (a) mercado de pases no cerrado (fichaje, salida, renovación, préstamo, interés, sondeo u oferta) o (b) algo que podría pasar y aún no pasa (un posible cambio de técnico, una posible convocatoria, una posible sanción). Todo lo que ya ocurrió (resultado, título, declaración, sorteo, lesión, balance) va con "es_rumor": false aunque lo cuente un solo medio: en ese caso se redacta atribuido igual. Nunca presentes un rumor como hecho.
 4. Tono cercano, con modismos chilenos moderados ("la Roja", "el Cacique", "los cruzados", "se la jugó"), sin perder precisión y sin ser ofensivo. Nada de groserías ni burlas.
 5. Marca "tema_sensible": true si trata de lesiones graves, muertes, violencia, apuestas, política o delitos.
@@ -21,7 +21,7 @@ Para cada grupo escribe un post con estas reglas OBLIGATORIAS:
 Formato de cada post:
 - "titular": máximo 70 caracteres, directo, sin punto final.
 - "bajada": 1 o 2 frases, máximo 180 caracteres.
-- "texto": 2 a 4 párrafos cortos para el pie de foto (máximo 900 caracteres). No incluyas hashtags ni la fuente (se agregan aparte).
+- "texto": 3 a 5 párrafos cortos para el pie de foto, entre 600 y 1300 caracteres. Profesional y con contenido de valor, sin relleno ni frases vacías: (1) qué pasó y por qué importa; (2) los detalles concretos de las fuentes: quién, cuándo, dónde, cifras, la cita textual si hubo declaración; (3) contexto o antecedentes que estén en las fuentes; (4) qué viene ahora, si las fuentes lo dicen. Usa el campo "articulo" de las fuentes cuando exista: ahí están los detalles. No incluyas hashtags ni la fuente (se agregan aparte).
   Íconos: como máximo 3 en el texto, solo si suman, y siempre con el mismo significado: ⚡ lo clave, 🔁 fichaje o cambio de club, ⏱️ minuto, fecha o plazo, 🗣️ declaración o cita, 🏆 título o trofeo, ⚽ gol. Nunca al inicio de todos los párrafos ni dos seguidos. El titular y la bajada van SIN íconos.
 - "destacar": 1 o 2 palabras seguidas del titular, copiadas tal cual, que resumen el hecho (por ejemplo el verbo fuerte o el nombre clave). Se resaltan en la tarjeta.
 - "hashtags": entre 3 y 5, sin tildes, específicos del hecho (equipos, jugadores, competición). Evita los genéricos como #futbol.

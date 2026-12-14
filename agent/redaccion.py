@@ -16,10 +16,13 @@ MAX_ICONOS_TEXTO = 3
 
 
 def _fuentes(grupo: Grupo) -> list[dict]:
-    return [
-        {"medio": n.medio, "titulo": n.titulo, "resumen": n.resumen[:800]}
-        for n in grupo.noticias[:5]
-    ]
+    salida = []
+    for n in grupo.noticias[:5]:
+        fuente = {"medio": n.medio, "titulo": n.titulo, "resumen": n.resumen[:800]}
+        if n.cuerpo:
+            fuente["articulo"] = n.cuerpo
+        salida.append(fuente)
+    return salida
 
 
 def entrada_redaccion(grupos: dict[str, Grupo]) -> str:
@@ -99,7 +102,7 @@ def redactar(llm: CadenaLLM, grupos: dict[str, Grupo]) -> dict[str, Borrador]:
             # la tarjeta no dibuja emojis: titular y bajada van sin íconos
             titular=sin_emojis(_texto(item.get("titular"), 120)).rstrip("."),
             bajada=sin_emojis(_texto(item.get("bajada"), 300)),
-            texto=limitar_emojis(_texto(item.get("texto"), 1500), MAX_ICONOS_TEXTO),
+            texto=limitar_emojis(_texto(item.get("texto"), 1800), MAX_ICONOS_TEXTO),
             hashtags=_hashtags(item.get("hashtags")),
             categoria=_texto(item.get("categoria"), 20).upper() or "NOTICIA",
             es_rumor=bool(item.get("es_rumor")),

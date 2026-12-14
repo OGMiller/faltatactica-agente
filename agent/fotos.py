@@ -341,14 +341,26 @@ def _mejor_foto(api: Wikimedia, elegido: dict, persona: str) -> Foto | None:
     return None
 
 
+def protagonistas(personas: list[str], titular: str) -> list[str]:
+    """Personas que pueden ir en la foto: las nombradas en el titular (por su apellido) o, si el
+    titular no nombra a nadie, solo la primera de la lista. Nunca un nombre secundario."""
+    personas = [p for p in personas if p]
+    en_titular = [p for p in personas if _apellido_en(titular, p)]
+    return en_titular or personas[:1]
+
+
 def buscar_foto(
-    api: Wikimedia | None, personas: list[str], equipos: list[str], sensible: bool
+    api: Wikimedia | None,
+    personas: list[str],
+    equipos: list[str],
+    sensible: bool,
+    titular: str = "",
 ) -> Foto | None:
-    """Foto estilizable del primer protagonista que cumpla las 5 condiciones."""
+    """Foto estilizable del protagonista del titular que cumpla las 5 condiciones."""
     if api is None or sensible:
         return None
     try:
-        for persona in [p for p in personas if p][:2]:
+        for persona in protagonistas(personas, titular)[:2]:
             elegido = elegir(api, candidatos(api, persona), equipos)
             if elegido:
                 foto = _mejor_foto(api, elegido, persona)
