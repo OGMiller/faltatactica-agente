@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#antofagasta",
-  "#liguillaascenso",
-  "#ascensoclinicasachs",
-  "#italiasub17",
-  "#españasub17",
-  "#mundialsub17",
-  "#azzurrini",
   "#darioosorio",
   "#crystalpalace",
   "#manchesterunited",
@@ -50,12 +43,20 @@
   "#tomasalarcon",
   "#cruzados",
   "#everton",
-  "#chile4"
+  "#chile4",
+  "#coquimbounido",
+  "#futsalchileno",
+  "#futsal",
+  "#estadioelteniente",
+  "#europeosub19",
+  "#mundialsub15",
+  "#seleccionespanola"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
-  "2026-12-13": 30
+  "2026-12-13": 30,
+  "2026-12-14": 2
  },
- "telegram_offset": 568294931,
+ "telegram_offset": 568294937,
  "ultimo_turno": "2026-12-13T20"
 }

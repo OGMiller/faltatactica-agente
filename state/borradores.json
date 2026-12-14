@@ -20,7 +20,7 @@
   ],
   "enviado": "2026-12-13T23:01:29+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": null,
   "hashtags": [
    "#OHiggins",
@@ -30,6 +30,7 @@
    "RedGol"
   ],
   "paleta": "bloque",
+  "respuesta": "2026-12-14T00:36:15+00:00",
   "texto": "🗣️ \"Viví momentos hermosos y durísimos\", expresó uno de los artilleros que integró el podio de goleadores de O’Higgins al momento de sellar su salida de la institución rancagüina.\n\nSegún reportó RedGol, el atacante culminó su vínculo con la escuadra celeste, dejando un registro destacado entre los máximos anotadores recientes antes de tomar un nuevo rumbo.",
   "titular": "Goleador dice adiós a O'Higgins tras su paso celeste",
   "urls": [
@@ -93,6 +94,45 @@
   "urls": [
    "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
    "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss"
+  ]
+ },
+ "85WN": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según ADN Radio, el DT albo apuntó a la organización del torneo tras arribar 40 minutos tarde a El Teniente antes de chocar con la U.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo-Colo",
+    "Universidad de Chile"
+   ],
+   "jugadores": [
+    "Ortiz"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "reclama"
+  ],
+  "enviado": "2026-12-14T00:37:49+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#EstadioElTeniente"
+  ],
+  "medios": [
+   "ADN Radio"
+  ],
+  "paleta": "radar",
+  "texto": "⚡ De acuerdo a lo reportado por ADN Radio, el técnico de Colo Colo, Ortiz, manifestó su molestia con la coordinación de la Copa Chile en la antesala de enfrentar a Universidad de Chile.\n\n🗣️ El estratega denunció que el plantel albo llegó 40 minutos más tarde de lo contemplado al Estadio El Teniente y expresó: \"Espero que mejoren\".",
+  "titular": "Ortiz reclama por atraso de Colo Colo en Copa Chile",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/13/ortiz-revela-el-problema-que-afecto-a-colo-colo-antes-de-la-final-ante-la-u-y-lanza-inesperada-queja-espero-que-mejoren/"
   ]
  },
  "8E59": {
@@ -176,7 +216,7 @@
   ],
   "enviado": "2026-12-13T23:01:27+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": {
    "archivo": "25th Laureus World Sports Awards - Red Carpet - Diego Simeone - 240422 192621-2 (cropped).jpg",
    "autor": "Barcex",
@@ -193,6 +233,7 @@
    "AS"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-14T00:36:15+00:00",
   "texto": "⚡ El Atlético de Madrid de Diego Pablo Simeone no pudo desequilibrar el trámite y terminó igualando frente al Valencia en el Estadio Metropolitano.\n\nEl cruce entre ambos elencos trajo al recuerdo a grandes figuras de la historia que lucieron las dos casaquillas a lo largo de sus trayectorias profesionales, entre ellos David Villa, Rubén Baraja y Enrique Collar.",
   "titular": "Atlético de Madrid igualó con Valencia en casa",
   "urls": [
@@ -482,7 +523,7 @@
   ],
   "enviado": "2026-12-13T23:06:48+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": null,
   "hashtags": [
    "#UdeChile",
@@ -492,6 +533,7 @@
    "ADN Radio"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-14T00:36:15+00:00",
   "texto": "⚡ Según reportó ADN Radio, Tomás Alarcón protagonizó una rápida expulsión en el epílogo del clásico frente a Universidad de Chile, provocando la molestia total en las filas de Colo Colo.\n\nEl volante de contención ingresó y apenas alcanzó a disputar siete minutos antes de recibir la cartulina roja por cometer una infracción y tomar del cuello a Lucas Barrera.",
   "titular": "Tomás Alarcón vio la roja directa en la final de Copa Chile",
   "urls": [
@@ -621,7 +663,7 @@
   ],
   "enviado": "2026-12-13T23:01:19+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": null,
   "hashtags": [
    "#CopaChile",
@@ -631,6 +673,7 @@
    "365Scores"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-14T00:36:15+00:00",
   "texto": "⚡ La edición de Copa Chile 2026 pone sobre la mesa el tema de los beneficios que tendrá el flamante monarca de la competición tradicional.\n\nSegún detalló 365Scores, surge la incógnita sobre la recompensa deportiva y económica que se otorgará al cuadro que termine festejando en dicho certamen criollo.",
   "titular": "Copa Chile 2026 y el premio para el monarca",
   "urls": [
@@ -816,6 +859,86 @@
    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmk2cDMtaTFyaks5OC1zcWcwbXpiVUxNNXZyckw1U19rRkdjbFd3WDFEcXFPZmY5YkZBS0dERVNXUnVPNzRXMHV3WmRfbVkwaEdtYlBINFRFZWFPSFJiSmRWUDhIdVpaazNIR0hnX2twanMtbENuN09lNHB3T0VodExDd3AtazM5dER2RWhMT1dOanZVUXBZWlhMSVRkYnZnbklhY3BqdmREdlc4TlVSdWNKN25NRGNyZzhuN013VTA5ZlJIaDBWLUpIZ2FTOHRWN3IzQzc2SGzSAewBQVVfeXFMT3lUWDY3UGR6OWRuV0lrQnp0alJ4SEw0X2JBc0E0bjMtNnZJVWJxaTNESG9kdnQ1VkhPQ3ZUWWxsUUU0N0ZfZVBYRGFYMmg4bGtuVVJzWUNvVEJQNGxXOXlyelM3NjN4cWQtNFpSY213VzZ1WERIZjBNOFhqWERKc1M1YWRRYUtGc3dmV0ZmakpiXzd3UWpoall2b0s2NWw1cGZiUEgzb0U0QzJ1Zi1YLUE3MmNEelJLcXc1cV9MbXZEUkxYZU1hdllxUXQ2X28xaXRrRHU4djhZLThMOXdyQVBCZk5yd3dyX0ZHcEw?oc=5",
    "https://www.latercera.com/el-deportivo/noticia/lucas-pratto-se-despide-de-coquimbo-unido-gracias-por-darme-la-oportunidad-de-sumar-dos-titulos-mas-a-mi-carrera/",
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3hmcHdXRjJud3RSZ25Hbm1SUnZzWHVvQ3JVYXJaSXhsYkdNUmNHLUMzYlR1cGRPb2lsblRBVnpGUUM3Y1NmQVFiMEVaOTBGQkRoY3dKQVVzUzB2bDhiRnRVb1JDUEpEYmdIRVNKQ0l1dEdSdUNMN1NRb1NYeVhvdGhHQ0lzYmJKNEV6a3BXaGdhbGdWdGg5MDMwME41c0ZkSlp1MkN2eDZVRTd3b1Y2dXRzTVk3aC16MFNqQ01IYXRUdHZaaDg0MTdJTDI?oc=5"
+  ]
+ },
+ "N5F2": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "Según informaron En Cancha y Campeonato Chileno, el Cacique superó a Coquimbo Unido y obtuvo el trofeo del Clausura.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo-Colo",
+    "Coquimbo Unido"
+   ],
+   "jugadores": []
+  },
+  "dato": "",
+  "destacar": [
+   "grita campeón"
+  ],
+  "enviado": "2026-12-14T00:37:46+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#CoquimboUnido",
+   "#FutsalChileno",
+   "#Futsal"
+  ],
+  "medios": [
+   "En Cancha",
+   "Campeonato Chileno"
+  ],
+  "paleta": "radar",
+  "texto": "🏆 Según dio a conocer la prensa deportiva nacional, Colo-Colo festejó en la Primera División de Futsal tras imponerse con una goleada frente a Coquimbo Unido en el cruce por la corona.\n\nDe acuerdo con En Cancha y Campeonato Chileno, el elenco albo cerró así una campaña triunfal al adjudicarse el trofeo del Clausura.",
+  "titular": "Colo Colo grita campeón en el futsal chileno",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQmZLVTRvRnpfeWJXeW1OYjVaWm5xTUNtdThlMXhtUFhTdHVKNElLU0VMdjZiR09rbmtEblJZNnRmSXNVUW16ZFJtVnhqWjRPMVowak9IVnFiYXhuSkk2dTZCOUZON2VPSEJjaWU0ZmZiNlZiWHRiek1yMTJyZnIySVJIdm41bjh6TXluWmhScGFwVU1LU2ZzVmh0eU1lT3I2T3lkTVJOZW95QzRGSDlHaUQ0NDFhU0ViVVBIdTFMd2ZLN1BUV2prREg0VTBhS1lBemIyX1N3?oc=5",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkVoMDlNT29SNFNpTG95dndSRWZVeDY3QWtSb3lfTS1QMEpBaW1JdW01NDlHakZQUEZnUkh6V0NzblMwQ2FMaVV0a1FQalh5S3ZrSktZQTVuR3NBdm1qcG9PeDBJUk01NzlNOVFQNmFsZG9LY2lITERDOU5zeUN3ZGlleVlCamZPVEhHRktnY2tXU2k5MWhmaU9vcGs4T05GaFlselVNZkUxelB5cWhBRDMzcmx3dG9UYjF4Rmt3?oc=5"
+  ]
+ },
+ "PBUM": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor",
+   "rumor"
+  ],
+  "bajada": "De acuerdo con AS, la caída en la final del Mundial Sub-17 no borra una temporada con títulos en el Europeo Sub-19 y el Mundial Sub-15.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [],
+   "jugadores": [
+    "Eloi",
+    "Morante"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "selecciones menores"
+  ],
+  "enviado": "2026-12-14T00:37:55+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#EuropeoSub19",
+   "#MundialSub15",
+   "#SeleccionEspanola"
+  ],
+  "medios": [
+   "AS"
+  ],
+  "paleta": "radar",
+  "texto": "⚡ Según publicó el diario AS, el rendimiento de las divisiones juveniles deja un balance positivo pese a ceder en el partido definitorio del Mundial Sub-17.\n\nEl citado medio destacó que el año incluyó coronaciones en el Europeo Sub-19 y el Mundial Sub-15, poniendo la lupa sobre figuras como Eloi, Morante, Espart, Espí, Tunkara y Tiago Polo.",
+  "titular": "El balance de las selecciones menores según prensa española",
+  "urls": [
+   "https://as.com/futbol/seleccion/la-seleccion-del-futuro-eloi-morante-espart-espi-tunkara-tiago-polo-f202612-n/"
   ]
  },
  "QYMX": {
@@ -1200,7 +1323,7 @@
   ],
   "enviado": "2026-12-13T23:06:50+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": null,
   "hashtags": [
    "#Cruzados",
@@ -1211,6 +1334,7 @@
    "Bolavip Chile"
   ],
   "paleta": "bloque",
+  "respuesta": "2026-12-14T00:36:15+00:00",
   "texto": "Según dio a conocer Bolavip Chile, Universidad Católica afina los nombres para estructurar su probable once titular de cara al crucial choque contra Everton de Viña del Mar, en el marco de la definición por el cupo de Chile 4.",
   "titular": "La UC proyecta su alineación para definir el Chile 4",
   "urls": [
@@ -1238,7 +1362,7 @@
   ],
   "enviado": "2026-12-13T23:06:46+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": {
    "archivo": "José Mourinho 20250206 (1).jpg",
    "autor": "Zafer",
@@ -1255,6 +1379,7 @@
    "Mundo Deportivo"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-14T00:36:15+00:00",
   "texto": "🗣️ Luego del contundente triunfo ante Osasuna, José Mourinho atendió a los medios en el Santiago Bernabéu para repasar el compromiso y salir en defensa de Vinicius, asegurando que el futbolista se encuentra muy tranquilo y alejado de cualquier conflicto.\n\nPor otro lado, el entrenador remarcó que no contempla la partida de Thiago y aprovechó la ocasión para lanzarle una crítica a Moncayola.",
   "titular": "Mourinho pide dejar en paz a Vinicius tras golear a Osasuna",
   "urls": [

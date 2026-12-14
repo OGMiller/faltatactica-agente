@@ -17,6 +17,12 @@
   "t": "Manu Fernández: “Ahora captamos jugadores más temprano para mejorar a la Sub-17”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "0050ea9b5ef7711c": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "¿Quién transmite U Católica vs Everton? Horario, canal y dónde ver EN VIVO la definición del Chile 4",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "006b8e8f9c3a3d2d": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -126,8 +132,8 @@
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "037cba40ae69a752": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador N5F2",
   "t": "Colo-Colo gana su primera final de este domingo: campeón en el Futsal tras golear a Coquimbo",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -233,6 +239,12 @@
   "t": "Vidal agita a Colo Colo antes de la final contra la U",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "063883bfa6d007a8": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "2 partidos cierran la jornada 12 del grupo 1 de Primera Catalana",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "06476b4febaad4d5": {
   "estado": "candidata",
   "motivo": "",
@@ -281,6 +293,12 @@
   "t": "Cinco choques para iniciar la jornada en el grupo 3 de Primera Catalana",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "0777c39ffd818d33": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Uno a uno de Colo Colo: la farra de Romero y el juego brusco de Vidal no evitan la caída en los penales de la Copa Chile",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "07803570955a987f": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -328,6 +346,12 @@
   "motivo": "no es de fútbol",
   "t": "Criteria: Aprobación de Kast cayó a 19% y desaprobación se elevó al 72%",
   "ts": "2026-12-13T22:02:12+00:00"
+ },
+ "08ddad3873cb92e9": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "La U evita el doblete de Colo Colo y se corona como campeón de la Copa Chile en un Superclásico lleno de polémicas",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "09018d1b26cf172d": {
   "estado": "descartada",
@@ -485,11 +509,23 @@
   "t": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "1027acb1359ed727": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "UNIVERSIDAD DE CHILE CAMPEÓN DE LA COPA CHILE: por penales le ganó la final a Colo Colo (Videos)",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "103e766c3f96af2b": {
   "estado": "candidata",
   "motivo": "",
   "t": "“Será mejor que me contenga”: Lautaro Martínez explotó pese a que anotó dos goles y regaló una asistencia en el empate del Inter",
   "ts": "2026-12-13T22:02:12+00:00"
+ },
+ "1041ff025ce0720c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Los mejores memes de la jornada",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "10d679c532997c2f": {
   "estado": "candidata",
@@ -497,11 +533,23 @@
   "t": "Preparen los pañuelos, aquí lo tienen: el gol de Ferran a Argentina contado por los protagonistas",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "10dea7b117c45c1d": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Universidad de Chile se cobra revancha y vence en un duelo infartante a Colo Colo para ganar su séptima Copa Chile",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "114b50b98a526bae": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Sportiva Italiana y Colegio Los Leones definen al campeón de la Liga Nacional Femenina de básquetbol: cuándo juegan y quién transmite por TV",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "1198fed58234d4be": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "11b9381aa2b805c0": {
   "estado": "procesada",
@@ -662,7 +710,7 @@
  "1666dbedf44777c7": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
-  "t": "Colo Colo - U. de Chile hoy, final Copa Chile en directo: resumen, resultado y goles del Superclásico",
+  "t": "Colo Colo 1 (2) - U. de Chile 1 (3): goles, resultado y cómo va la final de la Copa Chile 2026, en directo",
   "ts": "2026-12-13T19:10:37+00:00"
  },
  "16810a00676715b7": {
@@ -676,6 +724,12 @@
   "motivo": "hecho ya cubierto",
   "t": "Inesperado: la decisión de Gago con Lichnovsky en la U para la final ante Colo-Colo",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "16d5c3f4195afe7f": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Partidos del fútbol chileno hoy 13 de diciembre: ¿qué duelos se juegan y dónde ver en vivo, por TV y online?",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "16fc67362aae4de6": {
   "estado": "candidata",
@@ -718,6 +772,12 @@
   "motivo": "",
   "t": "¿Qué fue del debutante más joven en la historia de La Roja?: le arrebató el récord a Alexis Sánchez, pero ya está retirado",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "17ced9724300bd3d": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Vidal acababa de perder la final ante la U y dejó una frase que dará que hablar: “Somos los campeones...”",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "1848ff98f2bd5024": {
   "estado": "descartada",
@@ -887,6 +947,12 @@
   "t": "Haaland también es humano: así perdonó el gol del triunfo del City en el minuto 101",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "1d98838bb0641f72": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "El particular análisis de Arturo Vidal: “Esto no empaña nada; llegamos a la final y ganamos fácilmente el campeonato”",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "1e1bf60cde0e1efa": {
   "estado": "candidata",
   "motivo": "",
@@ -1030,6 +1096,18 @@
   "motivo": "",
   "t": "La 'generación Tunkara' tendrá más oportunidades",
   "ts": "2026-12-13T19:10:37+00:00"
+ },
+ "2245ce5cd2259b64": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "3 duelos culminan la jornada 12 del grupo 3 de Primera Catalana",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
+ "2261a700667c77cd": {
+  "estado": "procesada",
+  "motivo": "borrador N5F2",
+  "t": "Colo-Colo se coronó campeón del Clausura 2026 de la Primera División de Futsal",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "226220fb486f664b": {
   "estado": "candidata",
@@ -1367,6 +1445,12 @@
   "t": "Así será el ingreso de los hinchas de Colo-Colo y la U a El Teniente por la final de la Copa Chile",
   "ts": "2026-12-13T13:25:08+00:00"
  },
+ "2e1d9da8f05ab854": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Uno a uno de Colo Colo: la farra de Romero y el juego brusco de Vidal no evitan la caída en los penales de la Copa Chile",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "2e467fc7bbd915c4": {
   "estado": "procesada",
   "motivo": "copia 8+ palabras seguidas de la fuente",
@@ -1547,6 +1631,12 @@
   "t": "El Ceuta pesca un punto postrero ante un frágil Leganés",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "3494790cfe3d8504": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Cipolletti de Río Negro venció a Olimpo y regresó a la Primera Nacional después de 25 años de ausencia",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "34a06abbf25bda10": {
   "estado": "candidata",
   "motivo": "",
@@ -1571,11 +1661,29 @@
   "t": "Fran García: \"Hay que salir en las primeras partes como en las segundas",
   "ts": "2026-12-12T23:41:00+00:00"
  },
+ "366f5a6f44a39900": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "En vivo: San Luis y Deportes Antofagasta se enfrentan en el partido de vuelta para definir el último ascenso a Primera",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
+ "3676cc0447ba3da5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Van Veen fires in three superb finishes to cruise past Krueger",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "36a7eb21834653af": {
   "estado": "candidata",
   "motivo": "",
   "t": "La UC jugará el Chile 4 en casa, pero Everton guarda un dato de visita",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "36be172eafc44e39": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Fernando Ortiz defendió el partido de Colo-Colo ante la U: \"Los 90 minutos fuimos superiores\"",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "3718309fa44bbad6": {
   "estado": "candidata",
@@ -1982,7 +2090,7 @@
  "42d8d960cc2f7d9c": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
-  "t": "Goles de Colo-Colo vs. U. de Chile: Resumen EN VIVO, videos y resultado de la FINAL de la Copa Chile 2026",
+  "t": "U. de Chile CAMPEÓN de Copa Chile 2026: Goles del 1-1 (3-2) vs. Colo-Colo, resumen EN VIVO y videos",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "42dd2f5ffe98ad22": {
@@ -2020,6 +2128,12 @@
   "motivo": "",
   "t": "Paso gigante de la Lazio",
   "ts": "2026-12-13T15:04:39+00:00"
+ },
+ "438f1c7c66ec75b6": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "43b478a040aedb9a": {
   "estado": "descartada",
@@ -2128,6 +2242,12 @@
   "motivo": "",
   "t": "“La despedida más difícil de mi carrera”: el adiós que golpea a Santiago Wanderers",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "48362520d12ac183": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Atlético de Madrid-Valencia, en imágenes: un duelo de locura en el Metropolitano",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "48529e86233ed713": {
   "estado": "descartada",
@@ -2264,7 +2384,7 @@
  "4b458c26ec2951e6": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
-  "t": "⭕ Ver HBO Max EN VIVO: seguir Colo-Colo vs. U. de Chile EN DIRECTO por final de la Copa Chile 2026",
+  "t": "⭕ Ver HBO Max EN VIVO: seguir Colo-Colo vs. U. de Chile EN DIRECTO (definición por penales)",
   "ts": "2026-12-13T22:18:09+00:00"
  },
  "4b8c05cb04fc0d2e": {
@@ -2334,8 +2454,8 @@
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "4e2d113ab620f1aa": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "Sin cupo ni premio en dinero: Colo Colo y la U solo juegan por la Copa Chile",
   "ts": "2026-12-13T12:04:40+00:00"
  },
@@ -2664,8 +2784,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "598ddb3310d9f386": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "Superclásico: el mejor partido posible para definir al campeón de la Copa Chile",
   "ts": "2026-12-13T01:39:17+00:00"
  },
@@ -2795,6 +2915,12 @@
   "t": "Un nuevo hito para Alexia Putellas: 300 goles en su carrera",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "5db7e008650c44f7": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Uno a uno de la U: Arce y un coloso Castellón encumbran a los azules en el Superclásico para levantar la Copa Chile",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "5df7a6bc3d9fc8d2": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -2890,6 +3016,12 @@
   "motivo": "no es de fútbol",
   "t": "Las tortas de dulces__victoria2 también fueron aplaudidas en la Gala del Copihue",
   "ts": "2026-12-13T22:02:12+00:00"
+ },
+ "604e899c61305f2f": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "La U evita el doblete de Colo Colo y se corona como campeón de la Copa Chile en un Superclásico lleno de polémicas",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "60d98fb3004afb22": {
   "estado": "procesada",
@@ -3014,7 +3146,7 @@
  "649179b7fc8452e8": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
-  "t": "Colo Colo - Universidad de Chile en vivo: Superclásico por la final de Copa Chile 2026, en directo",
+  "t": "Colo Colo - U. de Chile, final Copa Chile en directo: goles y reacciones del Superclásico",
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "651c5d3d9c6ef054": {
@@ -3065,6 +3197,12 @@
   "t": "Adiós a las goleadas en las actas del fútbol base",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "66e94aca43fe388c": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "VIDEO | Figura de la U y una clara dedicatoria tras vencer a Colo-Colo: \"Chup... Correa\"",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "675e9e9f06b84293": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -3072,8 +3210,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "678b7f0a9a4208f5": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "Superclásico: el mejor partido posible para definir al campeón de la Copa Chile",
   "ts": "2026-12-13T01:39:17+00:00"
  },
@@ -3082,6 +3220,12 @@
   "motivo": "",
   "t": "Barça Atlètic - Reus, en imágenes",
   "ts": "2026-12-13T22:02:12+00:00"
+ },
+ "67c80189b371a2f9": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Se acabó la espera: Colo-Colo oficializa la renovación de Arturo Vidal",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "6856e0b7296995b4": {
   "estado": "candidata",
@@ -3203,6 +3347,12 @@
   "t": "Noche de dobletes con roles distintos",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "6cb8fdd1689ff87a": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Arturo Vidal metió un gol al minuto 100 y llevó la final a los penales",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "6d14aac7fd0e9d8c": {
   "estado": "candidata",
   "motivo": "",
@@ -3322,6 +3472,12 @@
   "motivo": "no es de fútbol",
   "t": "“Es lo más divertido que se me ocurre hacer”: Tony Hawk explicó por qué sigue practicando skateboarding pese a las lesiones",
   "ts": "2026-12-13T18:03:02+00:00"
+ },
+ "707f8e7f861c693e": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "708b14f8e2b1caf0": {
   "estado": "candidata",
@@ -3527,6 +3683,12 @@
   "t": "Informe arbitral explica la insólita expulsión de Igor Lichnovsky en la Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "777012b9afcfbbdd": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Escándalo: un árbitro atacó a un jugador con una lapicera y desató una batalla campal",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "77ccf3a3018b94ae": {
   "estado": "candidata",
   "motivo": "",
@@ -3545,6 +3707,12 @@
   "t": "Beñat San José: \"Hemos tenido tantas ocasiones como el Villarreal\"",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "77e4a0ed9054dd7f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Willy Chatiliez, de La Masía a Salamanca, sueña con un Mundial con La Roja adulta",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "77f56f8e02394bad": {
   "estado": "candidata",
   "motivo": "",
@@ -3558,9 +3726,9 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "783312efb85a64cc": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "En vivo: Colo Colo y la U se enfrentan en un nuevo Superclásico para definir al campeón de la Copa Chile",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Revive la final entre Colo Colo y la U que definió al campeón de la Copa Chile",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "7834bf69ed2f6d5f": {
@@ -3622,6 +3790,12 @@
   "motivo": "",
   "t": "\"Es la peor noticia, él ha podido escuchar el crujido\"",
   "ts": "2026-12-13T15:04:39+00:00"
+ },
+ "7a20f7f860c14af3": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Thiago Almada y Ángel Correa destacaron el rol clave de Stefano Di Carlo en sus llegadas a River",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "7a44612a8daba3cb": {
   "estado": "descartada",
@@ -3749,6 +3923,12 @@
   "t": "Championship roundup: Boro go top with win at Preston; Wolves held by Millwall",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "7e3680c774ccde07": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Fiesta azul en Rancagua: La U vence a Colo Colo con un Castellón gigante y es campeón de la Copa Chile",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "7e3ae97a2bf6b028": {
   "estado": "candidata",
   "motivo": "",
@@ -3776,7 +3956,7 @@
  "7f02644d4947ede9": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
-  "t": "Cerró una elección histórica en Independiente con presencia récord: comienza el conteo de votos",
+  "t": "Cerró una elección histórica en Independiente con presencia récord: se desarrolla el conteo de votos",
   "ts": "2026-12-13T12:04:40+00:00"
  },
  "7f0a41db623f3ed6": {
@@ -3869,6 +4049,12 @@
   "t": "El Bayer Leverkusen de Carles Martínez, segundo y el Bayern cae ¡al cuarto puesto!",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "8164b03000d52ea3": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Final de infarto: La U se queda con la Copa Chile tras vencer a Colo Colo en penales",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "816ffcfefbd0d1ef": {
   "estado": "candidata",
   "motivo": "",
@@ -3946,6 +4132,18 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "San Luis vs. Deportes Antofagasta: cuándo, a qué hora y cómo ver por TV el partido de vuelta por la final de la Liguilla de Ascenso",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "84d4df33207484fb": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
+ "84ed3b0005210f55": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Así fueron los cinco goles del Real Madrid ante Osasuna",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "850aa3d421b86530": {
   "estado": "candidata",
@@ -4043,6 +4241,12 @@
   "t": "Butarque resucita al Ceuta",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "8afd6e5ad7268c77": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Cuándo juegan Colo Colo vs Universidad de Chile por la Copa Chile: equipo, fecha y hora",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "8b4b668eb496c0cd": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -4114,6 +4318,12 @@
   "motivo": "",
   "t": "Arturo Vidal habla de su futuro e ilusiona en Alianza Lima para 2027",
   "ts": "2026-12-13T13:25:08+00:00"
+ },
+ "8da10fc39db44046": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "San Luis de Quillota vs. Deportes Antofagasta, final liguilla Primera B: Sigue aquí EN VIVO y ONLINE e partido",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "8dc2c2fdd99e887b": {
   "estado": "candidata",
@@ -4200,9 +4410,9 @@
   "ts": "2026-12-13T15:04:39+00:00"
  },
  "8fb41c61c361b729": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "EN VIVO | Colo-Colo vs. la U por la final de Copa Chile: minuto a minuto",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Final | Colo-Colo 1(2)-(3)1 Universidad de Chile por la final de Copa Chile 2026",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "8fbb67ef469ee909": {
@@ -4302,9 +4512,9 @@
   "ts": "2026-12-13T18:03:02+00:00"
  },
  "9445c4ab14a55fb7": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "📲 Ver TNT Sports HD EN VIVO: señal U. de Chile vs. Colo-Colo por la final de la Copa Chile 2026",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "TNT Sports HD te llevó el superclásico U. de Chile vs. Colo-Colo por la final de la Copa Chile 2026",
   "ts": "2026-12-13T22:18:09+00:00"
  },
  "944f8d3c1eb5aa78": {
@@ -4361,6 +4571,12 @@
   "t": "Cinco lucas y Cancún: la anécdota de Fernando González y Massú en Roland Garros",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "971e3ef9463b349e": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Rechazaron millonaria oferta: revelan que Daniela Aránguiz y Cuco Cerda pudieron entrar a ¿Volverías con tu Ex? 3",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "97951f139e3899ba": {
   "estado": "candidata",
   "motivo": "",
@@ -4402,6 +4618,12 @@
   "motivo": "",
   "t": "Colo Colo mueve el mercado y avanza por su primer refuerzo para 2027: ya hay oferta formal",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "99f92119dfd2b4e2": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Resultado Colo-Colo vs U. de Chile (3-4): marcador final, goles, resumen y posiciones (Copa Chile) | All Football",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "9a00098c6b5b0b88": {
   "estado": "procesada",
@@ -4673,6 +4895,12 @@
   "t": "Brighton rediscover goalscoring touch to sink Everton and soar back up to third",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "a1b286f5c86199df": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "En vivo: San Luis y Deportes Antofagasta se enfrentan en el partido de vuelta para definir el último ascenso a Primera",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "a1b477acc3c0b643": {
   "estado": "candidata",
   "motivo": "",
@@ -4780,6 +5008,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "San Luis vs Deportes Antofagasta: ¿A qué hora y dónde ver la definición de la liguilla de ascenso?",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "a4e831a845bd4542": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Colo Colo vs U de Chile: penales EN VIVO en la final de la Copa Chile",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "a5357917f5d1c348": {
   "estado": "candidata",
@@ -4931,6 +5165,12 @@
   "t": "San Luis vs. Deportes Antofagasta: cuándo, a qué hora y cómo ver por TV el partido de vuelta por la final de la Liguilla de Ascenso",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "a933ebd7e3a08424": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "¿Cuál es el premio al campeón de la Copa Chile?",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "a9397533b40038ec": {
   "estado": "procesada",
   "motivo": "borrador 85RY",
@@ -4966,6 +5206,12 @@
   "motivo": "",
   "t": "El Barcelona no tiene piedad del Málaga: las imágenes del 0-6",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "aa73f599e0000511": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Martorell le gana la partida al Singuerlín en un duelo de la zona alta de la Lliga Elit",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "aa815dc3928786eb": {
   "estado": "candidata",
@@ -5232,9 +5478,9 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "b06612f7cd7f42bd": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "Colo-Colo vs Universidad de Chile EN VIVO: minuto a minuto, goles y resultado (Copa Chile 2026)",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Colo-Colo 1-1 Universidad de Chile: resultado, goles y resumen del partido (Copa Chile 2026)",
   "ts": "2026-12-13T19:10:37+00:00"
  },
  "b13d16a467ecad30": {
@@ -5248,6 +5494,12 @@
   "motivo": "",
   "t": "No es Fernando Zampedri: este fue el mejor jugador de la Liga de Primera según las estadísticas",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "b1a499fe3bf11eb6": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Carabineros instaló avanzada en Campos de Hielo Sur",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "b1b6a9b7c5f33b76": {
   "estado": "descartada",
@@ -5320,6 +5572,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "El desgarrador video que expuso el extremo sufrimiento de una estrella de UFC para “cortar el peso” horas antes de su pelea",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "b459c865007e5ef4": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "El desahogo de Gabriel Castellón tras ser el héroe de la U en la final de la Copa Chile 2026: “Ha sido un año de aguantar críticas y maldad ",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "b471b1e860b85400": {
   "estado": "procesada",
@@ -5410,6 +5668,12 @@
   "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "“Hagamos el último baile de La Roja”: el plan de Beccacece que no llegó a la banca",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "b73b2eb9e8a07842": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "U. de Chile es campeón de la Copa Chile 2026: consiguió su séptimo título tras vencer a Colo Colo",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "b75440add6870372": {
   "estado": "candidata",
@@ -5615,6 +5879,12 @@
   "t": "Los puntajes de River Plate en la final que lo consagró campeón del Torneo Clausura",
   "ts": "2026-12-13T01:39:17+00:00"
  },
+ "be5ec1bc66011c75": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "be6a167d103534d1": {
   "estado": "candidata",
   "motivo": "",
@@ -5741,6 +6011,12 @@
   "t": "Ipswich Town - Newcastle United, en directo | Premier League",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "c24c450b326c8351": {
+  "estado": "procesada",
+  "motivo": "borrador 85WN",
+  "t": "Ortiz revela el problema que afectó a Colo Colo antes de la final ante la U y lanza inesperada queja: “Espero que mejoren”",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "c27a902178fd1819": {
   "estado": "procesada",
   "motivo": "borrador Y5LM",
@@ -5831,6 +6107,12 @@
   "t": "Gray victorious in first game as Killie come from behind to beat Dundee",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "c5c25ab48bb7e1a1": {
+  "estado": "procesada",
+  "motivo": "borrador PBUM",
+  "t": "La Selección del futuro: Eloi, Morante, Espart, Espí, Tunkara, Tiago Polo...",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "c5cc84a66c3c89b9": {
   "estado": "candidata",
   "motivo": "",
@@ -5848,6 +6130,12 @@
   "motivo": "no es de fútbol",
   "t": "El saludo de Antonelli que sorprendió, el incómodo momento de Russell y por qué no fue Verstappen: las perlitas de la gala de la FIA",
   "ts": "2026-12-13T19:10:37+00:00"
+ },
+ "c66813c6d62ec2d6": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Lucas Assadi visitó el camarín de Universidad de Chile en la previa de la final ante Colo-Colo",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "c748d91fd2f45ae0": {
   "estado": "candidata",
@@ -5938,6 +6226,12 @@
   "motivo": "no es de fútbol",
   "t": "“Eso me quebró”: Carmen Gloria Arroyo reflexiona sobre la cruel fake news que involucró a Pamela Lagos",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "c9dbc3c0e9987233": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "¡Brindemos camaradas! Universidad de Chile vence a Colo Colo y se proclama campeón de la Copa Chile 2026",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "c9f1d2be05bcb2e5": {
   "estado": "candidata",
@@ -6173,6 +6467,12 @@
   "t": "Prueba de altura para el Athletic en Riazor",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "d086ad0d6d79e81c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Los dos clubes que tendrían en carpeta a Ronald Fuentes",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "d08b11720a99c179": {
   "estado": "candidata",
   "motivo": "",
@@ -6354,9 +6654,9 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "d69423cfb2f9c762": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "Colo Colo 0-1 U de Chile: Minuto a minuto y dónde ver la final de Copa Chile 2026",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "U de Chile derrota a Colo Colo en penales y es el campeón de la Copa Chile 2026",
   "ts": "2026-12-13T22:02:12+00:00"
  },
  "d6d1a84af9a8ecb0": {
@@ -6382,6 +6682,12 @@
   "motivo": "borrador WZ4U",
   "t": "Golpe al mercado del fútbol chileno: ‘Paqui’ Meneghini tiene nuevo club",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "d8234d05b43ca672": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "2 encuentros concluyen la jornada 12 del grupo 2 de Primera Catalana",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "d83a720480452460": {
   "estado": "procesada",
@@ -6773,6 +7079,12 @@
   "t": "Crystal Palace - Manchester United, en directo: Premier League, hoy en vivo",
   "ts": "2026-12-13T19:10:37+00:00"
  },
+ "e60f4ce7240b372f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Barça de Flick, camino de todos los récords goleadores",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "e61c1da5d678fbd9": {
   "estado": "candidata",
   "motivo": "",
@@ -6880,6 +7192,12 @@
   "motivo": "",
   "t": "Allende va por el PSG en el último año de su contrato con Sundowns",
   "ts": "2026-12-13T13:25:08+00:00"
+ },
+ "e8ff6cdfeb6e2045": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Ladrón que asaltó una iglesia y apuñaló a un cura fue condenado a siete años de cárcel",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "e90f2f86bbed1b58": {
   "estado": "candidata",
@@ -7181,6 +7499,12 @@
   "t": "Lorient - Lille, en directo | Ligue 1",
   "ts": "2026-12-13T13:25:08+00:00"
  },
+ "f549a06ccc974e74": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "San Luis vs Antofagasta: minuto a minuto, dónde ver en vivo y goles de la final Liguilla del Ascenso Primera B",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "f57d3c7b653b96b4": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -7265,6 +7589,12 @@
   "t": "La U toma una drástica decisión con Juan Martín Lucero",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "f847ea18f2258a42": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "La frase de “consuelo” de Arturo Vidal tras perder la final con la “U”",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "f859f53fbe294d41": {
   "estado": "procesada",
   "motivo": "borrador Y26A",
@@ -7343,6 +7673,12 @@
   "t": "El 1x1 del Barça ante el Málaga CF",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "fb19c6596f3daee9": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Escándalo en la final de la Copa Chile: el polémico penal que le permitió a Colo Colo empatar ante la U",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "fb23a2088404cbc1": {
   "estado": "candidata",
   "motivo": "",
@@ -7403,6 +7739,12 @@
   "t": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "fc2e41b21b475a0e": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "\"Esto no empaña nuestro año\": Arturo Vidal respaldó la temporada de Colo-Colo pese a perder la final",
+  "ts": "2026-12-14T00:36:19+00:00"
+ },
  "fc39a1ec752eb9c7": {
   "estado": "candidata",
   "motivo": "",
@@ -7456,6 +7798,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "¿Quién transmite San Luis vs Antofagasta? Horario, canal y dónde ver EN VIVO por la Liguilla de Ascenso 2026",
   "ts": "2026-12-12T23:41:00+00:00"
+ },
+ "fe6b242cf0f42124": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Anderson takes swipe at pundits after feeling 'underestimated'",
+  "ts": "2026-12-14T00:36:19+00:00"
  },
  "fe7a8a882e10da6a": {
   "estado": "procesada",
