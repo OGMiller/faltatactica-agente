@@ -19,7 +19,7 @@ tarjeta y la manda a Telegram. No publica en Instagram.
    **Foto:** si el protagonista tiene foto con licencia libre en Wikimedia Commons (y no es un tema
    sensible), la tarjeta la usa recortada al rostro y en duotono, con crédito en el pie de foto
    (regla 6 del CLAUDE.md). Variable `FOTOS=false` para apagarlas.
-5. **Tarjeta:** 1080×1350 JPEG, diseño propio (tipografías OFL Anton, Bricolage Grotesque y Space Mono), 3 estilos que rotan en la Fase 1: Zine, Bloque y Ácida.
+5. **Tarjeta:** 1080×1350 JPEG, diseño propio (tipografías OFL Anton, Bricolage Grotesque y Space Mono), 5 estilos, uno por tipo de noticia: Radar (rumores, con sello "RUMOR · SIN CONFIRMAR"), Bloque (mercado), Zine (Chile), Roja (La Roja y chilenos afuera) y Ácida (Europa y Champions).
 6. **Telegram:** responde `OK <id>` o `NO <id>`; sin respuesta en 2 h se marca como expirado.
 
 Corre en GitHub Actions (`.github/workflows/run.yml`): un turno cada 2 horas entre las 08:00 y las
@@ -32,7 +32,7 @@ py -V:3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 copy .env.example .env   # y completa las claves (nunca se sube)
 .\.venv\Scripts\python.exe -m agent --dry-run        # todo local, sin Telegram ni cambios en state/
-.\.venv\Scripts\python.exe -m agent.render.card      # muestras de los 3 estilos en salida/
+.\.venv\Scripts\python.exe -m agent.render.card      # muestras de los 5 estilos en salida/
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\ruff.exe check . ; .\.venv\Scripts\ruff.exe format .
 ```

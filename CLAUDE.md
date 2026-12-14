@@ -85,7 +85,7 @@ Hosting de imágenes: **GitHub Pages** (rama `gh-pages`), URL pública directa a
 5. **Redacción propia** citando la fuente en el pie. Nunca copiar párrafos ni titulares textuales (Ley 17.336, art. 71 B: solo fragmentos breves con fuente y autor).
 6. **Imágenes:** plantillas propias. Prohibido: fotos de agencias/medios, escudos oficiales como elemento gráfico, imágenes realistas generadas con IA.
    **Excepción (decisión de Matías, 13-dic-2026): fotos con licencia libre de Wikimedia Commons**, solo si cumplen las 5 condiciones:
-   1. Es la foto principal (P18) en Wikidata de la persona correcta: humano, futbolista o entrenador, nombre exacto y un solo candidato (si hay dudas, sin foto).
+   1. Persona correcta en Wikidata: humano, futbolista o entrenador, nombre exacto y un solo candidato (si hay dudas, sin foto). La foto es su foto principal (P18) o una de su categoría de Commons (P373) con un solo rostro y su apellido en el nombre del archivo (ampliado el 13-dic-2026). Resolución mínima: si el recorte queda chico, sin foto.
    2. Licencia de la lista blanca: dominio público, CC0, CC BY o CC BY-SA (nunca NC ni ND).
    3. Crédito en el pie de foto: autor, licencia, "vía Wikimedia Commons (editada)".
    4. Siempre estilizada con el diseño de la tarjeta (recorte al rostro y duotono), nunca la foto tal cual.
@@ -101,7 +101,7 @@ Hosting de imágenes: **GitHub Pages** (rama `gh-pages`), URL pública directa a
   - Europeo (ligas top y Champions): RSS + **football-data.org** (plan gratis: 12 competiciones, 10 consultas/min, marcadores con retraso). Verifica las competiciones disponibles con `GET /v4/competitions`.
 - **Fuentes RSS:** propone una lista de 10–20 feeds, **verifica que cada uno responda** y preséntala a Matías para aprobación. Chequeo diario de salud: si un feed falla 3 días seguidos, avisa por Telegram.
 - **Tono:** cercano, con modismos chilenos moderados, sin perder precisión ni caer en lo ofensivo. Sin hashtags repetidos entre posts (máx. 5 por post).
-- **Colores/plantillas:** propone **3 paletas** con su plantilla de ejemplo; Matías elige al ver los borradores de la Fase 1.
+- **Estilos de tarjeta (decisión de Matías, 13-dic-2026):** uno por tipo de noticia. Rumor → Radar (con sello "RUMOR · SIN CONFIRMAR"), Mercado → Bloque, Chile → Zine, La Roja y chilenos afuera → Roja, Europa y Champions → Ácida. Ver `agent/render/palettes.py`.
 
 ## 9. Límites y respaldos
 

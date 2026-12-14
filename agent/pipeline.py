@@ -15,7 +15,7 @@ from agent.llm import CadenaLLM, SinProveedores, crear_cadena
 from agent.modelos import Borrador, Grupo
 from agent.redaccion import redactar, redactar_datos, revisar
 from agent.render.card import generar_tarjeta
-from agent.render.palettes import PALETAS, paleta_para
+from agent.render.palettes import PALETAS, estilo_para
 from agent.sources import rss
 from agent.sources.espn import ESPN
 from agent.sources.football_data import FootballData, contrastar
@@ -209,7 +209,7 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             b.tema_sensible,
         )
         id_ = id_corto(set(estado.borradores))
-        clave = paleta_para(len(estado.borradores))
+        clave = estilo_para(b.categoria, b.es_rumor)
         ruta = generar_tarjeta(
             b.titular,
             b.bajada,

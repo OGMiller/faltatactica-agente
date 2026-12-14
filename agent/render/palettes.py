@@ -1,6 +1,6 @@
-"""Los 3 estilos de tarjeta propuestos. Matías elige uno al ver los borradores de la Fase 1.
+"""Los 5 estilos de tarjeta: uno por tipo de noticia (decisión de Matías, 13-dic-2026).
 
-Todos son diseño propio: tipografía, bloques de color, grano y semitono. Sin fotos ni escudos.
+Todos son diseño propio: tipografía, bloques de color, grano y semitono. Sin escudos.
 """
 
 from __future__ import annotations
@@ -29,6 +29,7 @@ class Estilo:
     foto_oscuro: str = "#111111"
     foto_claro: str = "#EFEBE2"
     marco: str = "#111111"
+    adorno: str | None = None  # "radar" (ondas de rumor) o "estrella" (la Roja)
 
 
 ESTILOS = {
@@ -88,13 +89,62 @@ ESTILOS = {
         foto_claro="#C8FF2E",
         marco="#C8FF2E",
     ),
+    "radar": Estilo(
+        nombre="Radar",
+        fondo="#16131F",
+        tinta="#EEEAFF",
+        texto="#B9B3CF",
+        marcador="#B69CFF",
+        tinta_marcador="#16131F",
+        sticker="#16131F",
+        tinta_sticker="#B69CFF",
+        cinta="#B69CFF",
+        tinta_cinta="#16131F",
+        fondo_palabra="#B69CFF26",
+        semitono="#B69CFF40",
+        grano=0.12,
+        foto_oscuro="#16131F",
+        foto_claro="#CDBBFF",
+        marco="#B69CFF",
+        adorno="radar",
+    ),
+    "roja": Estilo(
+        nombre="Roja",
+        fondo="#D3121B",
+        tinta="#FFFFFF",
+        texto="#FFE9E7",
+        marcador="#0B2F8C",
+        tinta_marcador="#FFFFFF",
+        sticker="#FFFFFF",
+        tinta_sticker="#D3121B",
+        cinta="#0B2F8C",
+        tinta_cinta="#FFFFFF",
+        fondo_palabra="#FFFFFF2E",
+        semitono="#FFFFFF33",
+        grano=0.11,
+        foto_oscuro="#0B2F8C",
+        foto_claro="#FFFFFF",
+        marco="#FFFFFF",
+        adorno="estrella",
+    ),
+}
+
+# Un estilo por tipo de noticia. El rumor manda sobre la categoría.
+ESTILO_POR_CATEGORIA = {
+    "MERCADO": "bloque",
+    "CHILE": "zine",
+    "LA ROJA": "roja",
+    "CHILENOS AFUERA": "roja",
+    "EUROPA": "acida",
+    "CHAMPIONS": "acida",
 }
 
 # Compatibilidad: el resto del código habla de "paletas"
 PALETAS = ESTILOS
 
 
-def paleta_para(indice: int) -> str:
-    """Fase 1: rota los estilos para que Matías vea los tres en los borradores."""
-    claves = list(ESTILOS)
-    return claves[indice % len(claves)]
+def estilo_para(categoria: str, es_rumor: bool = False) -> str:
+    """Estilo según el tipo de noticia; las noticias sin categoría conocida van en Zine."""
+    if es_rumor:
+        return "radar"
+    return ESTILO_POR_CATEGORIA.get((categoria or "").upper().strip(), "zine")

@@ -105,3 +105,23 @@ def test_recorte_sin_rostro_devuelve_none():
 def test_credito():
     f = Foto(Image.new("RGB", (10, 10)), "Arturo Vidal", "Q1", "x.jpg", "Autor X", "CC BY-SA 3.0")
     assert f.credito() == "📷 Foto: Autor X, CC BY-SA 3.0, vía Wikimedia Commons (editada)"
+
+
+def test_apellido_en_nombre_de_archivo():
+    from agent.fotos import _apellido_en
+
+    assert _apellido_en("Arturo Vidal Copiapó v Colo-Colo 20241110 41.jpg", "Arturo Vidal")
+    assert _apellido_en("Charles-Aranguiz-2018-08-19.jpg", "Charles Aránguiz")
+    assert not _apellido_en("Estadio Monumental 2020.jpg", "Arturo Vidal")
+
+
+def test_estilo_por_tipo_de_noticia():
+    from agent.render.palettes import ESTILOS, estilo_para
+
+    assert estilo_para("MERCADO", es_rumor=True) == "radar"  # el rumor manda
+    assert estilo_para("MERCADO") == "bloque"
+    assert estilo_para("CHILE") == "zine"
+    assert estilo_para("LA ROJA") == estilo_para("CHILENOS AFUERA") == "roja"
+    assert estilo_para("CHAMPIONS") == estilo_para("EUROPA") == "acida"
+    assert estilo_para("OTRA") == "zine"
+    assert len(ESTILOS) == 5

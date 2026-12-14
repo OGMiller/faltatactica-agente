@@ -15,11 +15,11 @@ import sys
 from datetime import UTC, datetime, timedelta
 
 from agent import config
-from agent.fotos import Wikimedia, foto_por_qid
+from agent.fotos import Wikimedia, foto_guardada
 from agent.horario import hora_chile
 from agent.pipeline import aviso_foto, componer_pie
 from agent.render.card import generar_tarjeta
-from agent.render.palettes import PALETAS, paleta_para
+from agent.render.palettes import PALETAS, estilo_para
 from agent.state import Estado, ahora_iso, desde_iso
 from agent.telegram import Telegram, id_corto
 from agent.util import configurar_logging, log, ocultar_secretos
@@ -68,13 +68,9 @@ def reenviar(cfg, estado: Estado, tg: Telegram | None, ids: list[str]) -> list[s
     for original in ids:
         b = estado.borradores[original]
         datos_foto = b.get("foto") or {}
-        foto = (
-            foto_por_qid(wiki, datos_foto["qid"], datos_foto.get("persona", ""))
-            if wiki and datos_foto.get("qid")
-            else None
-        )
+        foto = foto_guardada(wiki, datos_foto) if wiki and datos_foto.get("archivo") else None
         nuevo = id_corto(set(estado.borradores))
-        clave = paleta_para(len(estado.borradores))
+        clave = estilo_para(b["categoria"], b.get("es_rumor", "rumor" in b.get("avisos", [])))
         ruta = generar_tarjeta(
             b["titular"],
             b["bajada"],

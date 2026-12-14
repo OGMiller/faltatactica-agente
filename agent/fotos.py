@@ -1,8 +1,9 @@
 """Foto del protagonista desde Wikimedia Commons (regla 6, excepción del 13-dic-2026).
 
 Solo se usa si cumple las 5 condiciones:
-1. Foto principal (P18) en Wikidata de la persona correcta: humano, futbolista o entrenador,
-   nombre exacto y un solo candidato (si hay dudas, sin foto).
+1. Persona correcta en Wikidata: humano, futbolista o entrenador, nombre exacto y un solo
+   candidato (si hay dudas, sin foto). La foto es su foto principal (P18) o, si esa es chica,
+   una de su categoría de Commons (P373) con un solo rostro y su apellido en el nombre del archivo.
 2. Licencia libre de la lista blanca (dominio público, CC0, CC BY, CC BY-SA; nunca NC ni ND).
 3. Crédito en el pie de foto (Foto.credito).
 4. Siempre estilizada: aquí se recorta al rostro y la tarjeta le aplica el duotono.
@@ -31,7 +32,9 @@ AGENTE_HTTP = "noticias-futbol-bot/1.0 (python-requests)"
 HUMANO = "Q5"
 OCUPACIONES = {"Q937857", "Q628099"}  # futbolista, entrenador de fútbol
 ESPERA_TOTAL = 75  # segundos máximos esperando a Wikimedia por corrida (responde 429 a menudo)
-LADO_MINIMO = 260  # recorte más chico que esto se ve pixelado
+LADO_MINIMO = 420  # la foto ocupa ~470 px en la tarjeta: más chica se vería pixelada
+MAX_INTENTOS = 4  # fotos que se bajan como máximo por persona (cuida el límite de Wikimedia)
+EXTENSIONES = (".jpg", ".jpeg", ".png")
 
 
 class SinTiempo(Exception):
@@ -114,8 +117,8 @@ def _nombres(entidad: dict) -> set[str]:
     return {" ".join(normalizar(n).split()) for n in nombres if n}
 
 
-def _p18(claims: dict) -> str:
-    for c in claims.get("P18", []):
+def _p18(claims: dict, propiedad: str = "P18") -> str:
+    for c in claims.get(propiedad, []):
         valor = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
         if isinstance(valor, str):
             return valor
@@ -157,7 +160,14 @@ def candidatos(api: Wikimedia, nombre: str) -> list[dict]:
             continue
         if buscado not in _nombres(e):
             continue
-        salida.append({"qid": qid, "p18": _p18(claims), "equipos": _ids(claims, "P54")})
+        salida.append(
+            {
+                "qid": qid,
+                "p18": _p18(claims),
+                "categoria": _p18(claims, "P373"),
+                "equipos": _ids(claims, "P54"),
+            }
+        )
     return salida
 
 
@@ -202,8 +212,11 @@ def _limpio(html: str, largo: int = 60) -> str:
 
 
 # --- 4. recorte al rostro ---------------------------------------------------------------
-def recortar_rostro(img: Image.Image) -> Image.Image | None:
-    """Recorte vertical centrado en el rostro. None si no hay uno claro (o hay varios)."""
+def recortar_rostro(img: Image.Image, estricto: bool = False) -> Image.Image | None:
+    """Recorte vertical centrado en el rostro. None si no hay uno claro (o hay varios).
+
+    estricto: exige un único rostro en toda la foto (fotos de la categoría de Commons, donde
+    podría aparecer otra persona más grande que el protagonista)."""
     import cv2
     import numpy as np
 
@@ -218,7 +231,7 @@ def recortar_rostro(img: Image.Image) -> Image.Image | None:
         key=lambda f: f[2] * f[3],
         reverse=True,
     )
-    if len(caras) == 0:
+    if len(caras) == 0 or (estricto and len(caras) > 1):
         return None
     if len(caras) > 1 and caras[1][2] * caras[1][3] > 0.5 * caras[0][2] * caras[0][3]:
         return None  # foto grupal: no se sabe quién es
@@ -235,40 +248,97 @@ def recortar_rostro(img: Image.Image) -> Image.Image | None:
 
 
 # --- búsqueda completa ------------------------------------------------------------------
-def _foto_de(api: Wikimedia, qid: str, persona: str, archivo: str) -> Foto | None:
-    if not archivo:
-        return None
+def _infos(api: Wikimedia, archivos: list[str]) -> dict[str, dict]:
+    """imageinfo (url, tamaño y licencia) de hasta 50 archivos en una sola consulta."""
+    if not archivos:
+        return {}
     r = api.get(
         COMMONS,
         {
             "action": "query",
-            "titles": f"File:{archivo}",
+            "titles": "|".join(f"File:{a}" for a in archivos[:50]),
             "prop": "imageinfo",
-            "iiprop": "url|extmetadata",
+            "iiprop": "url|size|extmetadata",
             "iiurlwidth": 1400,
         },
     )
-    paginas = list((r.get("query") or {}).get("pages", {}).values())
-    info = ((paginas[0].get("imageinfo") or [{}])[0]) if paginas else {}
+    salida = {}
+    for p in ((r.get("query") or {}).get("pages") or {}).values():
+        info = (p.get("imageinfo") or [{}])[0]
+        if info:
+            salida[p.get("title", "").removeprefix("File:").replace("_", " ")] = info
+    return salida
+
+
+def _archivos_categoria(api: Wikimedia, categoria: str) -> list[str]:
+    if not categoria:
+        return []
+    r = api.get(
+        COMMONS,
+        {
+            "action": "query",
+            "list": "categorymembers",
+            "cmtitle": f"Category:{categoria}",
+            "cmtype": "file",
+            "cmlimit": 50,
+        },
+    )
+    return [
+        m["title"].removeprefix("File:")
+        for m in (r.get("query") or {}).get("categorymembers", [])
+        if m.get("title", "").lower().endswith(EXTENSIONES)
+    ]
+
+
+def _apellido_en(archivo: str, persona: str) -> bool:
+    partes = [p for p in normalizar(persona).split() if len(p) >= 3]
+    return bool(partes) and partes[-1] in normalizar(archivo)
+
+
+def _foto_de(
+    api: Wikimedia, qid: str, persona: str, archivo: str, info: dict, estricto: bool
+) -> Foto | None:
     meta = info.get("extmetadata") or {}
     codigo = _limpio((meta.get("License") or {}).get("value", ""))
     nombre_lic = _limpio((meta.get("LicenseShortName") or {}).get("value", ""))
     autor = _limpio((meta.get("Artist") or {}).get("value", ""))
     if not licencia_ok(codigo):
-        log.info("Foto de %s descartada: licencia '%s'", persona, codigo or "desconocida")
+        log.info("Foto %s descartada: licencia '%s'", archivo[:40], codigo or "desconocida")
         return None
     if not autor:
-        log.info("Foto de %s descartada: sin autor para el crédito", persona)
+        log.info("Foto %s descartada: sin autor para el crédito", archivo[:40])
         return None
     url = info.get("thumburl") or info.get("url")
     if not url:
         return None
     imagen = Image.open(io.BytesIO(api.bajar(url)))
-    recorte = recortar_rostro(imagen)
+    recorte = recortar_rostro(imagen, estricto=estricto)
     if recorte is None:
-        log.info("Foto de %s descartada: sin un rostro claro", persona)
+        log.info("Foto %s descartada: sin un rostro claro o muy chica", archivo[:40])
         return None
     return Foto(recorte, persona, qid, archivo, autor, nombre_lic or codigo.upper())
+
+
+def _mejor_foto(api: Wikimedia, elegido: dict, persona: str) -> Foto | None:
+    """P18 primero; si no sirve, las fotos más grandes de su categoría de Commons."""
+    p18 = elegido.get("p18", "")
+    de_categoria = [
+        a
+        for a in _archivos_categoria(api, elegido.get("categoria", ""))
+        if a != p18 and _apellido_en(a, persona)
+    ]
+    infos = _infos(api, ([p18] if p18 else []) + de_categoria[:49])
+    lado = lambda a: min(infos[a].get("width", 0), infos[a].get("height", 0))  # noqa: E731
+    orden = ([p18] if p18 in infos else []) + sorted(
+        (a for a in de_categoria if a in infos and lado(a) >= LADO_MINIMO * 2),
+        key=lado,
+        reverse=True,
+    )
+    for archivo in orden[:MAX_INTENTOS]:
+        foto = _foto_de(api, elegido["qid"], persona, archivo, infos[archivo], archivo != p18)
+        if foto:
+            return foto
+    return None
 
 
 def buscar_foto(
@@ -280,8 +350,8 @@ def buscar_foto(
     try:
         for persona in [p for p in personas if p][:2]:
             elegido = elegir(api, candidatos(api, persona), equipos)
-            if elegido and elegido["p18"]:
-                foto = _foto_de(api, elegido["qid"], persona, elegido["p18"])
+            if elegido:
+                foto = _mejor_foto(api, elegido, persona)
                 if foto:
                     return foto
     except SinTiempo:
@@ -291,12 +361,14 @@ def buscar_foto(
     return None
 
 
-def foto_por_qid(api: Wikimedia, qid: str, persona: str) -> Foto | None:
-    """Para reenvíos: vuelve a bajar la foto de una persona ya identificada."""
+def foto_guardada(api: Wikimedia, datos: dict) -> Foto | None:
+    """Para reenvíos: vuelve a bajar la misma foto ya validada (persona, archivo y licencia)."""
     try:
-        e = api.get(WIKIDATA, {"action": "wbgetentities", "ids": qid, "props": "claims"})
-        claims = ((e.get("entities") or {}).get(qid) or {}).get("claims") or {}
-        return _foto_de(api, qid, persona, _p18(claims))
+        archivo = datos.get("archivo", "")
+        info = _infos(api, [archivo]).get(archivo)
+        if not info:
+            return None
+        return _foto_de(api, datos.get("qid", ""), datos.get("persona", ""), archivo, info, False)
     except Exception as ex:
         log.warning("Foto no disponible: %s", type(ex).__name__)
         return None

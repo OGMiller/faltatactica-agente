@@ -86,6 +86,27 @@ def _grano(img: Image.Image, intensidad: float) -> Image.Image:
     return Image.blend(base, ImageChops.overlay(base, ruido), intensidad)
 
 
+def _adorno(capa: Image.Image, e: Estilo, con_foto: bool) -> None:
+    """Elemento propio de los estilos Radar (ondas) y Roja (estrella de cinco puntas)."""
+    d = ImageDraw.Draw(capa)
+    color = _rgba(e.semitono)
+    if e.adorno == "radar":
+        # ondas concéntricas que salen de una esquina, como un radar que capta un rumor
+        cx, cy = (ANCHO + 60, 620) if con_foto else (ANCHO - 40, 120)
+        for i, r in enumerate(range(90, 900, 85)):
+            d.arc([cx - r, cy - r, cx + r, cy + r], 0, 360, fill=color, width=6 if i % 2 else 3)
+        d.ellipse([cx - 22, cy - 22, cx + 22, cy + 22], fill=_rgba(e.marcador))
+    elif e.adorno == "estrella":
+        # estrella grande en contorno, cortada por el borde
+        cx, cy, r = (150, 760, 330) if con_foto else (ANCHO - 120, 230, 300)
+        puntos = []
+        for i in range(10):
+            ang = math.radians(-90 + i * 36)
+            rr = r if i % 2 == 0 else r * 0.40
+            puntos.append((cx + rr * math.cos(ang), cy + rr * math.sin(ang)))
+        d.polygon(puntos, outline=color, width=6)
+
+
 def _semitono(capa: Image.Image, caja: tuple[int, int, int, int], color: str, hacia: str) -> None:
     """Puntos de semitono que crecen hacia la esquina indicada ('abajo-izq' o 'arriba-der')."""
     d = ImageDraw.Draw(capa)
@@ -119,6 +140,20 @@ def _sticker(
         width=3 if borde else 0,
     )
     d.text((ancho / 2 + 4, alto / 2 + 5), texto, font=f, fill=_rgba(tinta), anchor="mm")
+    return img.rotate(angulo, resample=Image.BICUBIC, expand=True)
+
+
+def _sello(color: str, angulo: float = -9.0) -> Image.Image:
+    """Sello de goma "RUMOR / SIN CONFIRMAR": que un rumor nunca parezca un hecho."""
+    f1, f2 = _fuente("titular", 92), _fuente("mono", 24)
+    ancho, alto = 340, 150
+    img = Image.new("RGBA", (ancho, alto), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    c = _rgba(color)
+    d.rectangle([3, 3, ancho - 4, alto - 4], outline=c, width=6)
+    d.rectangle([15, 15, ancho - 16, alto - 16], outline=c, width=2)
+    d.text((ancho / 2, 64), "RUMOR", font=f1, fill=c, anchor="mm")
+    d.text((ancho / 2, 118), "SIN CONFIRMAR", font=f2, fill=c, anchor="mm")
     return img.rotate(angulo, resample=Image.BICUBIC, expand=True)
 
 
@@ -308,7 +343,9 @@ def generar_tarjeta(
             stroke_width=4,
             stroke_fill=_rgba(e.fondo_palabra),
         )
-    if foto:
+    if e.adorno:
+        _adorno(capa, e, foto is not None)
+    elif foto:
         _semitono(capa, (0, 270, 560, FOTO_Y + FOTO_ALTO + 20), e.semitono, "abajo-izq")
     else:
         _semitono(capa, (640, 0, ANCHO, 380), e.semitono, "arriba-der")
@@ -331,8 +368,10 @@ def generar_tarjeta(
     s1 = _sticker(cat[:20] or "NOTICIA", e.sticker, e.tinta_sticker, 4, borde)
     img.alpha_composite(s1, (MARGEN - 6, 190))
     if es_rumor:
-        s2 = _sticker("RUMOR", e.marcador, e.tinta_marcador, -3)
-        img.alpha_composite(s2, (MARGEN + s1.width + 6, 196))
+        sello = _sello(e.marcador)
+        # con foto, en el espacio libre a su izquierda (sin tapar la cara)
+        pos = (MARGEN - 16, 300) if foto else (ANCHO - MARGEN - sello.width + 10, 150)
+        img.alpha_composite(sello, pos)
 
     # 5. Titular con marcadores
     _dibujar_titular(img, e, palabras, marcadas, f_tit, tam, MARGEN, y_tit, util)
