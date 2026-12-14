@@ -17,6 +17,12 @@
   "t": "Manu Fernández: “Ahora captamos jugadores más temprano para mejorar a la Sub-17”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "003f6dac102cd95d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Muralla en Rancagua: Castellón ataja tres penales y le da la Copa a la U",
+  "ts": "2026-12-14T01:01:49+00:00"
+ },
  "0050ea9b5ef7711c": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -240,8 +246,8 @@
   "ts": "2026-12-13T18:03:02+00:00"
  },
  "063883bfa6d007a8": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador H5U8",
   "t": "2 partidos cierran la jornada 12 del grupo 1 de Primera Catalana",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -1110,8 +1116,8 @@
   "ts": "2026-12-13T19:10:37+00:00"
  },
  "2245ce5cd2259b64": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador H5U8",
   "t": "3 duelos culminan la jornada 12 del grupo 3 de Primera Catalana",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -2267,6 +2273,12 @@
   "t": "Coliseo define este sábado a humorista que llegará a Viña 2027: estos son los candidatos",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "486cd64bfaf3fd96": {
+  "estado": "procesada",
+  "motivo": "borrador 8H9G",
+  "t": "Mosa explica la caída de Colo Colo ante la U y lanza llamativa comparación: “Maradona, Messi y Ronaldo…”",
+  "ts": "2026-12-14T01:01:49+00:00"
+ },
  "4885769ae335ac57": {
   "estado": "candidata",
   "motivo": "",
@@ -3126,8 +3138,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "632cdb48e6f63c5d": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador H5U8",
   "t": "Todos los partidos del grupo 1 de Primera Federación",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -4752,8 +4764,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "9d34f1916683ff76": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador H5U8",
   "t": "Dos partidos cierran la jornada 16 en el grupo 2 de Primera Federación. Vencen Murcia y Hércules",
   "ts": "2026-12-13T23:00:03+00:00"
  },
@@ -6383,6 +6395,12 @@
   "t": "'Special moment' - Lincoln and Norwich unite for Clement",
   "ts": "2026-12-13T19:10:37+00:00"
  },
+ "cd44bf08e962e48d": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "El desahogo de Fernando Gago: “Las finales se ganan; fue espectacular ganar la Copa Chile de esta manera”",
+  "ts": "2026-12-14T01:01:49+00:00"
+ },
  "cd480248d206d9b5": {
   "estado": "candidata",
   "motivo": "",
@@ -6659,6 +6677,12 @@
   "t": "Así acaba la jornada 15 en Tercera Federación. Todos los partidos",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "d5b9c08643d238e9": {
+  "estado": "procesada",
+  "motivo": "borrador HJEC",
+  "t": "Se acordó de las burlas: la provocativa celebración de Marcelo Morales contra Javier Correa tras ganar la Copa Chile",
+  "ts": "2026-12-14T01:01:49+00:00"
+ },
  "d5c86a0f6925b954": {
   "estado": "candidata",
   "motivo": "",
@@ -6726,8 +6750,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "d8234d05b43ca672": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador H5U8",
   "t": "2 encuentros concluyen la jornada 12 del grupo 2 de Primera Catalana",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -7306,6 +7330,12 @@
   "motivo": "",
   "t": "El Athletic visita hoy a un Granada en apuros",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "ebed5d82f0f7c5da": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "La sincera reflexión de Gabriel Castellón tras ser la figura ante Colo-Colo: \"Mucha maldad hacia mí\"",
+  "ts": "2026-12-14T01:01:49+00:00"
  },
  "ec3505bccd8f04de": {
   "estado": "descartada",

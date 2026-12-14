@@ -164,6 +164,44 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnoyNWZYQXpIbzJQUl9HZ2dqRnVRQUNVeERNMWlhcmdXSV8tM1g3S1Y4Mjg2eGpxb1Fldkk4S3BUYlBwRVA0MjBKUFg1akdiYi14MTJCbWtvdVZrME92QmkzTHZHZENMMkZkTDFNTW8zTHlnWHhmNW9NaUg3Tl9mcEdSczFVejdyRHZMdm4zR2lrbnlLaUNReDhoVFFTbUXSAaQBQVVfeXFMT3k1cWoxLUxRdzVJS1RPSmUzc2tqUmlTUDc3TXF0QkJnYWtXeng4cHVrQXBKcE9nR0NBeE5NMldfRGtSMzhoY1hxWllKTlBSZVZFSUEwX051WGluQmpnbldkc0h5M2JfNXZKR1dCdjFMMjZJSm01YzBJaFJGRVdJbC1iTDRudWZsWjJkWXhJZk9ZcjZiN0trdFllVGhOWkxWXzBZbHQ?oc=5"
   ]
  },
+ "8H9G": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor"
+  ],
+  "bajada": "El presidente de Blanco y Negro analizó el tropiezo albo ante la U e hizo un balance positivo del año.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo-Colo",
+    "Universidad de Chile"
+   ],
+   "jugadores": [
+    "Mosa"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Mosa sacó"
+  ],
+  "enviado": "2026-12-14T01:03:26+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#Mosa"
+  ],
+  "medios": [
+   "ADN Radio"
+  ],
+  "paleta": "zine",
+  "texto": "Según ADN Radio, Mosa abordó la caída del Cacique frente a los azules en la definición de la Copa Chile.\n\n🗣️ Pese a no quedarse con el trofeo, el timonel de Blanco y Negro valoró el balance global de la temporada y lanzó una llamativa comparación donde mencionó a figuras mundiales como Maradona, Messi y Ronaldo para poner en contexto lo sucedido en el terreno de juego.",
+  "titular": "Mosa sacó conclusiones tras la final de Copa Chile",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/13/anibal-mosa-explica-la-caida-de-colo-colo-ante-la-u-y-lanza-llamativa-comparacion-maradona-messi-y-ronaldo/"
+  ]
+ },
  "8ZBH": {
   "avisos": [
    "cifras no contrastables: partido no encontrado en football-data"
@@ -219,7 +257,7 @@
   ],
   "enviado": "2026-12-14T00:49:55+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": {
    "archivo": "Universidad de Chile - Colo-Colo, 2018-04-15 - Pablo Guede - 01.jpg",
    "autor": "Carlos Figueroa",
@@ -235,6 +273,7 @@
    "En Cancha"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-14T01:01:45+00:00",
   "texto": "Según informó En Cancha, Universidad de Chile quedó instalada en el bombo 3 con miras al torneo internacional.\n\n⚡ La situación del cuadro laico en el sorteo quedó sellada por cuenta del Alianza Lima comandado por Pablo Guede y que cuenta en sus filas con Esteban Pavez.",
   "titular": "La U queda en el bombo 3 de Copa Libertadores",
   "urls": [
@@ -840,7 +879,7 @@
   ],
   "enviado": "2026-12-14T00:50:00+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": null,
   "hashtags": [
    "#FernandoOrtiz",
@@ -850,10 +889,102 @@
    "En Cancha"
   ],
   "paleta": "zine",
+  "respuesta": "2026-12-14T01:01:45+00:00",
   "texto": "Según dio a conocer En Cancha, Fernando Ortiz respaldó el papel cumplido por Colo-Colo en el clásico ante Universidad de Chile.\n\n🗣️ El estratega analizó lo exhibido en la cancha y fue claro con su balance: \"Los 90 minutos fuimos superiores\".",
   "titular": "Fernando Ortiz asegura que Colo-Colo fue superior a la U",
   "urls": [
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY3EwU3BBakV5ZGtzYXJ1SWswYk1JMFZfcHJGZHdnTTR0aVpmRUxQakRUdFpJNUNUeFQyQTNibkVoU0ZGU2ZlN05pWGlTa3U2M3dKY3BRdGhDdG4xejd4dDVTRFdaVXp6N3VCeWlTMjVPd0ZTZ19nc1NXS0NWWHQ0VmxLRTRpR3NlYnZyWVU1OTd2aktGc2VjZXFSbEZKVndGVUNWRWJtZHBDMm1QNWszNDN5b001RTgtY0lYQ3dZLUZRVEEwNHU2Ukpobw?oc=5"
+  ]
+ },
+ "H5U8": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor"
+  ],
+  "bajada": "La jornada del fútbol español dejó definiciones en Primera Federación y la Primera Catalana.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Real Murcia",
+    "Real Jaén"
+   ],
+   "jugadores": [
+    "Yago Iglesias"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "ascenso español"
+  ],
+  "enviado": "2026-12-14T01:04:05+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#PrimeraFederacion",
+   "#RealMurcia",
+   "#FutbolEspanol",
+   "#PrimeraCatalana"
+  ],
+  "medios": [
+   "Mundo Deportivo"
+  ],
+  "paleta": "acida",
+  "texto": "Según informó Mundo Deportivo, el cierre de fechas en el ascenso hispano dejó varios resultados destacados.\n\n⚡ En la Primera Federación, Real Murcia cortó su mala racha en casa tras superar con claridad en el complemento a Real Jaén, mientras que Hércules también sumó una victoria. Por el Grupo 1, Avilés, bajo la conducción de Yago Iglesias, cayó en su estadio ante Mérida.\n\nEn tanto, la jornada de Primera Catalana culminó con partidos apretados, incluyendo la victoria 3-1 de Júpiter frente a APA Poble Sec y empates en los otros grupos.",
+  "titular": "Acción en las divisiones del ascenso español",
+  "urls": [
+   "https://www.mundodeportivo.com/futbol/futbol-catala/20261214/1004262750/3-duelos-culminan-jornada-12-grupo-3-primera-catalana.html",
+   "https://www.mundodeportivo.com/futbol/futbol-catala/20261214/1004262748/dos-encuentros-concluyen-jornada-12-grupo-2-primera-catalana.html",
+   "https://www.mundodeportivo.com/futbol/futbol-catala/20261214/1004262745/dos-partidos-cierran-jornada-12-grupo-1-primera-catalana.html",
+   "https://www.mundodeportivo.com/futbol/futbol-catala/20261213/1004262709/titular-cronicas-primera-federacion-g2.html",
+   "https://www.mundodeportivo.com/futbol/futbol-catala/20261213/1004262699/titular-cronicas-primera-federacion-g1.html"
+  ]
+ },
+ "HJEC": {
+  "avisos": [
+   "una sola fuente: atribuido como rumor"
+  ],
+  "bajada": "El lateral de los azules le dedicó un mensaje a Javier Correa durante los festejos del título universitario.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Universidad de Chile",
+    "Colo-Colo"
+   ],
+   "jugadores": [
+    "Marcelo Morales",
+    "Javier Correa"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "picante festejo"
+  ],
+  "enviado": "2026-12-14T01:03:38+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Javier Correa Copiapó v Colo-Colo 20241110 15.jpg",
+   "autor": "Carlos Figueroa Rojas",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Javier Correa",
+   "qid": "Q20736164"
+  },
+  "hashtags": [
+   "#MarceloMorales",
+   "#JavierCorrea"
+  ],
+  "medios": [
+   "La Tercera"
+  ],
+  "paleta": "zine",
+  "texto": "Según La Tercera, el festejo azul por la obtención de la Copa Chile dejó un episodio cargado de picardía.\n\n🏆 En medio de las celebraciones por el título, el lateral universitario recordó previas burlas y le mandó un directo mensaje en video al atacante albo Javier Correa.",
+  "titular": "El picante festejo de Marcelo Morales tras la Copa Chile",
+  "urls": [
+   "https://www.latercera.com/el-deportivo/noticia/se-acordo-de-las-burlas-la-provocativa-celebracion-de-marcelo-morales-contra-javier-correa-tras-ganar-la-copa-chile/"
   ]
  },
  "J23T": {
@@ -1009,7 +1140,7 @@
   ],
   "enviado": "2026-12-14T00:37:55+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "rechazado",
   "foto": null,
   "hashtags": [
    "#EuropeoSub19",
@@ -1019,7 +1150,9 @@
   "medios": [
    "AS"
   ],
+  "motivo": "<Rumores para esto , no.>",
   "paleta": "radar",
+  "respuesta": "2026-12-14T01:01:45+00:00",
   "texto": "⚡ Según publicó el diario AS, el rendimiento de las divisiones juveniles deja un balance positivo pese a ceder en el partido definitorio del Mundial Sub-17.\n\nEl citado medio destacó que el año incluyó coronaciones en el Europeo Sub-19 y el Mundial Sub-15, poniendo la lupa sobre figuras como Eloi, Morante, Espart, Espí, Tunkara y Tiago Polo.",
   "titular": "El balance de las selecciones menores según prensa española",
   "urls": [

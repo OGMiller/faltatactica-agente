@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#laroja",
-  "#uruguay",
-  "#sebastianmiranda",
-  "#premierleague",
-  "#mateta",
-  "#laliga",
-  "#realmadrid",
   "#realsociedad",
   "#osasuna",
   "#getafe",
@@ -50,13 +43,20 @@
   "#alianzalima",
   "#estebanpavez",
   "#fernandoortiz",
-  "#superclasico"
+  "#superclasico",
+  "#mosa",
+  "#marcelomorales",
+  "#javiercorrea",
+  "#primerafederacion",
+  "#realmurcia",
+  "#futbolespanol",
+  "#primeracatalana"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
-  "2026-12-14": 11
+  "2026-12-14": 15
  },
- "telegram_offset": 568294937,
+ "telegram_offset": 568294940,
  "ultimo_turno": "2026-12-13T20"
 }
