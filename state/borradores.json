@@ -167,7 +167,7 @@
   ],
   "enviado": "2026-12-14T00:37:49+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#EstadioElTeniente"
@@ -1105,6 +1105,50 @@
    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREoxb2M2WWNVQThlelc0MXZxS20tbzVXV2hreWhwVV9WNEdtWTAyWnpDbDNqYzZqdUVMeTVEN2lOWXRNeWx0QkxfUE1vaWx6dVZPbkN1WkVJcDZwelI4R3JPczBETmpoaHNOQkpQN1Z2ZThNOXlEamZKNmg2ZEQyRE92QnpGVV94Qi1yMGM4N2dRcDU0Tk51RGdDVnpkdW5mTTU3QXBGUWtubjlLdV9EM0R5b1RkakVkb1R1QXpfNGphaXJLLW0zeVQ0Y3VVMTlYWHR6VXQwajUzQjA5azVNNE5uR2wyTHhyeHlMV3FIUFRoUFJS0gGMAUFVX3lxTE1nbEl6QnQxcWFZMWxLek5Zc3I5TVYzLVZQa3lxdnpXczRsYnZHOWFuLXd5S3hiYmVFT3pTNGpmTzYwZkJZZE1rNE1UQ0s2cjNrWklxeGMtejBIVjM1REMxbHpiLV8zQlFXMTQwc1F0TmtMSGFXajc1OHZsMzNGQzNzTnZsUWh0NGN6b3JJ?oc=5"
   ]
  },
+ "JHVS": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'"
+  ],
+  "bajada": "Según La Tercera, el volante azul celebró la obtención de la Copa Chile, ratificó su despedida de las canchas y apuntó directamente al Cacique.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Universidad de Chile",
+    "Colo Colo"
+   ],
+   "jugadores": [
+    "Marcelo Díaz"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "disparó con todo"
+  ],
+  "enviado": "2026-12-14T12:44:05+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Marcelo Díaz Audax Italiano v Curicó Unido 20230724 02.jpg",
+   "autor": "Carlos yo",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Marcelo Díaz",
+   "qid": "Q1353070"
+  },
+  "hashtags": [
+   "#MarceloDiaz"
+  ],
+  "medios": [
+   "La Tercera"
+  ],
+  "paleta": "zine",
+  "texto": "Universidad de Chile se coronó en la Copa Chile tras superar a Colo Colo en definición a penales, en una jornada que marcó la despedida de las canchas de Marcelo Díaz. La celebración del mediocampista estuvo cargada de desahogo y fuertes recados al archirrival tras levantar el trofeo.\n\n🗣️ Luego de la victoria, el referente estudiantil atendió a los medios y valoró el desenlace de su trayectoria con un mensaje sin filtro: “este cierre de mi carrera fue un broche de oro, aunque quisieron cagarnos y no pudieron”. Con esa frase sintetizó las sensaciones que dejó el desenlace del compromiso.\n\n⚡ Más tarde, a través de sus plataformas digitales, Díaz compartió un cántico de la hinchada universitaria dedicado a los albos para continuar festejando el campeonato conseguido frente al conjunto de Macul.",
+  "titular": "Marcelo Díaz festejó el título y disparó con todo contra Colo Colo",
+  "urls": [
+   "https://www.latercera.com/el-deportivo/noticia/la-mafia-invento-a-colo-colo-para-hacerlo-campeon-marcelo-diaz-se-lanza-con-todo-contra-el-cacique-en-plena-celebracion-de-la-u/"
+  ]
+ },
  "KRNQ": {
   "avisos": [],
   "bajada": "El chileno fue clave en el triunfo del Crystal Palace por la Premier League tras habilitar por duplicado a Jean-Philippe Mateta.",
@@ -1188,7 +1232,7 @@
   ],
   "enviado": "2026-12-14T00:37:46+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#CoquimboUnido",

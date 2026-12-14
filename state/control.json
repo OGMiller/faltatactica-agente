@@ -1,7 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#bbc",
   "#balondeoro",
   "#milad",
   "#anfp",
@@ -50,13 +49,14 @@
   "#usmnt",
   "#cavansullivan",
   "#julianhall",
-  "#stevecherundolo"
+  "#stevecherundolo",
+  "#marcelodiaz"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
-  "2026-12-14": 30
+  "2026-12-14": 32
  },
  "telegram_offset": 568294946,
- "ultimo_turno": "2026-12-13T22"
+ "ultimo_turno": "2026-12-14T08"
 }
