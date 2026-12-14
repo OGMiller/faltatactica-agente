@@ -102,6 +102,12 @@ def validar(
 ) -> Resultado:
     res = Resultado()
     redactado = f"{borrador.titular} {borrador.bajada} {borrador.texto}"
+    if borrador.descartar in ("sin_hechos", "fuera_de_nicho"):
+        motivo = {
+            "sin_hechos": "nota sin hechos concretos (solo pregunta, previa o relleno)",
+            "fuera_de_nicho": "fuera del nicho (no es fútbol chileno, europeo top ni Conmebol)",
+        }[borrador.descartar]
+        res.motivos.append(motivo)
     atribuido = "segun" in normalizar(redactado)
 
     # 1. Confirmación: oficial o 2 medios. Si no, debe ir atribuido ("Según X").

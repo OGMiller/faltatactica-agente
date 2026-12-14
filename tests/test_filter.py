@@ -93,3 +93,13 @@ def test_mismo_medio_con_dos_nombres_cuenta_una_vez():
 
 def test_pronosticos_excluidos(kw):
     assert motivo_descarte(noticia("Pronósticos Colo Colo vs la U"), "ninguno", kw)
+
+
+def test_fuera_de_nicho_por_titulo_o_url(kw):
+    catalana = noticia(
+        "Tres duelos culminan la jornada 12",
+        url="https://www.mundodeportivo.com/futbol/futbol-catala/20261214/1004262750/x.html",
+    )
+    assert "fuera del nicho" in motivo_descarte(catalana, "ninguno", kw)
+    assert "fuera del nicho" in motivo_descarte(noticia("Inter Miami gana la MLS"), "ninguno", kw)
+    assert motivo_descarte(noticia("Colo-Colo cae ante la U en la final"), "ninguno", kw) == ""

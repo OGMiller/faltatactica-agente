@@ -110,6 +110,7 @@ def redactar(llm: CadenaLLM, grupos: dict[str, Grupo]) -> dict[str, Borrador]:
             partido=_partido(item.get("partido")),
             destacar=_destacar(item.get("destacar")),
             contexto=_contexto(item.get("contexto")),
+            descartar=_texto(item.get("descartar"), 20).lower(),
         )
     return borradores
 

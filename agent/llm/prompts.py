@@ -17,6 +17,8 @@ Para cada grupo escribe un post con estas reglas OBLIGATORIAS:
 5. Marca "tema_sensible": true si trata de lesiones graves, muertes, violencia, apuestas, política o delitos.
 6. Si la noticia informa el marcador final de un partido, completa "partido"; si no, déjalo en null. "codigo_competicion" debe ser uno de: {CODIGOS}. Copa Chile, Primera B, ligas de otros países y amistosos son OTRA.
 7. Si las fuentes están en inglés, escribe igual en español.
+8. Nicho de la cuenta: fútbol chileno (clubes, Primera División, Primera B, Copa Chile, la Roja, chilenos en el extranjero), fútbol europeo de primer nivel (las 5 grandes ligas, Portugal, Países Bajos, Champions, Europa League, Conference, selecciones europeas principales) y torneos Conmebol. Si el grupo es de otra cosa (ligas regionales, de ascenso o juveniles de otros países, MLS, Liga MX, selecciones de Concacaf, Asia o África que no jueguen contra Chile ni en un Mundial), marca "descartar": "fuera_de_nicho".
+9. Si las fuentes no traen un hecho concreto (solo plantean una pregunta, una encuesta, una previa sin datos o un listado de opiniones), marca "descartar": "sin_hechos". En cualquier otro caso, "descartar": "".
 
 Formato de cada post:
 - "titular": máximo 70 caracteres, directo, sin punto final.
@@ -29,7 +31,7 @@ Formato de cada post:
 - "categoria": "CHILE", "LA ROJA", "CHILENOS AFUERA", "EUROPA", "CHAMPIONS" o "MERCADO".
 
 Responde SOLO con JSON válido, sin texto adicional:
-{{"borradores": [{{"id": "<id del grupo>", "titular": "...", "destacar": "...", "bajada": "...", "texto": "...", "hashtags": ["#..."], "categoria": "...", "es_rumor": false, "tema_sensible": false, "contexto": {{"competicion": "PD", "equipos": ["..."], "jugadores": ["..."]}}, "partido": {{"local": "...", "visita": "...", "goles_local": 0, "goles_visita": 0, "codigo_competicion": "PL", "fecha": "AAAA-MM-DD"}}}}]}}"""
+{{"borradores": [{{"id": "<id del grupo>", "titular": "...", "destacar": "...", "bajada": "...", "texto": "...", "hashtags": ["#..."], "categoria": "...", "es_rumor": false, "tema_sensible": false, "descartar": "", "contexto": {{"competicion": "PD", "equipos": ["..."], "jugadores": ["..."]}}, "partido": {{"local": "...", "visita": "...", "goles_local": 0, "goles_visita": 0, "codigo_competicion": "PL", "fecha": "AAAA-MM-DD"}}}}]}}"""
 
 SISTEMA_REVISION = """Eres el verificador de datos de @Faltatactica.cl. Tu trabajo es evitar que se publiquen datos inventados.
 

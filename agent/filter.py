@@ -94,6 +94,7 @@ class Palabras:
     futbol: list[str]
     otros_deportes: list[str]
     titulos_excluidos: list[str]
+    fuera_de_nicho: list[str]
     vetados: list[str]
     rumor: list[str]
 
@@ -126,6 +127,9 @@ def motivo_descarte(noticia: Noticia, filtro_feed: str, kw: Palabras) -> str:
     texto = f"{noticia.titulo} {noticia.resumen}"
     if coincidencias(noticia.titulo, kw.titulos_excluidos):
         return "título de en vivo/horario/transmisión"
+    nicho = coincidencias(f"{noticia.titulo} {noticia.url}", kw.fuera_de_nicho)
+    if nicho:
+        return f"fuera del nicho ({nicho[0]})"
     otros = coincidencias(noticia.titulo, kw.otros_deportes)
     if otros and not coincidencias(noticia.titulo, kw.futbol):
         return f"otro deporte ({otros[0]})"

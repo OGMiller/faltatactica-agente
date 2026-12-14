@@ -121,6 +121,23 @@ titulos_excluidos:
   - podcast
   - video
 
+# Fuera del nicho (fútbol chileno + europeo de primer nivel + Conmebol): se descartan sin IA.
+# Se buscan en el título y en la URL (p. ej. /futbol-catala/).
+fuera_de_nicho:
+  - futbol catala
+  - primera catalana
+  - lliga elit
+  - tercera federacion
+  - tercera rfef
+  - segunda federacion
+  - segunda rfef
+  - regional preferente
+  - divisio d honor
+  - mls
+  - liga mx
+  - concacaf
+  - nwsl
+
 # Temas vetados (regla 8): siempre a Telegram, nunca automático.
 vetados:
   - lesion grave
