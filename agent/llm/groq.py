@@ -8,8 +8,8 @@ from agent.llm.base import ConModelos, ProveedorError, post_json
 
 BASE = "https://api.groq.com/openai/v1"
 # Modelos de chat en orden de preferencia; se usa el primero que la API liste.
+# (llama-3.3-70b-versatile fue retirado por Groq en dic-2026.)
 PREFERIDOS = (
-    "llama-3.3-70b-versatile",
     "openai/gpt-oss-120b",
     "moonshotai/kimi-k2-instruct",
     "qwen/qwen3-32b",

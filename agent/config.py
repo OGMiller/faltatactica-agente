@@ -77,7 +77,7 @@ def cargar(dry_run: bool = False, raiz: Path | None = None) -> Config:
         telegram_token=_env("TELEGRAM_BOT_TOKEN"),
         telegram_chat_id=_env("TELEGRAM_CHAT_ID"),
         gemini_model=_env("GEMINI_MODEL", "gemini-flash-latest"),
-        groq_model=_env("GROQ_MODEL", "llama-3.3-70b-versatile"),
+        groq_model=_env("GROQ_MODEL", "openai/gpt-oss-120b"),
         local_llm_url=_env("LOCAL_LLM_URL"),
         local_llm_model=_env("LOCAL_LLM_MODEL", "qwen3:4b-instruct-2507-q4_K_M"),
         fotos=_env("FOTOS", "true").lower() not in ("false", "0", "no"),
