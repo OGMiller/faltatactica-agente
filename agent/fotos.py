@@ -223,25 +223,40 @@ def recortar_rostro(img: Image.Image, estricto: bool = False) -> Image.Image | N
     img = ImageOps.exif_transpose(img).convert("RGB")
     escala = min(1.0, 900 / max(img.size))
     chica = img.resize((int(img.width * escala), int(img.height * escala)))
-    gris = cv2.cvtColor(np.asarray(chica), cv2.COLOR_RGB2GRAY)
+    rgb = np.asarray(chica)
+    gris = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+    ycc = cv2.cvtColor(rgb, cv2.COLOR_RGB2YCrCb)
     detector = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
-    minimo = max(24, int(min(chica.size) * 0.06))
-    caras = sorted(
-        detector.detectMultiScale(gris, scaleFactor=1.1, minNeighbors=6, minSize=(minimo, minimo)),
-        key=lambda f: f[2] * f[3],
-        reverse=True,
-    )
+    minimo = max(24, int(min(chica.size) * 0.05))
+    caras = []
+    for x, y, w, h in detector.detectMultiScale(
+        gris, scaleFactor=1.1, minNeighbors=6, minSize=(minimo, minimo)
+    ):
+        # centro del recuadro: debe tener tono de piel (descarta graderías, carteles, tramas)
+        c = ycc[y + h // 4 : y + 3 * h // 4, x + w // 4 : x + 3 * w // 4]
+        cr, cb = c[..., 1], c[..., 2]
+        piel = float(np.mean((cr >= 133) & (cr <= 180) & (cb >= 77) & (cb <= 135)))
+        nitidez = float(cv2.Laplacian(gris[y : y + h, x : x + w], cv2.CV_64F).var())
+        if piel >= 0.25:
+            caras.append((x, y, w, h, nitidez))
+    if caras:
+        # el protagonista está enfocado: fuera los rostros borrosos del público
+        tope = max(c[4] for c in caras)
+        caras = [c for c in caras if c[4] >= 0.35 * tope]
+    caras.sort(key=lambda f: f[2] * f[3], reverse=True)
     if len(caras) == 0 or (estricto and len(caras) > 1):
         return None
     if len(caras) > 1 and caras[1][2] * caras[1][3] > 0.5 * caras[0][2] * caras[0][3]:
         return None  # foto grupal: no se sabe quién es
-    x, y, w, h = (int(v / escala) for v in caras[0])
-    ancho = int(w * 2.6)
-    alto = int(ancho * 1.15)
+    x, y, w, h = (int(v / escala) for v in caras[0][:4])
+    # rostro chico (foto de cuerpo entero): se amplía el recorte a medio cuerpo
+    ancho = min(img.width, max(int(w * 2.6), int(LADO_MINIMO * 1.15)))
+    alto = min(img.height, int(ancho * 1.15))
+    ancho = min(ancho, int(alto / 1.15))
     cx = x + w // 2
     izq = max(0, min(img.width - ancho, cx - ancho // 2))
-    arriba = max(0, min(img.height - alto, y - int(h * 0.7)))
-    recorte = img.crop((izq, arriba, min(img.width, izq + ancho), min(img.height, arriba + alto)))
+    arriba = max(0, min(img.height - alto, y - int(max(h * 0.7, alto * 0.18))))
+    recorte = img.crop((izq, arriba, izq + ancho, arriba + alto))
     if min(recorte.size) < LADO_MINIMO:
         return None
     return recorte
