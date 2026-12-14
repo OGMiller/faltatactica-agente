@@ -139,7 +139,7 @@
   ],
   "enviado": "2026-12-14T13:29:10+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": {
    "archivo": "Julian Alvarez Argentina v Spain 19 July 2026-052 (cropped).jpg",
    "autor": "Bryan Berlin",
@@ -158,6 +158,7 @@
    "AS"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-14T16:37:50+00:00",
   "texto": "El Atlético de Madrid volvió a entrenar en la Ciudad Deportiva de Majadahonda con la vista puesta en el duelo de Copa del Rey contra el Arosa SC, que se disputará el miércoles en A Lomba. El objetivo es usar el torneo como impulso para revertir la mala racha que lleva el conjunto del Cholo. ⚡\nEn la sesión, Alejandro Grimaldo terminó fatigado tras el enfrentamiento contra el Valencia, pero el club confirmó que no sufre lesión. Por su parte, Julián Álvarez sigue fuera por un traumatismo en el pie, lo que hace improbable que sea convocado para el viaje a Galicia. Otros jugadores como Sorloth, Lookman y Baena continúan sus procesos de recuperación. 🗣️\nSimeone ha anunciado que dará minutos a los futbolistas que menos han participado en la temporada, con la posibilidad de alinear a Musso, Pubill, Le Normand, Hancko, Dani Martínez, Kang‑in Lee, Cardoso, Hjulmand, Arnau, Mendoza y Jonathan David. Además, tres del filial – Romeo Hueso, Castillo y Domènech – entrenarán con el primer equipo y podrían entrar al partido. ⏱️\nEl técnico espera que el encuentro sirva como revulsivo y que el equipo recupere la confianza tras el empate 2‑2 contra el Valencia, buscando avanzar en la Copa y terminar la temporada con una nota positiva.",
   "titular": "Atlético se prepara para la Copa contra el Arosa sin Julián",
   "urls": [
@@ -662,7 +663,7 @@
   ],
   "enviado": "2026-12-14T13:28:25+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": null,
   "hashtags": [
    "#PremierLeague",
@@ -674,6 +675,7 @@
    "BBC Sport"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-14T16:37:50+00:00",
   "texto": "La audiencia del recurso del Manchester City comenzó en Londres, con el abogado Lord Pannick liderando la defensa del club ante la decisión de la comisión independiente que los declaró culpables de más de 100 infracciones a las normas financieras de la Premier League. ⚡\nPannick declaró al llegar al International Dispute Resolution Centre que “I’m always confident.”, subrayando la convicción del equipo legal de que la sanción será revocada. 🗣️\nEl entrenador Enzo Maresca, que tomó el mando tras la salida de Pep Guardiola, afirmó que no perderá energía pensando en el caso y que su prioridad es el próximo partido contra Hull City, manteniendo la concentración en la plantilla. ⏱️\nLa comisión había encontrado que figuras del club conocían y aprobaban contratos ficticios que inflaron los ingresos en £920 millones, mientras el City asegura que los fondos provienen del Crown Prince Court de Abu Dabi y que la decisión es “unsafe in law”. El veredicto final se espera para el próximo mes.\nSi la apelación triunfa, el City evitará una posible multa y restricciones de fichajes; de lo contrario, podría enfrentar sanciones que impacten su proyecto a medio plazo.",
   "titular": "Lord Pannick confía en victoria del recurso del City",
   "urls": [
