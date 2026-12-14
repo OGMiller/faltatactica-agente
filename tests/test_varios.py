@@ -313,3 +313,37 @@ def test_tarjeta_con_foto(tmp_path):
         )
         with Image.open(ruta) as img:
             assert img.size == (1080, 1350)
+
+
+def test_cifra_del_reel():
+    from agent.render.reel import cifra_de, sin_emojis
+
+    assert cifra_de("O'Higgins es 12° del Campeonato con 35 puntos") == "12°"
+    assert cifra_de("Desde 2019 no ganaba: 3-2 en penales") == "3-2"
+    assert cifra_de("Lleva un 12,5% de efectividad") == "12,5%"
+    assert cifra_de("Sin cifras") == ""
+    assert sin_emojis("Es 1° con 64 goles 🎯.") == "Es 1° con 64 goles ."
+
+
+def test_reel_falla_no_bloquea_borrador(tmp_path):
+    from agent.telegram import Telegram, TelegramError
+
+    class Tg(Telegram):
+        def __init__(self):
+            self.enviados = []
+
+        def enviar_foto(self, foto, caption):
+            self.enviados.append("foto")
+            return 1
+
+        def enviar_video(self, video, caption):
+            raise TelegramError("sendVideo: 413 Request Entity Too Large")
+
+        def enviar_mensaje(self, texto):
+            self.enviados.append(texto)
+            return 2
+
+    tg = Tg()
+    tg.enviar_borrador(tmp_path / "a.jpg", "enc", "pie completo", tmp_path / "a.mp4")
+    assert tg.enviados[0] == "foto" and tg.enviados[-1] == "pie completo"
+    assert any("No se pudo enviar el Reel" in e for e in tg.enviados)

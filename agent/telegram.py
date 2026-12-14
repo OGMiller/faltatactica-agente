@@ -57,10 +57,12 @@ class Telegram:
         self.chat_id = chat_id
         self.sesion = sesion or requests.Session()
 
-    def _llamar(self, metodo: str, data: dict | None = None, files: dict | None = None) -> dict:
+    def _llamar(
+        self, metodo: str, data: dict | None = None, files: dict | None = None, timeout: int = 60
+    ) -> dict:
         try:
             r = self.sesion.post(
-                f"{API}/bot{self._token}/{metodo}", data=data, files=files, timeout=60
+                f"{API}/bot{self._token}/{metodo}", data=data, files=files, timeout=timeout
             )
             datos = r.json()
         except (requests.RequestException, ValueError) as ex:
@@ -91,9 +93,35 @@ class Telegram:
             )
         return res["message_id"]
 
-    def enviar_borrador(self, foto: Path, encabezado: str, pie_de_foto: str) -> int:
-        """Tarjeta con encabezado corto + mensaje aparte con el pie de foto completo."""
+    def enviar_video(self, video: Path, caption: str) -> int:
+        """Reel vertical (máx. 50 MB por la API de bots)."""
+        with video.open("rb") as f:
+            res = self._llamar(
+                "sendVideo",
+                {
+                    "chat_id": self.chat_id,
+                    "caption": caption[:LIMITE_CAPTION],
+                    "width": 1080,
+                    "height": 1920,
+                    "supports_streaming": "true",
+                },
+                {"video": (video.name, f, "video/mp4")},
+                timeout=180,
+            )
+        return res["message_id"]
+
+    def enviar_borrador(
+        self, foto: Path, encabezado: str, pie_de_foto: str, video: Path | None = None
+    ) -> int:
+        """Tarjeta con encabezado corto, el Reel (si hay) y el pie de foto completo aparte.
+
+        Si el video falla, el borrador sigue: la tarjeta es lo que se revisa."""
         mid = self.enviar_foto(foto, encabezado)
+        if video:
+            try:
+                self.enviar_video(video, "🎬 Versión Reel (misma noticia)")
+            except TelegramError as ex:
+                self.enviar_mensaje(f"🎬 No se pudo enviar el Reel ({ex})")
         self.enviar_mensaje(pie_de_foto)
         return mid
 

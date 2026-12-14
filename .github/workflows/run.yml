@@ -48,12 +48,21 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
+      # ffmpeg codifica la versión Reel de cada borrador (variable REELS=false la apaga).
+      # Si falla la instalación, los borradores siguen llegando sin video.
+      - name: Instalar ffmpeg
+        if: vars.REELS != 'false'
+        continue-on-error: true
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg)
+
       - name: Correr agente
         env:
           PUBLISH_MODE: ${{ vars.PUBLISH_MODE }}
           PAUSE: ${{ vars.PAUSE }}
           # Fotos de Wikimedia Commons (regla 6): crear la variable FOTOS=false para apagarlas
           FOTOS: ${{ vars.FOTOS }}
+          # Versión Reel de cada borrador (prototipo Fase 4): crear REELS=false para apagarla
+          REELS: ${{ vars.REELS }}
           # Opcionales: fijan el modelo (si no existen, se usan los valores por defecto)
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}

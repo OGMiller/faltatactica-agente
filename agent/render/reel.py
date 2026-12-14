@@ -1,13 +1,18 @@
 """Reel vertical (1080x1920, 30 fps) a partir de un borrador. Prototipo de la Fase 4.
 
 Escenas: 1) titular palabra por palabra sobre la foto estilizada con zoom lento,
-2) "El dato" con la cifra contando, 3) cierre con la marca. Diseño propio, sin imágenes
+2) "El dato" (cifra grande que cuenta + la frase del dato) o, si no hay dato, la bajada,
+3) cierre con la marca. Diseño propio, sin imágenes
 de partidos (derechos de TV). La foto, si hay, es de Wikimedia Commons y lleva su crédito.
 """
 
 from __future__ import annotations
 
+import math
+import re
+import shutil
 import subprocess
+import unicodedata
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageOps
@@ -20,10 +25,12 @@ from agent.render.card import (
     _envolver,
     _fuente,
     _rgba,
+    _sello,
     _semitono,
     destacadas,
 )
 from agent.render.palettes import ESTILOS, Estilo
+from agent.util import log
 
 W, H, FPS = 1080, 1920, 30
 DUR = 13.0
@@ -32,6 +39,28 @@ FIN = 10.6  # cambio a la escena de cierre
 M = 72
 FOTO_W, FOTO_H, FOTO_Y = 700, 760, 270
 CINTA_Y = H - 250  # sobre la zona de botones y texto de Instagram
+# primera cifra del dato: "7", "3-2", "12,5%", "1.250"
+CIFRA = re.compile(r"\d+(?:[.,]\d+)?(?:\s?-\s?\d+)?[%°]?")
+
+
+def sin_emojis(texto: str) -> str:
+    """Las tipografías de la marca no traen emojis: se quitan para no dibujar cuadritos."""
+    limpio = "".join(
+        c
+        for c in texto
+        if c in "°º" or unicodedata.category(c) not in ("So", "Sk", "Cs", "Mn", "Co")
+    )
+    return " ".join(limpio.split())
+
+
+def cifra_de(dato: str) -> str:
+    """Cifra destacada del dato (vacía si no hay). Ignora los años."""
+    for m in CIFRA.finditer(dato or ""):
+        valor = m.group(0).replace(" ", "")
+        if re.fullmatch(r"(19|20)\d\d", valor):  # años
+            continue
+        return valor
+    return ""
 
 
 # --- curvas de animación -------------------------------------------------------------------
@@ -49,7 +78,7 @@ def _rebote(x: float) -> float:
 
 
 # --- piezas estáticas ----------------------------------------------------------------------
-def _fondo(e: Estilo, palabra: str) -> Image.Image:
+def _fondo(e: Estilo, palabra: str, con_foto: bool) -> Image.Image:
     img = Image.new("RGBA", (W, H), _rgba(e.fondo))
     capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if palabra:
@@ -62,8 +91,30 @@ def _fondo(e: Estilo, palabra: str) -> Image.Image:
             stroke_width=5,
             stroke_fill=_rgba(e.fondo_palabra),
         )
-    _semitono(capa, (0, 160, 620, 760), e.semitono, "abajo-izq")
+    if e.adorno:
+        _adorno(capa, e, con_foto)  # Radar y Roja: su adorno reemplaza al semitono
+    else:
+        _semitono(capa, (0, 160, 620, 760), e.semitono, "abajo-izq")
     return Image.alpha_composite(img, capa)
+
+
+def _adorno(capa: Image.Image, e: Estilo, con_foto: bool) -> None:
+    """Igual que en la tarjeta: ondas de radar (rumor) o estrella de la Roja."""
+    d = ImageDraw.Draw(capa)
+    color = _rgba(e.semitono)
+    if e.adorno == "radar":
+        cx, cy = (W + 60, 760) if con_foto else (W - 40, 160)
+        for i, r in enumerate(range(90, 1300, 85)):
+            d.arc([cx - r, cy - r, cx + r, cy + r], 0, 360, fill=color, width=6 if i % 2 else 3)
+        d.ellipse([cx - 22, cy - 22, cx + 22, cy + 22], fill=_rgba(e.marcador))
+    elif e.adorno == "estrella":
+        cx, cy, r = (150, 980, 360) if con_foto else (W - 120, 300, 320)
+        puntos = []
+        for i in range(10):
+            ang = math.radians(-90 + i * 36)
+            rr = r if i % 2 == 0 else r * 0.40
+            puntos.append((cx + rr * math.cos(ang), cy + rr * math.sin(ang)))
+        d.polygon(puntos, outline=color, width=6)
 
 
 def _duotono(foto: Image.Image, e: Estilo, tam: tuple[int, int]) -> Image.Image:
@@ -124,21 +175,24 @@ class Reel:
         bajada: str,
         categoria: str,
         clave_estilo: str,
-        dato_cifra: str,
-        dato_lineas: list[str],
-        dato_sub: str = "",
+        dato: str = "",
         foto: Image.Image | None = None,
         credito: str = "",
         destacar: list[str] | None = None,
+        es_rumor: bool = False,
     ):
         self.e = e = ESTILOS[clave_estilo]
         cat = categoria.upper().strip()
-        self.fondo = _fondo(e, PALABRA_FONDO.get(cat, cat.split()[0] if cat else ""))
+        palabra = "RUMOR" if es_rumor else PALABRA_FONDO.get(cat, cat.split()[0] if cat else "")
+        self.fondo = _fondo(e, palabra, foto is not None)
+        # un rumor nunca debe parecer un hecho: mismo sello que la tarjeta
+        self.sello = _sello(e.marcador) if es_rumor else None
         self.cinta = _cinta_larga(e)
         self.sticker = _sticker(cat or "NOTICIA", e.sticker, e.tinta_sticker)
         self.foto = _duotono(foto, e, (int(FOTO_W * 1.12), int(FOTO_H * 1.12))) if foto else None
         self.credito = credito
-        self.dato = (dato_cifra, dato_lineas, dato_sub)
+        self.dato = sin_emojis(dato or "")
+        self.cifra = cifra_de(self.dato)
         self.bajada = bajada
         # titular: tamaño que entra en 4 líneas
         palabras = titular.upper().split()
@@ -183,6 +237,7 @@ class Reel:
         d.text((M, 70 + dy), MARCA, font=f_marca, fill=_rgba(e.tinta))
         _destello(d, M + d.textlength(MARCA, font=f_marca) + 34, 104 + dy, 20, _rgba(e.marcador))
         self._pegar_sticker(img, t)
+        sello_desde = 0.9
         # foto con zoom lento
         if self.foto:
             entra = _salida(_p(t, 0.5, 0.8))
@@ -223,6 +278,7 @@ class Reel:
             color = _rgba(e.tinta_marcador if marcada else e.tinta)
             color = (*color[:3], int(255 * min(1, k * 1.5)))
             d.text((x, y + sube), p, font=self.f_tit, fill=color)
+        self._pegar_sello(img, t, sello_desde)
         # bajada
         k = _p(t, 1.3 + len(self.palabras) * 0.16 + 0.4, 0.5)
         if k > 0:
@@ -242,48 +298,66 @@ class Reel:
         s = _rebote(_p(t, 0.3, 0.5))
         _pegar_escalado(img, self.sticker, M + self.sticker.width / 2, 210, s)
 
+    def _pegar_sello(self, img: Image.Image, t: float, desde: float) -> None:
+        if self.sello:
+            s = _rebote(_p(t, desde, 0.45))
+            cx = W - M - self.sello.width / 2 + 10
+            _pegar_escalado(img, self.sello, cx, 40 + self.sello.height / 2, s)
+
     # escena 2: el dato
     def _escena2(self, t: float) -> Image.Image:
         e = self.e
         img = Image.new("RGBA", (W, H), _rgba(e.marcador))
         d = ImageDraw.Draw(img)
         tinta = _rgba(e.tinta_marcador)
-        cifra, lineas, sub = self.dato
+        etiqueta = "EL DATO" if self.dato else "LA CLAVE"
         _pegar_escalado(
             img,
-            _sticker("EL DATO", e.tinta_marcador, e.marcador, 40),
+            _sticker(etiqueta, e.tinta_marcador, e.marcador, 40),
             W / 2,
             330,
             _rebote(_p(t, CORTE + 0.4, 0.5)),
         )
-        # la cifra cuenta desde 0 si es un número entero
-        k = _salida(_p(t, CORTE + 0.6, 1.0))
-        texto = str(round(int(cifra) * k)) if cifra.isdigit() else cifra
-        if k > 0:
-            s = 0.6 + 0.4 * _rebote(_p(t, CORTE + 0.6, 0.6))
-            f = _fuente("titular", int(600 * s))
-            d.text((W / 2, 820), texto, font=f, fill=tinta, anchor="mm")
-        y = 1200
-        for i, linea in enumerate(lineas):
-            k = _p(t, CORTE + 1.6 + i * 0.25, 0.3)
+        frase = self.dato or self.bajada
+        y = 520
+        if self.cifra:
+            # la cifra cuenta desde 0 si es un entero
+            k = _salida(_p(t, CORTE + 0.6, 1.0))
+            m = re.fullmatch(r"(\d+)([%°]?)", self.cifra)
+            texto = f"{round(int(m.group(1)) * k)}{m.group(2)}" if m else self.cifra
             if k > 0:
+                base = 560 if len(self.cifra) <= 2 else max(220, 1500 // len(self.cifra))
+                s = 0.6 + 0.4 * _rebote(_p(t, CORTE + 0.6, 0.6))
                 d.text(
-                    (W / 2, y + int(30 * (1 - _salida(k)))),
-                    linea.upper(),
-                    font=_fuente("titular", 110),
-                    fill=(*tinta[:3], int(255 * k)),
+                    (W / 2, 720),
+                    texto,
+                    font=_fuente("titular", int(base * s)),
+                    fill=tinta,
                     anchor="mm",
                 )
-            y += 120
-        k = _p(t, CORTE + 2.4, 0.4)
-        if sub and k > 0:
-            d.text(
-                (W / 2, y + 30),
-                sub.upper(),
-                font=_fuente("mono", 38),
-                fill=(*tinta[:3], int(255 * k)),
-                anchor="mm",
-            )
+            y = 1060
+        # frase del dato (o la bajada): de a una línea
+        tam = 54 if self.cifra else 72
+        f = _fuente("texto", tam, peso=650)
+        lineas = _envolver(frase.split(), f, W - 2 * M - 40, d)
+        maximo = 6 if self.cifra else 9
+        if len(lineas) > maximo:
+            lineas = lineas[:maximo]
+            lineas[-1] = [*lineas[-1], "…"]
+        alto = int(tam * 1.3)
+        if not self.cifra:
+            y = (H - len(lineas) * alto) // 2
+        for i, linea in enumerate(lineas):
+            k = _p(t, CORTE + (1.4 if self.cifra else 0.8) + i * 0.18, 0.3)
+            if k > 0:
+                d.text(
+                    (W / 2, y + int(24 * (1 - _salida(k)))),
+                    " ".join(linea),
+                    font=f,
+                    fill=(*tinta[:3], int(255 * k)),
+                    anchor="ma",
+                )
+            y += alto
         return img
 
     # escena 3: cierre
@@ -297,6 +371,7 @@ class Reel:
         dp.text((W / 2, 130), MARCA, font=_fuente("titular", 170), fill=_rgba(e.tinta), anchor="mm")
         _pegar_escalado(img, pieza, W / 2, 820, k)
         _destello(d, W / 2, 620, 46 * _salida(_p(t, FIN + 0.3, 0.5)), _rgba(e.marcador))
+        self._pegar_sello(img, t, FIN + 0.5)
         a = int(255 * _p(t, FIN + 0.7, 0.4))
         d.text(
             (W / 2, 1010),
@@ -363,9 +438,9 @@ class Reel:
             "-c:v",
             "libx264",
             "-preset",
-            "medium",
+            "veryfast",
             "-crf",
-            "20",
+            "23",
             "-pix_fmt",
             "yuv420p",
             "-profile:v",
@@ -373,7 +448,7 @@ class Reel:
             "-movflags",
             "+faststart",
         ]
-        cmd += ["-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest"] if musica else ["-an"]
+        cmd += ["-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-shortest"] if musica else ["-an"]
         cmd.append(str(destino))
         proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         for n in range(int(DUR * FPS)):
@@ -382,3 +457,33 @@ class Reel:
         if proc.wait() != 0:
             raise RuntimeError("ffmpeg falló al codificar el reel")
         return destino
+
+
+def generar_reel(
+    destino: Path,
+    titular: str,
+    bajada: str,
+    categoria: str,
+    clave_estilo: str,
+    dato: str = "",
+    foto: Image.Image | None = None,
+    credito: str = "",
+    destacar: list[str] | None = None,
+    es_rumor: bool = False,
+    semilla: int = 7,
+) -> Path | None:
+    """Reel completo con pista propia. Devuelve None (sin romper la corrida) si no hay ffmpeg."""
+    from agent.render.musica import generar
+
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        log.warning("ffmpeg no está instalado: el borrador va sin Reel")
+        return None
+    pista = generar(destino.with_suffix(".wav"), duracion=DUR, corte=CORTE, semilla=semilla)
+    try:
+        reel = Reel(
+            titular, bajada, categoria, clave_estilo, dato, foto, credito, destacar, es_rumor
+        )
+        return reel.exportar(destino, pista, ffmpeg=ffmpeg)
+    finally:
+        pista.unlink(missing_ok=True)

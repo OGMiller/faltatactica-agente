@@ -33,6 +33,7 @@ class Config:
     presupuesto_llm_diario: int = 40
     minutos_aprobacion: int = 120
     fotos: bool = True  # fotos de Wikimedia Commons (regla 6); FOTOS=false las apaga
+    reels: bool = True  # versión Reel de cada borrador (prototipo Fase 4); REELS=false la apaga
 
     @property
     def dir_estado(self) -> Path:
@@ -80,6 +81,7 @@ def cargar(dry_run: bool = False, raiz: Path | None = None) -> Config:
         local_llm_url=_env("LOCAL_LLM_URL"),
         local_llm_model=_env("LOCAL_LLM_MODEL", "qwen3:4b-instruct-2507-q4_K_M"),
         fotos=_env("FOTOS", "true").lower() not in ("false", "0", "no"),
+        reels=_env("REELS", "true").lower() not in ("false", "0", "no"),
     )
     registrar_secretos(
         [

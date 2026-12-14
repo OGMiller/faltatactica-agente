@@ -17,6 +17,7 @@ from agent.modelos import Borrador, Grupo
 from agent.redaccion import redactar, redactar_datos, revisar
 from agent.render.card import generar_tarjeta
 from agent.render.palettes import PALETAS, estilo_para
+from agent.render.reel import generar_reel
 from agent.sources import rss
 from agent.sources.espn import ESPN
 from agent.sources.football_data import FootballData, contrastar
@@ -227,13 +228,21 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             foto=foto.imagen if foto else None,
         )
         credito = foto.credito() if foto else ""
+        video = crear_reel(cfg, id_, b, clave, foto) if cfg.reels else None
         pie = componer_pie(b.texto, g.medios, b.hashtags, b.dato, credito)
         encabezado = componer_encabezado(id_, b, clave, res, cfg.minutos_aprobacion, foto)
         enlaces = "\n".join(f"• {n.medio}: {n.url}" for n in g.noticias[:4])
         if tg:
-            tg.enviar_borrador(ruta, encabezado, f"{pie}\n\n———\nFuentes:\n{enlaces}")
+            tg.enviar_borrador(ruta, encabezado, f"{pie}\n\n———\nFuentes:\n{enlaces}", video)
         else:
-            log.info("[dry-run] %s\n%s\n---\n%s\n---\n%s", ruta, encabezado, pie, enlaces)
+            log.info(
+                "[dry-run] %s (reel: %s)\n%s\n---\n%s\n---\n%s",
+                ruta,
+                video,
+                encabezado,
+                pie,
+                enlaces,
+            )
         _marcar_grupo(estado, g, f"borrador {id_}")
         estado.registrar_hashtags(b.hashtags)
         estado.borradores[id_] = {
@@ -255,6 +264,33 @@ def _corrida(cfg: Config, estado: Estado, tg: Telegram | None) -> None:
             "urls": [n.url for n in g.noticias[:5]],
             "cifras": cifras[0],
         }
+
+
+def crear_reel(cfg: Config, id_: str, b: Borrador, clave: str, foto: Foto | None):
+    """Versión Reel del borrador. Nunca bloquea el envío: si falla, va solo la tarjeta."""
+    try:
+        credito = (
+            f"Foto: {foto.autor} · {foto.licencia} · Wikimedia Commons (editada)" if foto else ""
+        )
+        ruta = generar_reel(
+            cfg.dir_salida / f"{id_}.mp4",
+            b.titular,
+            b.bajada,
+            b.categoria,
+            clave,
+            dato=b.dato,
+            foto=foto.imagen if foto else None,
+            credito=credito,
+            destacar=b.destacar,
+            es_rumor=b.es_rumor,
+            semilla=sum(map(ord, id_)),
+        )
+        if ruta:
+            log.info("Reel %s: %.1f MB", id_, ruta.stat().st_size / 1e6)
+        return ruta
+    except Exception as ex:
+        log.warning("No se pudo generar el Reel de %s: %s", id_, ocultar_secretos(str(ex))[:200])
+        return None
 
 
 def agregar_datos(llm: CadenaLLM, estado: Estado, datos: Datos | None, aprobados: dict) -> None:
