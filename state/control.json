@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#balondeoro",
-  "#milad",
-  "#anfp",
-  "#copalibertadores",
-  "#liverpool",
-  "#beataolsson",
-  "#wsl",
   "#manchestercity",
   "#colocolo",
   "#universidaddechile",
@@ -50,12 +43,19 @@
   "#cavansullivan",
   "#julianhall",
   "#stevecherundolo",
-  "#marcelodiaz"
+  "#marcelodiaz",
+  "#premierleague",
+  "#lordpannick",
+  "#apelacion",
+  "#atleticomadrid",
+  "#copadelrey",
+  "#arosasc",
+  "#juliánalvarez"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
-  "2026-12-14": 32
+  "2026-12-14": 41
  },
  "telegram_offset": 568294946,
  "ultimo_turno": "2026-12-14T08"
