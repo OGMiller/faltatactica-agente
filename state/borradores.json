@@ -70,6 +70,52 @@
    "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1BLMGd6Z24tczlhbUpZV1JxcGhsQUh4enNMT05ETEg5emlSZy1lbDNPTUw1V0tXSnVaWGRVSmRBbW1Ha215TmlrLWxienVnSFJkcWRuUG81TVNQN0pCemVoNHNYc2RIZmlTdmxHREYyTWRLQ1BNNU9sa0NoeHlOTzB5SGhVZkdJaW5fWkNUYXg5YVJiSVU3RXl3OGoxUQ?oc=5"
   ]
  },
+ "4ZBF": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "cifras no contrastables: competición sin cobertura de datos (gratis)"
+  ],
+  "bajada": "El arquero azul atajó tres tiros desde los doce pasos ante Colo Colo y selló el séptimo título azul en Rancagua.",
+  "categoria": "CHILE",
+  "cifras": "no_contrastable",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Universidad de Chile",
+    "Colo-Colo"
+   ],
+   "jugadores": [
+    "Gabriel Castellon",
+    "Arturo Vidal"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Castellón brilló"
+  ],
+  "enviado": "2026-12-14T01:14:41+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Gabriel Castellón Unión Española v Huachipato 20230812 03.jpg",
+   "autor": "Carlos yo",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Gabriel Castellon",
+   "qid": "Q5873261"
+  },
+  "hashtags": [
+   "#GabrielCastellon"
+  ],
+  "medios": [
+   "Al Aire Libre"
+  ],
+  "paleta": "zine",
+  "texto": "🏆 Según informó Al Aire Libre, Universidad de Chile se coronó campeona de la Copa Chile 2026 tras superar a Colo Colo en penales en El Teniente de Rancagua, luego de igualar 1-1 en el tiempo reglamentario.\n\nLa gran estrella de la final fue Gabriel Castellón, quien se lució atajando tres penales. En el arranque le detuvo un remate desde los doce pasos a Maximiliano Romero y luego repelió un tiro de Gedeón Díaz. Agustín Arce puso en ventaja a la U y Arturo Vidal mandó la definición a los doce pasos al anotar de penal en los descuentos.\n\n⚡ En la serie desde el punto penal, que terminó 3-2 para los azules, Castellón contuvo los tiros de Joaquín Sosa y Lautaro Pastrán. Matías Zaldivia, Marcelo Morales y Arce convirtieron para el Romántico Viajero. El arquero ya tenía historia en estas lides: en 2024, tras vencer a Everton, afirmó que “Los estudiamos” al referirse al trabajo previo.\n\nLa victoria le dio a la U su séptima Copa Chile y cerró un año consagratorio para Castellón, quien disputó los 28 duelos de Primera División con 85 paradas, en un momento donde el club sondea arqueros en el mercado argentino.",
+  "titular": "Castellón brilló en penales y le dio la Copa Chile a la U",
+  "urls": [
+   "https://www.alairelibre.cl/futbol/copa-chile/castellon-tres-penales-atajados-final-copa-chile/"
+  ]
+ },
  "85RY": {
   "avisos": [],
   "bajada": "El conjunto culé venció 6-0 en La Rosaleda con dobletes de Fermín López y Gabriel Jesus para sacar once puntos de ventaja.",
@@ -187,7 +233,7 @@
   ],
   "enviado": "2026-12-14T01:03:26+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "rechazado",
   "foto": null,
   "hashtags": [
    "#Mosa"
@@ -195,7 +241,9 @@
   "medios": [
    "ADN Radio"
   ],
+  "motivo": "<Muy breve no dice naa de lo que dice mosa>",
   "paleta": "zine",
+  "respuesta": "2026-12-14T01:12:19+00:00",
   "texto": "Según ADN Radio, Mosa abordó la caída del Cacique frente a los azules en la definición de la Copa Chile.\n\n🗣️ Pese a no quedarse con el trofeo, el timonel de Blanco y Negro valoró el balance global de la temporada y lanzó una llamativa comparación donde mencionó a figuras mundiales como Maradona, Messi y Ronaldo para poner en contexto lo sucedido en el terreno de juego.",
   "titular": "Mosa sacó conclusiones tras la final de Copa Chile",
   "urls": [
@@ -826,6 +874,41 @@
    "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football"
   ]
  },
+ "FW4M": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "sin hashtags nuevos"
+  ],
+  "bajada": "Teletrece abrió el debate histórico sobre las definiciones directas entre los dos elencos más populares.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Colo-Colo",
+    "Universidad de Chile"
+   ],
+   "jugadores": []
+  },
+  "dato": "Colo Colo es 1° del Campeonato Nacional con 65 puntos en 30 partidos (20 triunfos, 5 empates y 5 derrotas).",
+  "destacar": [
+   "más finales"
+  ],
+  "enviado": "2026-12-14T01:14:34+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [],
+  "medios": [
+   "Teletrece"
+  ],
+  "paleta": "zine",
+  "texto": "Según informó Teletrece, se instaló la pregunta sobre cuál de los dos equipos ha salido victorioso en más definiciones directas entre Colo-Colo y Universidad de Chile en el fútbol nacional.\n\nEl medio consultó abiertamente respecto a qué institución tiene la ventaja histórica en este tipo de compromisos por títulos, un tema recurrente entre los seguidores de ambos conjuntos.\n\n⚡ La interrogante planteada busca determinar al cuadro que más veces ha festejado al enfrentarse a su clásico rival en partidos de definición, abriendo la revisión del historial de consagraciones entre albos y azules.",
+  "titular": "¿Quién ganó más finales entre Colo-Colo y la U?",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkRmRmVKQnBhOFZkV2Q3dkhCck9CeW5qX3FiNUNEdGpiYWNMTW1fUkpXeXRmampGNnZud1pHQUV3UDl6R2x5Y1JQM29nZnNZYUdwMnI5SDRFSGxtMEg1ZzhrVm1rdF9zc2F6N25XM0hpUVBQcTFjM0o3Wm1mbVk1ekhQdnhJV0FHLTZuN0RBaEp1d090cmFnZHZ5WFRYUkk0ZUU2X1FR?oc=5"
+  ]
+ },
  "G2V2": {
   "avisos": [],
   "bajada": "El volante de 39 años extendió su vínculo por una temporada más con el Cacique a horas del crucial choque ante la U.",
@@ -919,7 +1002,7 @@
   ],
   "enviado": "2026-12-14T01:04:05+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "aprobado",
   "foto": null,
   "hashtags": [
    "#PrimeraFederacion",
@@ -931,6 +1014,7 @@
    "Mundo Deportivo"
   ],
   "paleta": "acida",
+  "respuesta": "2026-12-14T01:12:19+00:00",
   "texto": "Según informó Mundo Deportivo, el cierre de fechas en el ascenso hispano dejó varios resultados destacados.\n\n⚡ En la Primera Federación, Real Murcia cortó su mala racha en casa tras superar con claridad en el complemento a Real Jaén, mientras que Hércules también sumó una victoria. Por el Grupo 1, Avilés, bajo la conducción de Yago Iglesias, cayó en su estadio ante Mérida.\n\nEn tanto, la jornada de Primera Catalana culminó con partidos apretados, incluyendo la victoria 3-1 de Júpiter frente a APA Poble Sec y empates en los otros grupos.",
   "titular": "Acción en las divisiones del ascenso español",
   "urls": [
@@ -965,7 +1049,7 @@
   ],
   "enviado": "2026-12-14T01:03:38+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "rechazado",
   "foto": {
    "archivo": "Javier Correa Copiapó v Colo-Colo 20241110 15.jpg",
    "autor": "Carlos Figueroa Rojas",
@@ -980,7 +1064,9 @@
   "medios": [
    "La Tercera"
   ],
+  "motivo": "<E l de la foto es Javier Correa de CC no Morales.de la U>",
   "paleta": "zine",
+  "respuesta": "2026-12-14T01:12:19+00:00",
   "texto": "Según La Tercera, el festejo azul por la obtención de la Copa Chile dejó un episodio cargado de picardía.\n\n🏆 En medio de las celebraciones por el título, el lateral universitario recordó previas burlas y le mandó un directo mensaje en video al atacante albo Javier Correa.",
   "titular": "El picante festejo de Marcelo Morales tras la Copa Chile",
   "urls": [
@@ -1557,6 +1643,52 @@
   "titular": "La UC proyecta su alineación para definir el Chile 4",
   "urls": [
    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ3JURlFHQzE4NnYtcnRPR0Z3ZkRMS2JtcFZQQkFCYVRDZEFTbURDNFNOTExhUVlWMWs2MnFWTXY3N1ZpdXdmMFdIQW5lbjBoU000bEJWa0FJLURjSmxUY0RpcmlHcjJSTlRuQ2pxQ0V1RlEyeVY2N1pDNE9VaTNVT2JOYjAyekVRU3JXaFA2MG1jRkxUZXBQc2FIQms5MHU0VnE2S3BVUmRaSjB5Uy04VFozckhZLWxjZmZKQjMxUXVRS1BiVF9OSmZjaVlqMUROOXfSAdcBQVVfeXFMT1MzaEppT3JYOV80R0N6OTBsOFY5WTVEdWdCbU1sSkxnakMzaXpqUzJ4YTNUR0RUWnd3UWo3VFlaQnRBR1FQM1NnVDE4WGNzcmhPUzBRbWlLcmRvSEk0UnFJOTBIQmo3bjU4bXB6LUpiQW1DcF9JSnZLLWMtbW5haldwZDlfMHpzSzZuYmZsRVZXdkJxR0JFREdxdjN2RkgybUN5c3hnMTFzOERGblVLT1I4WWR5cW43UkY5Y1V4Z09CY2FaRWU3blVmWDZVbkZPdE1qU2FSVHc?oc=5"
+  ]
+ },
+ "YBZW": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "cifras no contrastables: competición sin cobertura de datos (gratis)"
+  ],
+  "bajada": "El combinado norteamericano ganó 4-0 en el debut de Steve Cherundolo con tantos de Sullivan, Hall y Cowell.",
+  "categoria": "EUROPA",
+  "cifras": "no_contrastable",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [],
+   "jugadores": [
+    "Cavan Sullivan",
+    "Julian Hall"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "goleó"
+  ],
+  "enviado": "2026-12-14T01:14:47+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Cavan Sullivan Philadelphia Union New York City FC Nov 23 2025-016 (cropped).jpg",
+   "autor": "Bryan Berlin",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Cavan Sullivan",
+   "qid": "Q124960371"
+  },
+  "hashtags": [
+   "#USMNT",
+   "#CavanSullivan",
+   "#JulianHall",
+   "#SteveCherundolo"
+  ],
+  "medios": [
+   "The Guardian"
+  ],
+  "paleta": "acida",
+  "texto": "Según reportó The Guardian, la selección masculina de Estados Unidos cerró su 2026 con una contundente victoria 4-0 sobre Jamaica en Fort Lauderdale. El encuentro marcó el estreno triunfal como técnico interino de Steve Cherundolo, exfutbolista que vistió la camiseta del país en 87 compromisos.\n\n⚽ El protagonismo absoluto se lo llevaron los juveniles. Cavan Sullivan brilló con su primer doblete internacional para culminar su año de consolidación, mientras que Julian Hall anotó su sexto tanto en siete presentaciones con el seleccionado norteamericano. Ambos futbolistas comandaron la ofensiva estadounidense.\n\nCade Cowell selló el marcador con una anotación tardía, cortando una sequía personal sin festejar en el combinado nacional desde julio de 2023. La jornada también dejó el debut de Anthony Markanich y el retorno del zaguero James Sands a la zaga defensiva.\n\n⏱️ El cuadro norteamericano ahora pondrá su mirada en el próximo desafío oficial: la semifinal de la Nations League frente a México, pactada para el 25 de marzo de 2027.",
+  "titular": "Estados Unidos goleó a Jamaica con doblete de Cavan Sullivan",
+  "urls": [
+   "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall"
   ]
  },
  "YP2F": {

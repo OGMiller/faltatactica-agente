@@ -1,11 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#realsociedad",
-  "#osasuna",
-  "#getafe",
-  "#harrykane",
-  "#inglaterra",
   "#bbc",
   "#balondeoro",
   "#milad",
@@ -50,13 +45,18 @@
   "#primerafederacion",
   "#realmurcia",
   "#futbolespanol",
-  "#primeracatalana"
+  "#primeracatalana",
+  "#gabrielcastellon",
+  "#usmnt",
+  "#cavansullivan",
+  "#julianhall",
+  "#stevecherundolo"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
-  "2026-12-14": 15
+  "2026-12-14": 20
  },
- "telegram_offset": 568294940,
+ "telegram_offset": 568294943,
  "ultimo_turno": "2026-12-13T20"
 }

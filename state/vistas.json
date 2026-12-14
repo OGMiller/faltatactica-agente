@@ -18,8 +18,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "003f6dac102cd95d": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador 4ZBF",
   "t": "Muralla en Rancagua: Castellón ataja tres penales y le da la Copa a la U",
   "ts": "2026-12-14T01:01:49+00:00"
  },
@@ -1175,6 +1175,12 @@
   "t": "El mensaje de “Paqui” Meneghini tras asumir la banca de Palestino: lanzó una promesa para el 2027",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "237c5b3dfcc639f9": {
+  "estado": "procesada",
+  "motivo": "borrador YBZW",
+  "t": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
+  "ts": "2026-12-14T01:12:22+00:00"
+ },
  "24079ff1044c4711": {
   "estado": "candidata",
   "motivo": "",
@@ -2267,6 +2273,12 @@
   "t": "Atlético de Madrid-Valencia, en imágenes: un duelo de locura en el Metropolitano",
   "ts": "2026-12-14T00:36:19+00:00"
  },
+ "48383b45a0617ed7": {
+  "estado": "procesada",
+  "motivo": "borrador FW4M",
+  "t": "¿Quién ha ganado más finales entre Colo-Colo y Universidad de Chile?",
+  "ts": "2026-12-14T01:12:22+00:00"
+ },
  "48529e86233ed713": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -3052,6 +3064,12 @@
   "motivo": "hecho ya cubierto",
   "t": "La U evita el doblete de Colo Colo y se corona como campeón de la Copa Chile en un Superclásico lleno de polémicas",
   "ts": "2026-12-14T00:36:19+00:00"
+ },
+ "60c049d1524ca86d": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "La noche dorada de Aurus Joyería en el Copihue de Oro: impactó en la red carpet y coronó a los nuevos Reyes Pop, Dani Muñoz y Leo Rey",
+  "ts": "2026-12-14T01:12:22+00:00"
  },
  "60d98fb3004afb22": {
   "estado": "procesada",
@@ -4025,6 +4043,12 @@
   "t": "Simeone: “Yo estoy preocupado igual que la gente, el club y el ambiente”",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "7fdd2f5b94628cf1": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Cadem: Aprobación de Kast es de un 22%, su registro más bajo desde que es Presidente",
+  "ts": "2026-12-14T01:12:22+00:00"
+ },
  "7fea8ca7c6935409": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -4270,6 +4294,12 @@
   "motivo": "",
   "t": "Butarque resucita al Ceuta",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "8a45282246e625ca": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "“Ya es de goloso”: el divertido video de María Vázquez junto a su esposo Adolfo Cambiaso tras lograr el Abierto Argentino de Polo",
+  "ts": "2026-12-14T01:12:22+00:00"
  },
  "8afd6e5ad7268c77": {
   "estado": "procesada",
