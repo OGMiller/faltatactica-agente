@@ -79,7 +79,7 @@ Hosting de imágenes: **GitHub Pages** (rama `gh-pages`), URL pública directa a
 ## 7. Reglas editoriales (el agente publica solo si cumple las 8)
 
 1. **Confirmación:** fuente oficial (club, liga, federación) o al menos 2 medios distintos.
-2. **Rumores:** se redactan como "Según [medio]…", nunca como hecho. En modo `auto` no se publican: van a Telegram.
+2. **Rumores:** se redactan como "Según [medio]…", nunca como hecho. En modo `auto` no se publican: van a Telegram. Rumor es solo mercado de pases no cerrado o algo que podría pasar y aún no pasa (decisión de Matías, 13-dic-2026); un hecho ya ocurrido contado por un solo medio no es rumor, solo va atribuido.
 3. **Cifras:** marcadores, tablas y goleadores contrastados con football-data.org; si no cuadran, no se publica.
 4. **Doble pasada:** segunda llamada LLM que rechaza el texto si agrega datos ausentes en la fuente.
 5. **Redacción propia** citando la fuente en el pie. Nunca copiar párrafos ni titulares textuales (Ley 17.336, art. 71 B: solo fragmentos breves con fuente y autor).
