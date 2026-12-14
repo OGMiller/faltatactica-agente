@@ -1,10 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#darioosorio",
-  "#crystalpalace",
-  "#manchesterunited",
-  "#larojasub20",
   "#laroja",
   "#uruguay",
   "#sebastianmiranda",
@@ -50,12 +46,16 @@
   "#estadioelteniente",
   "#europeosub19",
   "#mundialsub15",
-  "#seleccionespanola"
+  "#seleccionespanola",
+  "#alianzalima",
+  "#estebanpavez",
+  "#fernandoortiz",
+  "#superclasico"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
-  "2026-12-14": 2
+  "2026-12-14": 11
  },
  "telegram_offset": 568294937,
  "ultimo_turno": "2026-12-13T20"

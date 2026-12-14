@@ -527,6 +527,12 @@
   "t": "Los mejores memes de la jornada",
   "ts": "2026-12-14T00:36:19+00:00"
  },
+ "1072b581476ffabe": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Al campeón no se le saluda: el “lado B” del título azul ante Colo Colo en Rancagua",
+  "ts": "2026-12-14T00:48:14+00:00"
+ },
  "10d679c532997c2f": {
   "estado": "candidata",
   "motivo": "",
@@ -634,6 +640,12 @@
   "motivo": "no es de fútbol",
   "t": "Angélica Sepúlveda sigue con su teleserie turca tras ruptura con su galán: “Me quedé con mil preguntas”",
   "ts": "2026-12-13T01:39:17+00:00"
+ },
+ "13ceab94bd9bbde2": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "FOUR winning checkouts, FOUR big finishes from afternoon session",
+  "ts": "2026-12-14T00:48:14+00:00"
  },
  "13e635278575f996": {
   "estado": "candidata",
@@ -1680,8 +1692,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "36be172eafc44e39": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "borrador GW4L",
   "t": "Fernando Ortiz defendió el partido de Colo-Colo ante la U: \"Los 90 minutos fuimos superiores\"",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -2302,6 +2314,12 @@
   "motivo": "",
   "t": "Oblak: \"Estamos en una dinámica muy rara, son muchos goles en contra, no se puede permitir\"",
   "ts": "2026-12-13T18:03:02+00:00"
+ },
+ "499390ba562fb26b": {
+  "estado": "procesada",
+  "motivo": "borrador 98P7",
+  "t": "Alianza Lima de Esteban Pavez y Pablo Guede manda a Universidad de Chile al bombo 3 de la Copa Libertadores",
+  "ts": "2026-12-14T00:48:14+00:00"
  },
  "4996e7348d80c98d": {
   "estado": "procesada",
@@ -3956,7 +3974,7 @@
  "7f02644d4947ede9": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
-  "t": "Cerró una elección histórica en Independiente con presencia récord: se desarrolla el conteo de votos",
+  "t": "En una elección histórica, Luciano Nakis se convirtió en el nuevo presidente de Independiente",
   "ts": "2026-12-13T12:04:40+00:00"
  },
  "7f0a41db623f3ed6": {
@@ -4134,8 +4152,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "84d4df33207484fb": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "una sola fuente no oficial y no está atribuido con 'Según'",
   "t": "'They're in a relegation fight' - Rooney's warning to Man Utd",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -5483,6 +5501,12 @@
   "t": "Colo-Colo 1-1 Universidad de Chile: resultado, goles y resumen del partido (Copa Chile 2026)",
   "ts": "2026-12-13T19:10:37+00:00"
  },
+ "b0af8d0e065bf3f0": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Ganó dos títulos en Racing, superó la depresión y acaba de lograr un histórico ascenso: “Más que una copa, es una lección de vida”",
+  "ts": "2026-12-14T00:48:14+00:00"
+ },
  "b13d16a467ecad30": {
   "estado": "candidata",
   "motivo": "",
@@ -5560,6 +5584,12 @@
   "motivo": "",
   "t": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "b3eb4268677f9209": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Universidad de Chile alcanzó los 32 títulos oficiales tras ganar la Copa Chile",
+  "ts": "2026-12-14T00:48:14+00:00"
  },
  "b413ba1c54473c25": {
   "estado": "candidata",
@@ -6010,6 +6040,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Ipswich Town - Newcastle United, en directo | Premier League",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "c23c8e0bda4b1e0d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "'Where are the doubters now?!' - Dobey reels in Big Fish",
+  "ts": "2026-12-14T00:48:14+00:00"
  },
  "c24c450b326c8351": {
   "estado": "procesada",
@@ -6569,6 +6605,12 @@
   "t": "“No hay techo”: la frase del presidente del club de Almagro donde Faustino Oro dio sus primeros pasos y que hoy celebra su consagración",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "d362619733d2bd4f": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Gabriel Castellón se sincera tras su tarde soñada en la Universidad de Chile: “Tuve que aguantar mucha maldad”",
+  "ts": "2026-12-14T00:48:14+00:00"
+ },
  "d4225ae7c4e53b15": {
   "estado": "candidata",
   "motivo": "",
@@ -6838,6 +6880,12 @@
   "motivo": "",
   "t": "Noticias de Colo Colo hoy domingo 13 de diciembre: el llamado de sus símbolos y Tigres tras Ortiz",
   "ts": "2026-12-13T22:18:09+00:00"
+ },
+ "dbed9897c9081180": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Este es el premio que aseguró la U por ganar la Copa Chile 2026 a Colo Colo en el Superclásico",
+  "ts": "2026-12-14T00:48:14+00:00"
  },
  "dc6b4f906220fc6d": {
   "estado": "descartada",
