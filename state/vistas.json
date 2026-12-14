@@ -167,6 +167,12 @@
   "t": "Sigue el UD Las Palmas - Celta Fortuna, en streaming",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "03f1ece7ebf85183": {
+  "estado": "procesada",
+  "motivo": "revisión: Afirma que Vidal tuvo seis conquistas en 2026, pero la fuente indica seis goles en 37 partidos; cita que no aparece textual en la fuente: «¡El Rey se queda en casa! ¡Hay Arturo Vidal para rato!»; cita que no aparece textual en la fuente: «seguirá defendiendo la camiseta más linda del planeta durant»",
+  "t": "Vidal firma hasta 2027 y convierte dos penales en una final sin copa",
+  "ts": "2026-12-14T01:39:06+00:00"
+ },
  "03fa9302e9d29816": {
   "estado": "candidata",
   "motivo": "",
@@ -1181,6 +1187,12 @@
   "t": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
   "ts": "2026-12-14T01:12:22+00:00"
  },
+ "23c97e1e33858c98": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Humberto Suazo logra la hazaña: San Luis deja en el camino a Deportes Antofagasta y vuelve a la Primera División",
+  "ts": "2026-12-14T01:39:06+00:00"
+ },
  "24079ff1044c4711": {
   "estado": "candidata",
   "motivo": "",
@@ -1552,6 +1564,12 @@
   "motivo": "",
   "t": "Craziest play of the year? Williams throws MIRACLE TD for Bears",
   "ts": "2026-12-13T22:02:12+00:00"
+ },
+ "3107292643b8055b": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "En una final de infarto: así fue el penal decisivo que le dio a La U el título de la Copa Chile 2026",
+  "ts": "2026-12-14T01:39:06+00:00"
  },
  "31350a58d84fb7c1": {
   "estado": "procesada",
@@ -3414,8 +3432,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "6cb8fdd1689ff87a": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "el LLM no lo redactó",
   "t": "Arturo Vidal metió un gol al minuto 100 y llevó la final a los penales",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -3532,6 +3550,12 @@
   "motivo": "",
   "t": "Misión en Sevilla: Marca detalla el plan de La Roja para convencer a Pellegrini",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "702b4fcc48413a2f": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Humberto Suazo consiguió su primer logro como DT: San Luis vuelve a Primera División después de ocho años",
+  "ts": "2026-12-14T01:39:06+00:00"
  },
  "7046b8f28813aeea": {
   "estado": "descartada",
@@ -3858,8 +3882,8 @@
   "ts": "2026-12-13T15:04:39+00:00"
  },
  "7a20f7f860c14af3": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "el LLM no lo redactó",
   "t": "Thiago Almada y Ángel Correa destacaron el rol clave de Stefano Di Carlo en sus llegadas a River",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -4342,6 +4366,12 @@
   "motivo": "",
   "t": "Falkirk 0-0 Aberdeen",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "8bfa88d277be388f": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Humberto Suazo logra la hazaña: San Luis deja en el camino a Deportes Antofagasta y vuelve a la Primera División",
+  "ts": "2026-12-14T01:39:06+00:00"
  },
  "8c129bd8db078608": {
   "estado": "candidata",
@@ -4974,9 +5004,9 @@
   "ts": "2026-12-13T18:03:02+00:00"
  },
  "a1b286f5c86199df": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "En vivo: San Luis y Deportes Antofagasta se enfrentan en el partido de vuelta para definir el último ascenso a Primera",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Repasa el ascenso de San Luis de Humberto Suazo a Primera División tras vencer a Deportes Antofagasta en la Liguilla",
   "ts": "2026-12-14T00:36:19+00:00"
  },
  "a1b477acc3c0b643": {
@@ -6365,6 +6395,12 @@
   "t": "Agreden en Granada al periodista de RAC1 Miquel Agut: \"Puigdemont, a prisión\"",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "cb56fd23bf118a1e": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Arturo Vidal no se guarda nada tras perder la final de Copa Chile: “Salimos campeón fácil”",
+  "ts": "2026-12-14T01:39:06+00:00"
+ },
  "cb5917a0fed6553b": {
   "estado": "candidata",
   "motivo": "",
@@ -7596,8 +7632,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "f392b4d25a265a5d": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
   "t": "¡Golpazo! Adelantan que Humberto Suazo recibe oferta para dirigir en Liga de Primera previo a la final de S...",
   "ts": "2026-12-13T19:10:37+00:00"
  },
@@ -7626,9 +7662,9 @@
   "ts": "2026-12-13T13:25:08+00:00"
  },
  "f549a06ccc974e74": {
-  "estado": "descartada",
-  "motivo": "título de en vivo/horario/transmisión",
-  "t": "San Luis vs Antofagasta: minuto a minuto, dónde ver en vivo y goles de la final Liguilla del Ascenso Primera B",
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "¡Humberto Suazo es de Primera! San Luis gana la final de Primera B y logra el ascenso tras ocho años",
   "ts": "2026-12-14T00:36:19+00:00"
  },
  "f57d3c7b653b96b4": {
