@@ -1229,6 +1229,12 @@
   "t": "Las confesiones de Julián Santero, el bicampeón del Turismo Carretera: “Los pilotos queremos correr con más libertad”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "252de06e65da45f2": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "San Luis vs. Deportes Antofagasta EN VIVO: resultado y quién asciende a Primera División",
+  "ts": "2026-12-14T01:21:45+00:00"
+ },
  "25af3a2d7715c092": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -1523,6 +1529,12 @@
   "t": "“Coincidí con jugadores muy importantes para la historia del Madrid”",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "307e9fcd257ddbe1": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "San Luis vs Antofagasta en vivo minuto a minuto: se define un ascenso en Primera B",
+  "ts": "2026-12-14T01:21:45+00:00"
+ },
  "30c13b89f35d057d": {
   "estado": "candidata",
   "motivo": "",
@@ -1614,8 +1626,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "3368da1c5899d15c": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
   "t": "Acaba la jornada en la máxima categoría juvenil. Triunfo del Barça en Girona y derrota del Sabadell",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -2046,8 +2058,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "40e8eebf6e227a4e": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
   "t": "Así termina la jornada en el G.2 de 2ª Federación. Gana el Terrassa; empata del Olot y cae del Girona B",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -2513,6 +2525,12 @@
   "t": "Terzic: \"El trabajo duro se está convirtiendo en resultados\"",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "4f1541e362203561": {
+  "estado": "procesada",
+  "motivo": "revisión: La fuente no menciona que el triunfo 'rompe una sequía'.; La fuente no respalda que Gago haya indicado que quiere 'volver a enfocarse en los próximos compromisos del club' (mencionó que necesita irse de vacaciones y descansar con su familia tras haber sufrido un infarto).",
+  "t": "El particular gesto de Gago tras ganar su primer título dirigiendo a la U: “Ni siquiera lo pienso desde lo personal... Es el momento de los ",
+  "ts": "2026-12-14T01:21:45+00:00"
+ },
  "4f23e718d61df8f9": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -2958,8 +2976,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "5db7e008650c44f7": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "una sola fuente no oficial y no está atribuido con 'Según'; revisión: La fuente no menciona a Fernando Gago ni señala quién es el director técnico.; El titular y la bajada afirman que detuvo tres penales en la tanda, pero la fuente precisa que fueron dos en la tanda y uno durante el tiempo reglamentario.",
   "t": "Uno a uno de la U: Arce y un coloso Castellón encumbran a los azules en el Superclásico para levantar la Copa Chile",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -5268,8 +5286,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "aa73f599e0000511": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
   "t": "El Martorell le gana la partida al Singuerlín en un duelo de la zona alta de la Lliga Elit",
   "ts": "2026-12-14T00:36:19+00:00"
  },
@@ -6702,8 +6720,8 @@
   "ts": "2026-12-12T23:15:56+00:00"
  },
  "d571371c4e07a7f6": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
   "t": "Así acaba la jornada 15 en Tercera Federación. Todos los partidos",
   "ts": "2026-12-13T22:02:12+00:00"
  },
@@ -7182,8 +7200,8 @@
   "ts": "2026-12-13T19:10:37+00:00"
  },
  "e60f4ce7240b372f": {
-  "estado": "candidata",
-  "motivo": "",
+  "estado": "procesada",
+  "motivo": "el LLM no lo redactó",
   "t": "El Barça de Flick, camino de todos los récords goleadores",
   "ts": "2026-12-14T00:36:19+00:00"
  },
