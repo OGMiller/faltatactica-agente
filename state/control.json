@@ -1,8 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#manchestercity",
-  "#colocolo",
   "#universidaddechile",
   "#universidaddechile",
   "#vozinha",
@@ -50,13 +48,16 @@
   "#atleticomadrid",
   "#copadelrey",
   "#arosasc",
-  "#juliánalvarez"
+  "#juliánalvarez",
+  "#claudioaquino",
+  "#fichajes"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
-  "2026-12-14": 41
+  "2026-12-14": 41,
+  "2026-12-15": 7
  },
  "telegram_offset": 568294949,
- "ultimo_turno": "2026-12-14T20"
+ "ultimo_turno": "2026-12-14T22"
 }
