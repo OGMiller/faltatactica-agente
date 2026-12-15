@@ -50,8 +50,14 @@
  "00783a0c278e4fbf": {
   "estado": "candidata",
   "motivo": "",
-  "t": "Micco: El gobierno ha tomado una serie de medidas que muestran desorden",
+  "t": "Micco: El Gobierno ha tomado una serie de medidas que muestran desorden",
   "ts": "2026-12-14T23:21:10+00:00"
+ },
+ "009a9bc30b20c0fa": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Umtiti: “Estuve dos horas llorando con Laporta”",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "0113696656fe5e51": {
   "estado": "candidata",
@@ -88,6 +94,12 @@
   "motivo": "",
   "t": "Martín Landaluce, crack con 20 años",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "016c4027c5b09ff8": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Ya fue diputada y defendió valores progresistas: la Cicciolina quiere ser alcaldesa de Roma a sus 75 años",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "019d51a0530268fd": {
   "estado": "descartada",
@@ -130,6 +142,12 @@
   "motivo": "hecho ya cubierto",
   "t": "Esteban Pavez se acuerda de Colo Colo tras ser campeón con Alianza Lima: “No la pasé bien”",
   "ts": "2026-12-14T14:56:53+00:00"
+ },
+ "0238cd0a3c5fdb8a": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Remezón en Canal 13: filtran despido de Francesco Gazzella y se revela el nombre de su reemplazante en conducción AM",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "0242f4cdcbcd271d": {
   "estado": "candidata",
@@ -569,6 +587,12 @@
   "t": "“Es como una luna de miel”: Mónica Godoy reveló dinámica de su amor a distancia con buenmozo español",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "09372b82a9d04964": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Xisco Campos, una confianza a prueba de resultados",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "097865a613f529e4": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -683,6 +707,18 @@
   "t": "Camello, una escuela de valores",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "0ab8392041a5dac0": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Maragall, talismán en Wembley 92 y en París 2006",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "0abeb8d121fad7ae": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Who am I? Plus today's other quizzes",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "0adb930d85a35b79": {
   "estado": "candidata",
   "motivo": "",
@@ -767,6 +803,18 @@
   "t": "Deja dos hijos y 20 años de servicio: Conmoción por hallazgo de carabinero desaparecido en Machalí",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "0d2215c6d25368cf": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"Lo tira del brazo lo suficiente para que no pueda rematar\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "0d272d6880808e87": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Vozinha se abre en una entrevista en España: “Mucha gente ha querido aprovecharse de mí tras el Mundial”",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "0dbc38ecf1e22ca9": {
   "estado": "candidata",
   "motivo": "",
@@ -839,6 +887,18 @@
   "t": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "0f7659609812f60c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "The weird and wonderful phenomenon of 'positionless' players",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "0ff5dd6678907938": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "1009e6a060f71858": {
   "estado": "candidata",
   "motivo": "",
@@ -880,6 +940,18 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Atalanta vs. Genoa: a qué hora juegan y dónde ver en vivo por Liga de Italia",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "10a789ace5f966b2": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Copa de oportunidades... con la lupa puesta",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "10d102a1d2888415": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "La veteranía es un grado en el Athletic de Terzic",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "10d679c532997c2f": {
   "estado": "candidata",
@@ -952,6 +1024,12 @@
   "motivo": "no es de fútbol",
   "t": "Detienen a estacionadores ilegales que estafaban y hacían cobros abusivos en Ñuñoa: les pillaron elementos que agrava todo",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "126c875cb366504e": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "La opinión sin filtro de Gissella Gallardo tras round de Pamela Díaz con Gallina: apuntó a frase de La Fiera que lo cambia",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "12731dab50efa06f": {
   "estado": "descartada",
@@ -1265,6 +1343,12 @@
   "t": "60 mil espectadores y un hotel: los detalles del proyecto del nuevo Benito Villamarín, el estadio del Betis de Pellegrini",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "186e9e1231c25e6c": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Caso Firmas: Senador Castro dejó jefatura del comité del Socialismo Democrático",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "187dde1f7cc29160": {
   "estado": "candidata",
   "motivo": "",
@@ -1336,6 +1420,12 @@
   "motivo": "",
   "t": "“Está de más”: la divertida respuesta de Marcelo Salas por el favorito en la final de Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "1aa5f093c07caf4b": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Pasado azulgrana en Zaragoza",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "1ab3607c258c7092": {
   "estado": "descartada",
@@ -1445,11 +1535,23 @@
   "t": "“Rangers es un club grande”: Astorga se ofrece para sacar al Rojinegro de Segunda",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "1c34960507d9ac8f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Una Real muy distinta, y campeona, vuelve a Reus un año después para empezar a defender título",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "1c3584e8df8e1741": {
   "estado": "candidata",
   "motivo": "",
   "t": "Declaración de principios",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "1c5356768a650e74": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Sorloth ya trabaja en el césped",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "1c5d41e36fda55d5": {
   "estado": "descartada",
@@ -1480,6 +1582,12 @@
   "motivo": "",
   "t": "“No, la roja le queda chica”: los hinchas le piden a Pellegrini que siga en Europa",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "1d6eecff2f41ff14": {
+  "estado": "descartada",
+  "motivo": "otro deporte (formula 1)",
+  "t": "Mano a mano con el argentino Mattia Colnaghi: “Red Bull no tiene miedo en poner a sus jóvenes en un auto de Fórmula 1”",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "1d844c9b157f5a7b": {
   "estado": "candidata",
@@ -1679,11 +1787,23 @@
   "t": "15 fotos del festejo de los hinchas de River Plate en el Obelisco tras la obtención del Torneo Clausura",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "21d791bd1116927c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"El Barça es un equipo sin mucho ego que sabe identificar quién es la estrella\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "21e57be9cbebbed3": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Coventry City - Aston Villa, en directo | Premier League",
   "ts": "2026-12-13T18:03:02+00:00"
+ },
+ "21f7e0e21b4d45fa": {
+  "estado": "procesada",
+  "motivo": "revisión: afirma que el club no ha emitido declaraciones oficiales; afirma que la polémica ha generado debate entre seguidores y prensa; indica que la disciplina del torneo decidirá sanciones al jugador o aficionado; titular casi idéntico al de la fuente",
+  "t": "Zaguero de Universidad Católica se enfrenta con un hincha tras perder la opción de ir a Libertadores",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "222c60bb5ffa9fbe": {
   "estado": "candidata",
@@ -1757,6 +1877,12 @@
   "t": "Anthony Joshua venció por decisión mayoritaria a Tyson Fury y se consagró tricampeón mundial de los pesos pesados en Cardiff",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "23705f9a13fa86ea": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "23746a0972c38fa2": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -1774,6 +1900,12 @@
   "motivo": "borrador YBZW",
   "t": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
   "ts": "2026-12-14T01:12:22+00:00"
+ },
+ "23882d54cfe6bdc1": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"Guardiola me quería en el City pero quise quedarme en el Barça\"",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "23ab4102346e4780": {
   "estado": "descartada",
@@ -1811,6 +1943,12 @@
   "t": "Osorio da dos asistencias ante el United y activa su compra en el Palace",
   "ts": "2026-12-14T12:41:29+00:00"
  },
+ "244aa5b1c0c1b1ad": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El balón parado vuelve a dar gol y punto al Athletic",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "244c3fa61d7c841a": {
   "estado": "candidata",
   "motivo": "",
@@ -1828,6 +1966,12 @@
   "motivo": "",
   "t": "“No, la roja le queda chica”: los hinchas le piden a Pellegrini que siga en Europa",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "2461c1bcca110c0e": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Lucas Soto: el héroe de la clasificación de Everton a la Copa Libertadores que ahora debe decidir su futuro en Colo Colo",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "246a9789057ad690": {
   "estado": "candidata",
@@ -1973,6 +2117,12 @@
   "t": "Figura de Colo Colo femenino le responde a Marcelo Díaz: “Nuestra rama ya tiene la misma cantidad de torneos que tu club”",
   "ts": "2026-12-15T01:33:40+00:00"
  },
+ "27433bbb4299ede2": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Zampedri y el golpe para la UC tras no clasificar a la Libertadores: “No se pudo conseguir nada, terminamos de la peor forma”",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "2759e2fe8af48c49": {
   "estado": "candidata",
   "motivo": "",
@@ -2069,6 +2219,12 @@
   "t": "Fabián Pastenes cuenta la verdad sobre Colo Colo y revela su futuro tras ascender a Primera con San Luis",
   "ts": "2026-12-14T18:18:23+00:00"
  },
+ "2a46ce055edb883f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"El club más grande de todos, le guste a la gente o no, es el Real Madrid''",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "2a646d72b87eaac1": {
   "estado": "candidata",
   "motivo": "",
@@ -2110,6 +2266,12 @@
   "motivo": "",
   "t": "Umtiti recuerda su calvario y anuncia un proyecto sobre salud mental",
   "ts": "2026-12-14T22:00:58+00:00"
+ },
+ "2b091b57a2bfaafa": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Se confirma la salida de un DT de Primera División en el fútbol chileno: “Hemos acordado no renovar el contrato”",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "2b295a10da354a81": {
   "estado": "descartada",
@@ -2176,6 +2338,12 @@
   "motivo": "",
   "t": "Vinicius y su deuda con el madridismo",
   "ts": "2026-12-14T13:22:33+00:00"
+ },
+ "2c15f908dac57c08": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Mujer encargó crimen de su pareja, un conocido comerciante de Los Vilos: le hizo “promesa” a los dos sicarios venezolanos",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "2c1babe4cd336150": {
   "estado": "descartada",
@@ -2297,6 +2465,12 @@
   "t": "Así será el ingreso de los hinchas de Colo-Colo y la U a El Teniente por la final de la Copa Chile",
   "ts": "2026-12-13T13:25:08+00:00"
  },
+ "2e15591471748fd4": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Fernández-Pardo, clavo ardiendo",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "2e1d9da8f05ab854": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -2390,13 +2564,13 @@
  "301a1ddcf39dc7a1": {
   "estado": "candidata",
   "motivo": "",
-  "t": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+  "t": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
   "ts": "2026-12-14T23:21:10+00:00"
  },
  "301f47369eba99f3": {
   "estado": "candidata",
   "motivo": "",
-  "t": "Puado: \"Había metido todos los que había chutado\"",
+  "t": "Puado: \"Seguiré lanzándolos\"",
   "ts": "2026-12-14T23:21:10+00:00"
  },
  "3047bd695f2a1c23": {
@@ -2404,6 +2578,12 @@
   "motivo": "",
   "t": "McBurnie quiere jugar en Europa",
   "ts": "2026-12-14T23:21:10+00:00"
+ },
+ "30592b1a405d3083": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "El Igualada se queda solo al frente de la tabla",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "30746d2c8d876ab6": {
   "estado": "candidata",
@@ -2458,6 +2638,12 @@
   "motivo": "hecho ya cubierto",
   "t": "En una final de infarto: así fue el penal decisivo que le dio a La U el título de la Copa Chile 2026",
   "ts": "2026-12-14T01:39:06+00:00"
+ },
+ "3110214a76d4a8fc": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Barça cambia de torneo pero no de exigencia",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "31157e464bb40eeb": {
   "estado": "candidata",
@@ -2561,6 +2747,12 @@
   "t": "Polémica, análisis y reacciones del Real Madrid 5-0 Osasuna de LaLiga EA Sports",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "32928821329a69d8": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Europa recibe al Málaga en otro gran reto para la magia del Nou Sardenya",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "329e10d6bf354dfd": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -2572,6 +2764,12 @@
   "motivo": "",
   "t": "Sergio Canales: \"Siento al Betis como mi casa, soy un bético más\"",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "32c5c1752c51cdb7": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Samu mete miedo",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "32dfa60413d372d8": {
   "estado": "candidata",
@@ -2596,6 +2794,12 @@
   "motivo": "",
   "t": "Valentín Gómez, dos semanas de baja tras cortarse la espalda con un vidrio",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "333e8e0508e50468": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "The Irishman thriving in Norway after leaving Liverpool",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "3354857e6bc90a71": {
   "estado": "descartada",
@@ -2650,6 +2854,18 @@
   "motivo": "hecho ya cubierto",
   "t": "Presidente de la U deja la grande tras el arbitraje en la final de la Copa Chile: “Un jugador de ellos jugó...",
   "ts": "2026-12-14T20:19:23+00:00"
+ },
+ "3433fdc788a86a1e": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Aljama pasará por quirófano con una lesión de cruzados",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "348df59f09fd2644": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Herrera: “Para ganar al Barça tienen que estar muy mal ”",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "3494790cfe3d8504": {
   "estado": "candidata",
@@ -2855,6 +3071,12 @@
   "t": "Con exigencias a Colo Colo y la U: el plan que convenció a Rancagua de recibir el Superclásico en la final de Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "395468e3639dd143": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Acuerdo global del fútbol europeo",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "396041d11c455613": {
   "estado": "candidata",
   "motivo": "",
@@ -2993,6 +3215,12 @@
   "t": "Schröder, elegida Golden Girl 2026",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "3bd029c195f1c051": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "¡Lo tenían guardadito! Colo Colo asegura a su primer refuerzo tras perder la final de la Copa Chile",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "3bd9788b814bd818": {
   "estado": "candidata",
   "motivo": "",
@@ -3071,6 +3299,12 @@
   "t": "Levante 3-3 Alavés: resumen, goles y resultado",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "3d92362ed2500b14": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Lo que Flick no contó de la eliminación con Messi y Ronaldinho",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "3ddec5ac96e0fc1d": {
   "estado": "candidata",
   "motivo": "",
@@ -3125,6 +3359,12 @@
   "t": "Willy Sabor genera reacciones tras pedir regreso de la pena de muerte en TV: cara de Chiqui Aguayo no pasó desapercibida",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "3fae4696f2882a2d": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Which NFL games are live on Sky this week?",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "3fee918c5f3c1c90": {
   "estado": "candidata",
   "motivo": "",
@@ -3148,6 +3388,12 @@
   "motivo": "",
   "t": "Ojo al gesto de Mbappé cuando Mourinho le quitó del campo",
   "ts": "2026-12-14T16:37:53+00:00"
+ },
+ "4038aef2b8e0150f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "'A lot of confusion' - why isn't Earps starting for London City?",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "4056d6f3b496b3dd": {
   "estado": "candidata",
@@ -3179,6 +3425,12 @@
   "t": "Partidos de hoy en TV: fútbol del lunes 14 de diciembre y dónde verlos",
   "ts": "2026-12-14T12:41:29+00:00"
  },
+ "410f8d6b882f0f0a": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "¡Celebra la clave de sol! Conoce a la ganadora de Fiebre de Canto",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "411d5d4bf09c0472": {
   "estado": "candidata",
   "motivo": "",
@@ -3209,6 +3461,12 @@
   "t": "El gol de la reconciliación",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "419bc27cb91caf00": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Quinto título de Liga del Bodo/Glimt",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "41cd655d0b96525c": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -3226,6 +3484,12 @@
   "motivo": "no es de fútbol",
   "t": "\"Una grave amenaza\": Comisión del Senado aborda descargas de Los Bronces al Mapocho",
   "ts": "2026-12-14T23:21:10+00:00"
+ },
+ "41db4df0c98198f7": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "4237ac64429a8a02": {
   "estado": "candidata",
@@ -3274,6 +3538,12 @@
   "motivo": "",
   "t": "Pablo Ornaque, una vida dedicada al coleccionismo y al fútbol",
   "ts": "2026-12-13T15:04:39+00:00"
+ },
+ "42c7c5cad21127e5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "SPFL Naughty List: Who Needs to Do Better?",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "42cf5a3366e6a7ca": {
   "estado": "procesada",
@@ -3353,6 +3623,12 @@
   "t": "Flick enchufa a la unidad B",
   "ts": "2026-12-14T12:41:29+00:00"
  },
+ "4428661fdffd48d5": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Matrícula para el Rönin F.C. de Ibai Llanos",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "44484acf9ec85c29": {
   "estado": "candidata",
   "motivo": "",
@@ -3371,6 +3647,18 @@
   "t": "Fernando González destapó detonada historia junto a Daniel Fuenzalida: lanzó aclaración sobre adicciones del animador que despeinó a Luis Sl",
   "ts": "2026-12-14T13:22:33+00:00"
  },
+ "446b8a4be108b08e": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "El Espanyol B amplía su ventaja sobre el Barça At.",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "4487bd71abe2ca6b": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Sin cinco lesionados pero con Natan, el Betis de Pellegrini va a Zamora",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "448b2aeed095ef56": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -3380,7 +3668,7 @@
  "44993d5663eed996": {
   "estado": "candidata",
   "motivo": "",
-  "t": "Eder Sarabia, sobre los dos penaltis fallados por Puado: \"Con Javi ya lo habíamos hablado\"",
+  "t": "Sarabia, sobre los dos penaltis fallados: \"Con Javi ya lo habíamos hablado\"",
   "ts": "2026-12-15T01:33:40+00:00"
  },
  "44aa06fe9716d115": {
@@ -3575,6 +3863,12 @@
   "t": "Mourinho acecha el récord de Guardiola",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "48fd587bcca6bea0": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Pesar en el camarín de la UC en medio de la despedida del cuerpo técnico de Garnero: “Estamos dolidos, tristes”",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "4913b688eb8b936c": {
   "estado": "candidata",
   "motivo": "",
@@ -3707,6 +4001,12 @@
   "t": "'Pathetic' and 'humiliating' - pressure on O'Neil as Ipswich lose to Newcastle",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "4b9871f166e84849": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Warner opens up on Cummins relationship and toll of sandpaper 'narrative'",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "4baed0c9f3dffad5": {
   "estado": "candidata",
   "motivo": "",
@@ -3724,6 +4024,12 @@
   "motivo": "no es de fútbol",
   "t": "Sujeto fue detenido por homicidio de adulto mayor en Purén: Cadáver fue hallado en el patio de su casa",
   "ts": "2026-12-13T01:39:17+00:00"
+ },
+ "4c74c5f5e8a9f8e8": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Antequera quiere romper la racha del Villarreal",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "4c7d46facdc8006f": {
   "estado": "candidata",
@@ -3821,11 +4127,23 @@
   "t": "Sin cupo ni premio en dinero: Colo Colo y la U solo juegan por la Copa Chile",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "4e5151e198c6c996": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "“No estoy de acuerdo con la tapada de boca, lo hablé con Pamela y...”: Max Araya revela drama y da su versión del round",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "4e61d262bd67384b": {
   "estado": "procesada",
   "motivo": "borrador QYMX",
   "t": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "4ea62e9d90cc1a35": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Jesús Manuel Sánchez, alcalde de Ávila: \"Con el gol de Koeman rompí un sofá\"",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "4f02f167809f4c6e": {
   "estado": "candidata",
@@ -3899,6 +4217,12 @@
   "t": "Colo Colo vs U de Chile: a qué hora se juega la final de la Copa Chile, posibles formaciones y dónde ver en vivo",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "50305965e1d48747": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Warren: Dubois would take Joshua rematch 'in a heartbeat'",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "50345b9339045f5c": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -3947,6 +4271,12 @@
   "t": "Man City miss chance to close gap on leaders Chelsea after Palace draw",
   "ts": "2026-12-13T15:04:39+00:00"
  },
+ "51f3a755de208dd8": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "“El secanucas de Tapia”: quién es Luciano Nakis, el nuevo presidente de Independiente de Avellaneda",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "520d76a8461d6f53": {
   "estado": "candidata",
   "motivo": "",
@@ -3959,11 +4289,23 @@
   "t": "Deco mima a Gerard Martín con renovación a la vista",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "525ba12dc334379d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El PSG quiere a Nusa",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "52a6d9ec21d203be": {
   "estado": "candidata",
   "motivo": "",
   "t": "Colo Colo da el primer golpe del mercado y ficha a un goleador",
   "ts": "2026-12-15T01:33:40+00:00"
+ },
+ "52b605be22108065": {
+  "estado": "descartada",
+  "motivo": "otro deporte (f1)",
+  "t": "Las razones detrás de la renuncia del director de Ferrari que impactó a la F1: la crisis con Hamilton, su salud y las críticas por el idioma",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "52f414ab3bddfbc9": {
   "estado": "candidata",
@@ -4049,6 +4391,12 @@
   "t": "Destapan feroz ninguneo de Raquel Argandoña a Cata Pulido: “Tú no eres nadie, no vales nada”",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "54e5eff122a276e5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El dardo del técnico de Everton tras vencer a la UC en el Chile 4: “Nos hicieron disputar este partido como visita”",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "5504bb0df9109444": {
   "estado": "candidata",
   "motivo": "",
@@ -4114,6 +4462,12 @@
   "motivo": "",
   "t": "'Brain team & the professor' - how Hull City are defying the odds",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "568a7e1d5e81257f": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "El Martorell gana el choque de los primeros clasificados",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "56b23b9c7c05830b": {
   "estado": "procesada",
@@ -4199,6 +4553,12 @@
   "t": "Oficial: un arquero revelación de Primera define su futuro",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "581746402fedcffc": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "World Darts Championship: Hood, Gurney, Searle headline afternoon session LIVE!",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "581ece55e0faba07": {
   "estado": "candidata",
   "motivo": "",
@@ -4252,6 +4612,12 @@
   "motivo": "no es de fútbol",
   "t": "Para despedir el año: Anttonias ofrecerá íntimo show gratuito en Ñuñoa",
   "ts": "2026-12-14T20:19:23+00:00"
+ },
+ "58f304bac1cffefb": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Los catalanes se relevan en la zona de descenso",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "59000b35e6895307": {
   "estado": "candidata",
@@ -4403,6 +4769,12 @@
   "t": "Marcelo Salas aborda el Superclásico entre la U y Colo Colo que marcará la final de la Copa Chile",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "5be45d4db4b20cf5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "De Zerbi: \"Les dimos un gran regalo de Navidad\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "5c080244a6b43934": {
   "estado": "candidata",
   "motivo": "",
@@ -4469,6 +4841,12 @@
   "t": "Who am I? Plus today's other quizzes",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "5d362e1e2e1daccf": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Senador UDI y el IFE para cesantes: \"Cuando el Gobierno se demora viene la creatividad parlamentaria\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "5d7ed583794defaa": {
   "estado": "candidata",
   "motivo": "",
@@ -4522,6 +4900,12 @@
   "motivo": "",
   "t": "El Metropolitano, de fortín a punto débil",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "5dfc36d969b203dc": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El agradecimiento de Laporta tras ganar el premio a Mejor Presidente Europeo",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "5dff1ef6942506a6": {
   "estado": "candidata",
@@ -4595,6 +4979,12 @@
   "t": "\"El portero juega el balón claramente y golpea al defensa de forma temeraria\"",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "5ec435d82bf55b2c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "European football agrees deal to protect player welfare",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "5ecd47ff4a613810": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -4619,6 +5009,12 @@
   "t": "Resumen y goles del Manchester City vs Chelsea, jornada 15 de Premier League",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "5f0417be3802a7e7": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Curry scores 40 but Coward's 44 leads Grizzlies over Warriors",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "5f094b1e47a34e76": {
   "estado": "procesada",
   "motivo": "borrador SUH5",
@@ -4642,6 +5038,12 @@
   "motivo": "hecho ya cubierto",
   "t": "Osorio da dos asistencias ante el United y activa su compra en el Palace",
   "ts": "2026-12-13T23:00:03+00:00"
+ },
+ "5fc4cea053c00cb1": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Transfer Centre LIVE! Nusa, Stones, Man Utd latest ahead of January window",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "5fdc33f62091ebac": {
   "estado": "procesada",
@@ -4727,6 +5129,12 @@
   "t": "Flick : \"Quiero ver intensidad y actitud para ganar tres puntos más\"",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "6224c8905aa38c5f": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "“¡No sabes lo que uno vive con esta camiseta!“: durísimo cruce en vivo entre Marcelo Barticciotto y Diego Rivarola",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "625f59671367e2ff": {
   "estado": "candidata",
   "motivo": "",
@@ -4774,6 +5182,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "U. Católica - Everton en vivo: goles, resultado y cómo va el partido por el ‘Chile 4′ de Copa Libertadores, en directo",
   "ts": "2026-12-15T01:33:40+00:00"
+ },
+ "62ef8798e574ca55": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Palabra de Raphinha",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "62f052b919295881": {
   "estado": "descartada",
@@ -4865,6 +5279,12 @@
   "t": "Otro rival para Colo Colo en 2027: San Luis de Quillota logra el ascenso a la Liga de Primera",
   "ts": "2026-12-14T14:56:53+00:00"
  },
+ "6447f4cfb06f2a60": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "FIFA lleva vendidas un millón de entradas para el Mundial de Brasil'27",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "6448f5295b305a47": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -4901,6 +5321,12 @@
   "t": "Rubiales, el Supremo y una posible vuelta al primer plano",
   "ts": "2026-12-14T13:22:33+00:00"
  },
+ "64cb5dc9a93a81bc": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El once ideal de la jornada 18 de LaLiga Hypermotion",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "650b49c231debcc3": {
   "estado": "candidata",
   "motivo": "",
@@ -4925,6 +5351,12 @@
   "t": "El 1X1 del Real Madrid ante Osasuna",
   "ts": "2026-12-13T23:00:03+00:00"
  },
+ "65356a2f834c083d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Diez futbolistas históricos que jugaron en el FC Barcelona y el Real Zaragoza",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "6557835320f49dde": {
   "estado": "candidata",
   "motivo": "",
@@ -4942,6 +5374,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "RC Deportivo - Athletic Club, en directo | Empate final en Riazor",
   "ts": "2026-12-13T15:04:39+00:00"
+ },
+ "65b029510a743657": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "La dura respuesta de Roger Federer a las confesiones de Novak Djokovic: “Aún no lo ha entendido”",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "65e93833dd1b7bf5": {
   "estado": "procesada",
@@ -5159,6 +5597,12 @@
   "t": "Raphinha, más Pichichi y letal de penalti",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "6bad152f12db8ab0": {
+  "estado": "procesada",
+  "motivo": "el LLM no lo redactó",
+  "t": "Fin a la etapa de Pablo Machín en Japón",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "6bd9f4b640a5772f": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -5261,6 +5705,12 @@
   "t": "Gavi no arranca",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "6d65fee2f7d41280": {
+  "estado": "procesada",
+  "motivo": "titular casi idéntico al de la fuente",
+  "t": "Everton y Coquimbo conocen el jueves su camino a la Libertadores",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "6d6c2a85271f819f": {
   "estado": "candidata",
   "motivo": "",
@@ -5290,6 +5740,12 @@
   "motivo": "",
   "t": "Asta-Buruaga ya se ve afuera de la Católica: “Nadie del club se me ha acercado, pero el fútbol es así”",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "6dfd49c44b154552": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "“Y se casó mi hija bella”: Kathy Salosny publicó emotiva foto con ser querido y generó varias reacciones",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "6e03b5c15eb47333": {
   "estado": "procesada",
@@ -5332,6 +5788,12 @@
   "motivo": "",
   "t": "“A veces las cosas no salen”: criticado jugador de Colo Colo deja el club tras caída ante la U",
   "ts": "2026-12-14T20:19:23+00:00"
+ },
+ "6ec0db9636b7c259": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Bradford expect 'world class' Man City opposition",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "6efd141c06713a60": {
   "estado": "descartada",
@@ -5453,6 +5915,12 @@
   "t": "0-2: Nerea Benito y Agote sellan el sudado triunfo del Athletic en Granada",
   "ts": "2026-12-13T15:04:39+00:00"
  },
+ "70fbe2e59b847c54": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Nueva debacle del ‘Hospi’, que vuelve a perder",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "7112d61fbdeb4451": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -5501,6 +5969,12 @@
   "t": "Sale de memoria: la formación de Colo Colo para buscar el título de la Copa Chile ante la U",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "71ec26c54bb36942": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ojo, Barça: el Bayern tiene un arma que da miedo",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "71f7ad8b130e9159": {
   "estado": "candidata",
   "motivo": "",
@@ -5518,6 +5992,12 @@
   "motivo": "",
   "t": "El caso del techo infinito",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "72c5f62eeba4f18f": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "“Lo seguiré haciendo toda la vida”: Marcelo Díaz responde a duras críticas de Manuel de Tezanos",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "72cc73a46c578c23": {
   "estado": "procesada",
@@ -5591,6 +6071,18 @@
   "t": "“Le pegué con el alma”: Marcelo Allende y la particular complicación en su decisivo penal en la Copa Intercontinental",
   "ts": "2026-12-12T23:41:00+00:00"
  },
+ "7443905580aea7a5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "La consigna de De la Fuente sobre Cristiano que está corriendo como la pólvora en Portugal: no dan crédito con ella",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "7466773bb98b28eb": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Raül Sanllehí: \"El 'se queda' de Piqué con Neymar no era un farol\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "746cb587d0bceace": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -5602,6 +6094,12 @@
   "motivo": "",
   "t": "Sergi Santos se ilusiona con volver al fútbol chileno: \"Espero que se pueda dar\"",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "74b90c5bb9ea154d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El cuatro por cuatro de Terzic con el Athletic",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "74c659e509963a95": {
   "estado": "candidata",
@@ -5621,11 +6119,23 @@
   "t": "Rangers lose £14.7m despite profit on player sales",
   "ts": "2026-12-14T14:56:53+00:00"
  },
+ "75326e43a578eeca": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Las docenas en el Athletic no pesan lo mismo",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "75465b6813aa79b4": {
   "estado": "procesada",
   "motivo": "borrador B6P2",
   "t": "Pellegrini rompe el silencio sobre La Roja, aclara su reunión con Nicolás Córdova en Sevilla y revela cuándo podrá decidir su futuro",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "756a7010ac26d88b": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Eli de Caso delata a ex esposo de Myriam Hernández y expone feo trato hacia la cantante: comunicadora lo escuchó todo",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "75784b8285e3752b": {
   "estado": "procesada",
@@ -5687,6 +6197,12 @@
   "t": "Arsenal lift the mood at the Emirates as Villa finally flex their muscles",
   "ts": "2026-12-13T22:18:09+00:00"
  },
+ "76b537a31bd09c62": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El onde ideal de la 14ª jornada de la Liga F Moeve",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "76c19aebc559fd02": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -5704,6 +6220,12 @@
   "motivo": "",
   "t": "'Barça Team': goleada azulgrana, liderato histórico y mensaje de Flick",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "76e38680d67fbc7a": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Oficial: Barça y Gatorade vuelven a unir fuerzas",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "76f8f9aa293f3c3b": {
   "estado": "candidata",
@@ -5795,6 +6317,18 @@
   "t": "Un cruce con figuras del circuito y aroma a Copa Davis: BALTC y Harrods se enfrentarán por un lugar en la final del Interclubes",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "787764ea923ff58f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El gol de Aitana desnuda las vergüenzas de la desigualdad",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "78807a3c6ea4d058": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "What will a Fleming and Root England team look like?",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "789ea68ce828435b": {
   "estado": "candidata",
   "motivo": "",
@@ -5854,6 +6388,12 @@
   "motivo": "",
   "t": "Premier League: 10 talking points from the weekend’s action",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "798d0aa31bb9abea": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"En el Europa hemos picado mucha piedra para llegar donde estamos\"",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "79a2846d6e25251a": {
   "estado": "procesada",
@@ -5945,6 +6485,18 @@
   "t": "Sin jugadores de la U y con varias ausencias: La Roja Sub 20 anuncia su nómina para enfrentar a Uruguay",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "7b3c79b5f7d0e0ad": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Peatón murió baleado desde un auto en movimiento en La Cisterna",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "7b48a47ec4ef3ca5": {
+  "estado": "procesada",
+  "motivo": "el LLM no lo redactó",
+  "t": "Pablo Machín, despedido en Japón",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "7b63c4cec0010185": {
   "estado": "candidata",
   "motivo": "",
@@ -5990,7 +6542,7 @@
  "7c3eda1839b6288c": {
   "estado": "candidata",
   "motivo": "",
-  "t": "Claudio Giráldez: \"Los últimos minutos dan para una novela\"",
+  "t": "Giráldez: \"Los últimos minutos dan para una novela\"",
   "ts": "2026-12-15T01:33:40+00:00"
  },
  "7c49bc11f0bb9330": {
@@ -6089,6 +6641,12 @@
   "t": "’Tano’ Ortiz criticó planificación del fútbol chileno: \"Es una locura no saber cuándo íbamos a jugar\"",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "7de46ef91d001770": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ex-Scotland defender Pressley resigns as Dundee boss",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "7e06eb51c1956a29": {
   "estado": "candidata",
   "motivo": "",
@@ -6118,6 +6676,18 @@
   "motivo": "",
   "t": "Laporta recuerda las llamadas por Haaland y Lautaro Martínez",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "7e60ac56f1a00898": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ya hay árbitro para el PSG-Mamelodi",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "7e6c375db555d695": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "La mezcla entre Piqué y Puyol",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "7e7937009cb4e033": {
   "estado": "candidata",
@@ -6185,11 +6755,23 @@
   "t": "Candidato a la Federación de Fútbol de Chile aborda la opción de Pellegrini para dirigir a La Roja y sentencia a Córdova: “Los números no lo",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "7f2e54935c2743e2": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Griezmann arropa al equipo en Majadahonda",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "7f50c33f1a9af4bc": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Inter de Milán - Torino, en directo | Serie A",
   "ts": "2026-12-13T13:25:08+00:00"
+ },
+ "7f5d45211be68a4e": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "La crisis del Celta se agudiza con los peores registros de la 'era Giráldez'",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "7f5f7245ab8a9fc5": {
   "estado": "candidata",
@@ -6347,6 +6929,12 @@
   "t": "Ferland Mendy vuelve a jugar después de más de siete meses",
   "ts": "2026-12-13T23:00:03+00:00"
  },
+ "82ef7a2a19374892": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Antonio Hidalgo dice que no piensa en el Real Madrid",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "82f2c39e292bcfce": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -6380,7 +6968,7 @@
  "83bef3e8b67804a5": {
   "estado": "candidata",
   "motivo": "",
-  "t": "De Zerbi: We gave Hull a 'big gift for Christmas'",
+  "t": "Carra says Spurs not ready to push on as De Zerbi laments Christmas 'gift'",
   "ts": "2026-12-15T01:33:40+00:00"
  },
  "83c595058960de00": {
@@ -6515,6 +7103,12 @@
   "t": "Venció dos veces al cáncer y se despide del fútbol con una Eurocopa y cinco títulos con el Inter: “He caído y me he levantado”",
   "ts": "2026-12-14T22:00:58+00:00"
  },
+ "8650d3726fdb85c2": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Cubarsí: por encima de todo, un gran futbolista",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "865e480081c44a71": {
   "estado": "descartada",
   "motivo": "otro deporte (ufc)",
@@ -6556,6 +7150,12 @@
   "motivo": "",
   "t": "Ya es oficial lo de Yildiz en la Juventus",
   "ts": "2026-12-14T14:56:53+00:00"
+ },
+ "877aad88a1a5dbe6": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Alerta en Getafe",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "87916af97cb6591d": {
   "estado": "candidata",
@@ -6604,6 +7204,12 @@
   "motivo": "no es de fútbol",
   "t": "Un año más que se va: Estos son los artistas que se presentarán en la Fiesta de Año Nuevo de la Torre Entel",
   "ts": "2026-12-14T20:19:23+00:00"
+ },
+ "8938c2c2279aa0d1": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "David Squires on … a football journeyman serving up a Christmas classic",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "893d8b17f5089ed4": {
   "estado": "candidata",
@@ -6658,6 +7264,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Desde Colo-Colo no dejaron pasar el video de Marcelo Díaz y le respondieron con todo",
   "ts": "2026-12-14T20:19:23+00:00"
+ },
+ "8aa66ae152851690": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "En medio de reparos, La Moneda promueve \"proyecto político común\" de la derecha para 2030",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "8afd6e5ad7268c77": {
   "estado": "procesada",
@@ -6809,6 +7421,12 @@
   "t": "Portada MD Gipuzkoa 13 de diciembre",
   "ts": "2026-12-13T15:04:39+00:00"
  },
+ "8dc9523cf2b877ec": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El once ideal de la jornada 15 de LaLiga EA Sports",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "8ddc723375e0e8b9": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -6875,6 +7493,12 @@
   "t": "San Luis es de Primera: ’Canarios’ logran el ascenso a la serie de honor de la mano del Chupete Suazo",
   "ts": "2026-12-14T12:41:29+00:00"
  },
+ "8f054860ff1a4072": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Yeray dice adiós a lo que queda de 2026",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "8f063568926c8aa4": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -6892,6 +7516,12 @@
   "motivo": "",
   "t": "El 1x1 del Barça en Málaga al descanso",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "8f4be1e274e32e11": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Las reacciones del Athletic llegan con ayuda",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "8f8b2a718ce22010": {
   "estado": "procesada",
@@ -6953,6 +7583,12 @@
   "t": "Adeyemi funciona",
   "ts": "2026-12-14T12:41:29+00:00"
  },
+ "908090541a66dc0f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ferrari must involve Hamilton in decision over Vasseur replacement",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "908b49d2ea9f9555": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -6995,6 +7631,12 @@
   "t": "Carabinero robaba dinero de las cuentas bancarias de detenidos en Concepción",
   "ts": "2026-12-14T16:37:53+00:00"
  },
+ "912dfa4c2c5664b6": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Damm asegura su participación en la Copa del Rey",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "916a6e8c8e33542d": {
   "estado": "candidata",
   "motivo": "",
@@ -7018,6 +7660,12 @@
   "motivo": "no es de fútbol",
   "t": "“Hay mujeres que se han muerto sin denunciar”: Fran García-Huidobro cuestionó los dichos de Douglas y le envió duro mensaje",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "919f900251e06dc1": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "“Si seguimos así, estamos jodidos”: la fuerte arenga de Cristiano Ronaldo en el calentamiento que expuso al Al Nassr ante Al Shabab",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "91a208856015b707": {
   "estado": "candidata",
@@ -7067,6 +7715,12 @@
   "t": "El 'efecto Cuti': los números hablan de una mejora defensiva pero aún insuficiente",
   "ts": "2026-12-14T22:00:58+00:00"
  },
+ "93503963bf2367c1": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Van Bronckhorst dimite",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "936b4b5202662f8a": {
   "estado": "procesada",
   "motivo": "borrador WZ4U",
@@ -7102,6 +7756,12 @@
   "motivo": "",
   "t": "No solo suena en O’Higgins: avisan que Cobreloa arremete por un descartado en Palestino",
   "ts": "2026-12-13T18:03:02+00:00"
+ },
+ "9422e9fb1d490955": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Livakovic, ante su segundo partido como culé",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "9445c4ab14a55fb7": {
   "estado": "procesada",
@@ -7186,6 +7846,18 @@
   "motivo": "",
   "t": "Dundee Utd 0-2 St Mirren",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "95cc325295b465bb": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Paul says Tommy Fury is running from a rematch",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "96643967bde4364e": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Errores no forzados",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "9671fe7157eeb76e": {
   "estado": "candidata",
@@ -7385,6 +8057,12 @@
   "t": "Rueda de prensa de Flick, en directo | Previa del Real Zaragoza - FC Barcelona de Copa del Rey",
   "ts": "2026-12-14T12:41:29+00:00"
  },
+ "9ca7a250171d7954": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Gerard Martín (24), defensa del Barça: \"Considero que allí aprendí muchas cosas de las cuales gran parte sigo llevando ahora como jugador y ",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "9cbe7f8c1ab657c7": {
   "estado": "candidata",
   "motivo": "",
@@ -7426,6 +8104,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Crystal Palace vs. Manchester United: horario y dónde ver en Chile a Darío Osorio por la Premier League",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "9d07f84f00057dde": {
+  "estado": "descartada",
+  "motivo": "otro deporte (nfl)",
+  "t": "JSN: The NFL's unstoppable superstar chasing history",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "9d34f1916683ff76": {
   "estado": "procesada",
@@ -7553,11 +8237,23 @@
   "t": "Cazorla, premio a la trayectoria... y a la ejemplaridad: “Soy un privilegiado”",
   "ts": "2026-12-14T22:00:58+00:00"
  },
+ "a005aedabc96d178": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Los 'onces' de la jornada en Primera, Segunda y Tercera Federación, Div. Honor juvenil y Lliga Elit",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "a0106076a814a27f": {
   "estado": "descartada",
   "motivo": "otro deporte (ufc)",
   "t": "“Quizás no era el momento, pero hay algo que tengo claro...”: el potente mensaje de “Tanke” Ewert tras debutar en la UFC",
   "ts": "2026-12-13T13:25:08+00:00"
+ },
+ "a0229e5dee84e526": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"Haría bien en callarse la boca sobre el motivo de su despido\"",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "a0287abb77679d82": {
   "estado": "descartada",
@@ -7582,6 +8278,12 @@
   "motivo": "revisión: La mención a Pep Guardiola como entrenador del Manchester City no figura en las fuentes.",
   "t": "3-3: Palmer y Rogers, del escándalo al festival de goles entre City y Chelsea",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "a054e506f0f2738d": {
+  "estado": "descartada",
+  "motivo": "título de en vivo/horario/transmisión",
+  "t": "Surge video clave tras fatal atropello de madre que revisaba falla en su auto: condenaría a exfuncionario de la Armada",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "a079872405d211dc": {
   "estado": "descartada",
@@ -7630,6 +8332,12 @@
   "motivo": "",
   "t": "Joshua avoids broken jaw during win over Fury",
   "ts": "2026-12-13T18:03:02+00:00"
+ },
+ "a1734bbd33d2c90c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Flick no reserva a nadie",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "a17db77cdea64673": {
   "estado": "descartada",
@@ -7721,6 +8429,12 @@
   "t": "Deportes Temuco anuncia una revolución para 2027",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "a2eacf960b5487ec": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Roban el cobre de las torres de luz en Tarragona",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "a2ff0544169c4cd1": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -7732,6 +8446,12 @@
   "motivo": "no es de fútbol",
   "t": "El Museo del Prado llegó a las calles de Valparaíso con reproducciones de sus obras más icónicas",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "a337b8b94087da09": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Cabreo generalizado de la afición de la Real por el documental sobre la Copa 'GUazen Reala!'",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "a350ca780480be11": {
   "estado": "candidata",
@@ -7901,6 +8621,12 @@
   "t": "Oposición impulsa un IFE para desempleados en medio del debate por reajuste del sector público",
   "ts": "2026-12-13T12:04:40+00:00"
  },
+ "a6c48382d32b5769": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Betis, contra el frío y la ilusión del Zamora",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "a6d30d90b60345f2": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -7943,6 +8669,24 @@
   "t": "Dónde y a qué hora ver Zamora vs. Betis de Manuel Pellegrini por la Copa del Rey",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "a739ceecb0029829": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El león volverá a rugir contra el Barça",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "a74752660bdb579d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Una figura de la selección argentina podría cambiar de club: los cuatro gigantes de Europa que buscarían ficharlo “libre”",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "a76236563e795cb5": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Kerolin recibe el alta para viajar a Múnich",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "a7626e2f43c32ae3": {
   "estado": "candidata",
   "motivo": "",
@@ -7954,6 +8698,12 @@
   "motivo": "hecho ya cubierto",
   "t": "¡San Luis es de Primera! Los Canarios derrotaron a Antofagasta y sellaron su regreso al fútbol grande",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "a790c796b87f19ab": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "“Yo no tenía idea de quién era”: Alexandra Litvinova revela detalles de su relación con Alexis Sánchez",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "a7b4b79a69f50092": {
   "estado": "candidata",
@@ -8008,6 +8758,12 @@
   "motivo": "no es de fútbol",
   "t": "“Le hiciste pasar un pésimo momento”: Fran García-Huidobro arremetió con todo contra Daniella Campos por actitud con periodista de Primer Pl",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "a853a24f8ecd4e77": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Maragall, formador de equipos",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "a870338c1f2513c7": {
   "estado": "candidata",
@@ -8339,6 +9095,12 @@
   "t": "La situación del Bayern resumida en el 3-1 que le mete el Hoffenheim: son 2 victorias... ¡en los últimos 7 partidos!",
   "ts": "2026-12-13T19:10:37+00:00"
  },
+ "ad38b5435abefa20": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "ad590645c206aa01": {
   "estado": "candidata",
   "motivo": "",
@@ -8464,6 +9226,12 @@
   "motivo": "",
   "t": "El Betis pierde en casa lo que gana fuera",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "aef70703921fea9c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Flick se lleva a todos los cracks y a tres del filial a Zaragoza",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "af1550605efcc776": {
   "estado": "candidata",
@@ -8591,6 +9359,12 @@
   "t": "Bochorno en el final: la cuestionada actitud de Asta-Buruaga y su escandalosa pelea con los hinchas",
   "ts": "2026-12-15T01:33:40+00:00"
  },
+ "b0e917bfb3f3c7c0": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Ibai, un 'bielsista' en Zaragoza: \"Le gusta más entrenar que jugar\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "b13d16a467ecad30": {
   "estado": "candidata",
   "motivo": "",
@@ -8632,6 +9406,12 @@
   "motivo": "hecho ya cubierto",
   "t": "\"Nos vamos con el corazón destrozado\": La primera salida de Colo Colo tras derrota en la final de la Copa Chile",
   "ts": "2026-12-15T01:33:40+00:00"
+ },
+ "b1ed0b1d1cff74ab": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "¿Sabías que estos grandes jugadores militaron en el Real Zaragoza y el Barcelona?",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "b1ed25741de651e6": {
   "estado": "descartada",
@@ -8836,6 +9616,12 @@
   "motivo": "hecho ya cubierto",
   "t": "Formación confirmada de Colo Colo vs Universidad de Chile, hoy: final de la Copa Chile, 13 de diciembre",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "b63ac22a04a3b86a": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Exganadora de reality se integra al panel de Gran Hermano: se suma Gala, Coni y Pincoya",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "b684a6ae5b043959": {
   "estado": "candidata",
@@ -9119,6 +9905,12 @@
   "t": "El Dortmund suma y sigue",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "bb74dab5388f4333": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Portada MD Gipuzkoa 15 de diciembre",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "bb9a83ad5eb58bdd": {
   "estado": "candidata",
   "motivo": "",
@@ -9136,6 +9928,12 @@
   "motivo": "",
   "t": "Diego Martínez también rechaza entrenar al Málaga",
   "ts": "2026-12-14T12:41:29+00:00"
+ },
+ "bbc218a5e218df69": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "71 partidos y ninguna copa: Garnero cierra su ciclo en la UC",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "bbc9d1b032d642bb": {
   "estado": "descartada",
@@ -9179,6 +9977,12 @@
   "t": "Cómplice perruno delató a delincuente que robó y quemó iglesia evangélica",
   "ts": "2026-12-14T16:37:53+00:00"
  },
+ "bc79dec3410f9e15": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Anuncio del Bayern a un día de recibir al Barça",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "bc7f652a8dddbbde": {
   "estado": "procesada",
   "motivo": "borrador BUNC",
@@ -9208,6 +10012,12 @@
   "motivo": "",
   "t": "El título de River Plate complica a la U de cara a la Copa Libertadores 2027",
   "ts": "2026-12-13T13:25:08+00:00"
+ },
+ "bcef952fb2a31520": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Histórico acuerdo sobre el descanso de los jugadores",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "bd1faeb59895d1fa": {
   "estado": "candidata",
@@ -9425,6 +10235,12 @@
   "t": "Dónde y a qué hora ver PSG vs. Mamelodi Sundowns de Marcelo Allende por la final de la Copa Intercontinental",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "c1e3ddd356b2db87": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "“Al principio no me llamó la atención”: el sincero análisis del técnico de Crystal Palace sobre Darío Osorio",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "c1edc1d9e28420a3": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -9569,6 +10385,12 @@
   "t": "José Alberto: \"Ha sido una parte para cada equipo\"",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "c541e250444ee833": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "La loca celebración de los jugadores del Hull con una máscara de un ex del Tottenham",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "c5502e7316dd45d4": {
   "estado": "descartada",
   "motivo": "título de en vivo/horario/transmisión",
@@ -9616,6 +10438,12 @@
   "motivo": "borrador PBUM",
   "t": "La Selección del futuro: Eloi, Morante, Espart, Espí, Tunkara, Tiago Polo...",
   "ts": "2026-12-14T00:36:19+00:00"
+ },
+ "c5cbf295af0c8a01": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "La sorprendente actuación de Rodrigo De Paul en su despedida de soltero: el histórico tema que cantó con una reconocida banda",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "c5cc84a66c3c89b9": {
   "estado": "candidata",
@@ -9713,6 +10541,12 @@
   "t": "Puado, pesadilla antes de Navidad",
   "ts": "2026-12-14T23:21:10+00:00"
  },
+ "c7c619ad98993d53": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Así se define Giulia Galli, Golden Girl italiana: su referente y sus metas en el Barça",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "c7ece8e30041aacd": {
   "estado": "candidata",
   "motivo": "",
@@ -9797,6 +10631,12 @@
   "t": "“Tiene que ponerse las pilas”: mamá de Faloon se las cantó claritas a Raimundo Cerda",
   "ts": "2026-12-14T18:18:23+00:00"
  },
+ "c987966bbd676a29": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Trott named new Bangladesh head coach",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "c99e51a0e503577c": {
   "estado": "candidata",
   "motivo": "",
@@ -9827,6 +10667,12 @@
   "t": "Kane is crowned BBC's Sports Personality of the Year",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "ca11c5237c4ad336": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Elche ha caído en sus dos últimas visitas al estadio del Alavés",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "ca549ccda940c9d2": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -9850,6 +10696,18 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "¿Quién transmite San Luis vs Antofagasta? Horario, canal y dónde ver EN VIVO por la Liguilla de Ascenso 2026",
   "ts": "2026-12-12T23:41:00+00:00"
+ },
+ "cabfeea2b737b0d0": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "La Real Sociedad recupera el pulso y el brillo de sus mejores piezas",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "cad6a476ef7ced69": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Sevilla, con pies de plomo y sin confianzas ante el Cartagena",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "caf157f1759cb68e": {
   "estado": "candidata",
@@ -10028,7 +10886,7 @@
  "ce098aaecaa8e5a0": {
   "estado": "candidata",
   "motivo": "",
-  "t": "Pendientes de la fatiga de los mundialistas Sub-17 para entrar la lista de Copa",
+  "t": "El probable once del Barça en Zaragoza",
   "ts": "2026-12-14T23:21:10+00:00"
  },
  "ce11292b86e5c2ad": {
@@ -10042,6 +10900,12 @@
   "motivo": "copia 8+ palabras seguidas de la fuente",
   "t": "Beccacece contó lo cerca que estuvo de llegar a La Roja: quería un ’Último Baile’ de Generación Dorada",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "ce8dd10bd8fa5dce": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Rafael Louzán explicará el 'caso Novanet' ante la Junta Directiva y la Asamblea",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "ce9449381c6e508a": {
   "estado": "descartada",
@@ -10103,6 +10967,18 @@
   "t": "Un penalti fallado condena a Mastantuono",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "cfa05b238171c791": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"El Real Madrid tiene derecho a recomprarlo\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "cfa2f11bc528c0ee": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Which Premier League players are close to yellow-card suspensions?",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "cfc44ad6745240c5": {
   "estado": "candidata",
   "motivo": "",
@@ -10127,6 +11003,12 @@
   "t": "Atlético de Madrid - Valencia CF: Así se vivió el partido, foto a foto",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "cff32f2aa12eb8e2": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Simeone mantiene las bajas en el último ensayo antes del Arosa",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "cffbcecacb5f6a80": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -10138,6 +11020,12 @@
   "motivo": "",
   "t": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
   "ts": "2026-12-13T18:03:02+00:00"
+ },
+ "d07e9ad2c3fab57d": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "De La Serena a Valparaíso: Wanderers sorprende y ficha a Felipe Gutiérrez como técnico para el 2027",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "d080c86ebb72c19c": {
   "estado": "candidata",
@@ -10156,6 +11044,12 @@
   "motivo": "",
   "t": "Rafael Olarra rompe el silencio sobre su quiebre con Lucila Vit tras cinco años de relación: “Cuando el tiempo pasa y te va dando la razón..",
   "ts": "2026-12-13T15:04:39+00:00"
+ },
+ "d0e0d81562e1aa5d": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "Álvaro Torres afronta con optimismo su recuperación",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "d0e856bc482f46ab": {
   "estado": "descartada",
@@ -10186,6 +11080,12 @@
   "motivo": "borrador YP2F",
   "t": "Mourinho: \"Es tiempo de dejar en paz a Vinicius; no tiene líos en el campo\"",
   "ts": "2026-12-13T23:05:22+00:00"
+ },
+ "d2178d090eedd71f": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Mujer acribilló a su pareja en Puente Alto",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "d21b363006827fcb": {
   "estado": "candidata",
@@ -10301,6 +11201,12 @@
   "t": "Cuando Maragall puso paz entre Laporta y Dani antes del ‘Delapeñazo’",
   "ts": "2026-12-13T23:00:03+00:00"
  },
+ "d46348636a8a1c32": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Barça recibe hoy al Jaén tras el KO en Palma",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "d4650a7c94feb3f1": {
   "estado": "candidata",
   "motivo": "",
@@ -10324,6 +11230,12 @@
   "motivo": "",
   "t": "El Estadio de Gran Canaria bate otro registro negativo de asistencia",
   "ts": "2026-12-13T13:25:08+00:00"
+ },
+ "d500d29dff4c5bf9": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Exparticipante de “VCTE? 2” revela que enfrenta nuevamente el cáncer: “Se sienten los síntomas”",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "d54c29bcfc706e12": {
   "estado": "descartada",
@@ -10409,6 +11321,12 @@
   "t": "Martínez-Almeida pide unidad en el Atlético y no da la temporada por perdida",
   "ts": "2026-12-14T18:18:23+00:00"
  },
+ "d64433f3739eb944": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Alejandro Quintero, el árbitro del Real Madrid- Osasuna, pita el Barça - Zaragoza",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "d64f15a117cf6327": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -10457,6 +11375,12 @@
   "t": "Actualización en el mercado de Colo Colo: el primer fichaje se acerca y la incógnita por Fernando de Paul",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "d6b9fec47622dabc": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "'Dundee need a different voice' - Pressley's shock resignation as head coach",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "d6d1a84af9a8ecb0": {
   "estado": "candidata",
   "motivo": "",
@@ -10480,6 +11404,12 @@
   "motivo": "",
   "t": "Los inicios del Barça en la Copa: 50 de 54 rondas superadas",
   "ts": "2026-12-14T16:37:53+00:00"
+ },
+ "d7a952ac7f6f9302": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Oblak se vuelve transparente",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "d7b06d1b95da40d0": {
   "estado": "candidata",
@@ -10607,6 +11537,12 @@
   "t": "Terminó contrato en Colo Colo y así se despide de Chile: “Nadie habló conmigo; siento que pude hacer algo más”",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "d982aca8a9490a99": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Horóscopo hoy, martes 15 de diciembre: revisa cómo estará el amor, dinero y salud para tu signo zodiacal",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "d98d257a71852f1e": {
   "estado": "descartada",
   "motivo": "otro deporte (f1)",
@@ -10685,6 +11621,12 @@
   "t": "Real Valladolid - Tenerife, en directo | LaLiga Hypermotion: Segunda división",
   "ts": "2026-12-13T22:02:12+00:00"
  },
+ "dae2f214e5f86a62": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Un 16-0 lejos del Coliseum: el Getafe, el peor visitante de LaLiga",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "dae889cd11777f45": {
   "estado": "candidata",
   "motivo": "",
@@ -10750,6 +11692,12 @@
   "motivo": "hecho ya cubierto",
   "t": "Este es el premio que aseguró la U por ganar la Copa Chile 2026 a Colo Colo en el Superclásico",
   "ts": "2026-12-14T00:48:14+00:00"
+ },
+ "dc34f2d06ce04f3a": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Zampedri y las posibles despedidas en la UC tras quedar fuera de Libertadores: “Estamos todos complicados”",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "dc6b4f906220fc6d": {
   "estado": "descartada",
@@ -10967,6 +11915,12 @@
   "t": "Woad and Fitzpatrick tie foursomes record for three-shot lead in mixed team event",
   "ts": "2026-12-12T23:41:00+00:00"
  },
+ "e164b9b4fe732271": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "“Cuando arrancamos esta etapa nadie nos daba dos pesos... Pasamos de pelear el descenso a estar en algo internacional”",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "e19e8d5e493acf79": {
   "estado": "candidata",
   "motivo": "",
@@ -10990,6 +11944,12 @@
   "motivo": "no es de fútbol",
   "t": "“Si juego yo hay probabilidades de ganar”: hinchas se aferran a Tabilo ante Francia",
   "ts": "2026-12-13T12:04:40+00:00"
+ },
+ "e21cea1403b1959d": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Watch highlights of Pressley's final game in charge of Dundee",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "e2381421c7be70db": {
   "estado": "candidata",
@@ -11086,6 +12046,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Crystal Palace - Manchester United, en directo: Premier League, hoy en vivo",
   "ts": "2026-12-13T19:10:37+00:00"
+ },
+ "e602f9a4f75fdfaa": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Criba en las sedes españolas… y Marruecos se ofrece para tener más",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "e60f4ce7240b372f": {
   "estado": "procesada",
@@ -11243,6 +12209,12 @@
   "t": "Suazo devuelve a San Luis a Primera sin ganar en casa en la liguilla",
   "ts": "2026-12-14T16:37:53+00:00"
  },
+ "e8bb5a04261d4a42": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Mourinho esquiva la sanción",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "e8da43843f6d7ccb": {
   "estado": "candidata",
   "motivo": "",
@@ -11303,6 +12275,12 @@
   "t": "Final en Rancagua: Gago promete atacar y Colo Colo repite su once",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "e97b714fc9ea09b9": {
+  "estado": "descartada",
+  "motivo": "fuera del nicho (futbol catala)",
+  "t": "El fútbol territorial, al día",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "e98efd09f57e7392": {
   "estado": "candidata",
   "motivo": "",
@@ -11332,6 +12310,18 @@
   "motivo": "",
   "t": "“La despedida más difícil de mi carrera; me duele mucho cerrar esta etapa porque mi deseo siempre fue continuar”",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "e9a794893530f012": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Al-Nassr se suma a la polémica: \"Un verdadero caballero\"",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
+ "e9e1eda83552a12d": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "e9f879c3c7a5b342": {
   "estado": "candidata",
@@ -11374,6 +12364,12 @@
   "motivo": "",
   "t": "Mbappé, reconocido en los Premios AS del Deporte 2026",
   "ts": "2026-12-14T22:00:58+00:00"
+ },
+ "eb63066a9a319bc9": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Remezón en Ferrari: renuncia el jefe del equipo en medio de las disputas entre Charles Leclerc y Lewis Hamilton",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "eb6bbdc27f83eb12": {
   "estado": "candidata",
@@ -11513,6 +12509,12 @@
   "t": "Alain Ribeiro y un gol con las coordenadas de su infancia",
   "ts": "2026-12-14T13:22:33+00:00"
  },
+ "eef9313fe9b019e6": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Gran Hermano ya tiene a su primer confirmado: conoce al ganador de La Casa de Cristal",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "ef100c77f856f89c": {
   "estado": "candidata",
   "motivo": "",
@@ -11590,6 +12592,12 @@
   "motivo": "no es de fútbol",
   "t": "Lucho Jara reaccionó a los dichos de Eli de Caso, quien aseguró que no quiere saber nada de él",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "f0465a147806d466": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "“Hay que tener dos dedos de frente”: histórico jugador de Coquimbo Unido y Cobreloa analizó la opción de la llegada Esteban González a La Ro",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "f0574a122da638d6": {
   "estado": "candidata",
@@ -11675,6 +12683,12 @@
   "t": "El 1x1 del Málaga ante el Barça",
   "ts": "2026-12-12T23:15:56+00:00"
  },
+ "f1a70a2be69c9900": {
+  "estado": "procesada",
+  "motivo": "hecho ya cubierto",
+  "t": "Toti Pasman redobló la apuesta y volvió a cruzar al conductor de El Chiringuito tras la derrota de España en la final del Mundial Sub 17",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "f1b1e579ce58dc21": {
   "estado": "candidata",
   "motivo": "",
@@ -11692,6 +12706,12 @@
   "motivo": "",
   "t": "“Yo no tenía idea de quién era Alexis Sánchez”: Litvinova rompe el silencio",
   "ts": "2026-12-15T01:33:40+00:00"
+ },
+ "f2075fb54f567467": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Tras arribo a Gran Hermano, Hugo Valencia se despidió entre lágrimas de Zona de Estrellas: explicó real motivo de su decisión",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "f222c589389531f4": {
   "estado": "candidata",
@@ -11788,6 +12808,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Lorient - Lille, en directo | Ligue 1",
   "ts": "2026-12-13T13:25:08+00:00"
+ },
+ "f4be1c4d15cfba12": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "\"¿Mi renovación? Lo que le importa a la gente es que el equipo gane\"",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "f4e4bf1e4dbe83a4": {
   "estado": "candidata",
@@ -12005,6 +13031,12 @@
   "t": "Werder Bremen - B. Leverkusen, en directo | Bundesliga",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "f91532d0a77c65d3": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Megaoperativo con 80 allanamientos dejó 14 detenidos y desarticuló banda vinculada a crimen de carabinero",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "f92a04b0d67e7447": {
   "estado": "candidata",
   "motivo": "",
@@ -12022,6 +13054,12 @@
   "motivo": "título de en vivo/horario/transmisión",
   "t": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
   "ts": "2026-12-12T23:15:56+00:00"
+ },
+ "f97678ba99142dc3": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Violento \"portonazo\" en Ñuñoa terminó con persecución y choque contra casa en Renca",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "f998d76b9e53d473": {
   "estado": "descartada",
@@ -12047,6 +13085,12 @@
   "t": "Van por su tesoro: Tierra Media vuelve a cobrar vida con el primer trailer de La Cacería de Gollum",
   "ts": "2026-12-14T20:19:23+00:00"
  },
+ "fa790413f404ff4c": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Los precedentes de Flick en primera ronda de Copa: pocas rotaciones y asegurar el triunfo",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "faa146f3b2a86081": {
   "estado": "descartada",
   "motivo": "no es de fútbol",
@@ -12064,6 +13108,12 @@
   "motivo": "",
   "t": "Espí es el cuarto máximo goleador del Real Madrid",
   "ts": "2026-12-14T14:56:53+00:00"
+ },
+ "faff932b173242dd": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Levante no gana en Getafe desde 2018",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "fb19c6596f3daee9": {
   "estado": "procesada",
@@ -12130,6 +13180,12 @@
   "motivo": "borrador XSNL",
   "t": "0-6: Set y partido del Aston Villa a Lampard con 'hat-trick' de Nico Jackson",
   "ts": "2026-12-13T19:10:37+00:00"
+ },
+ "fbd1d5586f96a38f": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "Puado encarna la ansiedad del Espanyol",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "fbf74053f215e218": {
   "estado": "candidata",
@@ -12203,6 +13259,12 @@
   "t": "3-3: Lautaro acude a su cita con el gol, pero Simeone amarga al Inter",
   "ts": "2026-12-13T18:03:02+00:00"
  },
+ "fd94f290afc79a48": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Se revela posible causa de muerte de Katia Schulten, joven doctora chilena fallecida durante sus vacaciones en Brasil",
+  "ts": "2026-12-15T12:29:55+00:00"
+ },
  "fd986b9d3f560c85": {
   "estado": "procesada",
   "motivo": "hecho ya cubierto",
@@ -12226,6 +13288,12 @@
   "motivo": "",
   "t": "Pasqual Maragall también fue un visionario culé",
   "ts": "2026-12-14T16:37:53+00:00"
+ },
+ "fe070dd8f1558744": {
+  "estado": "candidata",
+  "motivo": "",
+  "t": "El Real Madrid se encomienda al Barça",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "fe3aa3a215afd388": {
   "estado": "candidata",
@@ -12310,6 +13378,12 @@
   "motivo": "no es de fútbol",
   "t": "Pareja de “Volverías con tu ex? 2″pondrá fin a su relación: ella terminará llorando tras coqueta llamada de él con su ex",
   "ts": "2026-12-14T16:37:53+00:00"
+ },
+ "ff8dd2436d7813d1": {
+  "estado": "descartada",
+  "motivo": "no es de fútbol",
+  "t": "Los futbolistas de River Plate que deben volver luego de sus préstamos en otros clubes",
+  "ts": "2026-12-15T12:29:55+00:00"
  },
  "ff96ef0c0348f99f": {
   "estado": "candidata",
