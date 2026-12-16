@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#estebanpavez",
-  "#fernandoortiz",
-  "#superclasico",
-  "#mosa",
-  "#marcelomorales",
-  "#javiercorrea",
-  "#primerafederacion",
   "#realmurcia",
   "#futbolespanol",
   "#primeracatalana",
@@ -50,15 +43,22 @@
   "#laroja",
   "#campeonatochileno",
   "#cies",
-  "#primeradivision"
+  "#primeradivision",
+  "#colocolo",
+  "#udechile",
+  "#copachile",
+  "#caszely",
+  "#malagacf",
+  "#pacolopez",
+  "#laliga"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
   "2026-12-14": 41,
   "2026-12-15": 43,
-  "2026-12-16": 32
+  "2026-12-16": 38
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-16T14"
+ "ultimo_turno": "2026-12-16T16"
 }
