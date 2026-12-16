@@ -1,9 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#mundialsub15",
-  "#seleccionespanola",
-  "#alianzalima",
   "#estebanpavez",
   "#fernandoortiz",
   "#superclasico",
@@ -50,15 +47,18 @@
   "#conmebol",
   "#fifa",
   "#mundial2030",
-  "#laroja"
+  "#laroja",
+  "#campeonatochileno",
+  "#cies",
+  "#primeradivision"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
   "2026-12-14": 41,
   "2026-12-15": 43,
-  "2026-12-16": 29
+  "2026-12-16": 32
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-16T12"
+ "ultimo_turno": "2026-12-16T14"
 }

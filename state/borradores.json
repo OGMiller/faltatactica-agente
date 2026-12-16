@@ -851,6 +851,42 @@
    "https://www.adnradio.cl/2026/12/13/tomas-alarcon-llevaba-7-minutos-en-cancha-y-protagonizo-esta-insolita-expulsion-ante-la-u-indignacion-en-colo-colo/"
   ]
  },
+ "CJW9": {
+  "avisos": [],
+  "bajada": "El fútbol de Primera División se ubicó entre las ligas con mayor fluidez de juego a nivel internacional.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [],
+   "jugadores": []
+  },
+  "dato": "",
+  "destacar": [
+   "Top 10"
+  ],
+  "enviado": "2026-12-16T17:34:27+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#CampeonatoChileno",
+   "#CIES",
+   "#PrimeraDivision"
+  ],
+  "medios": [
+   "ADN Radio",
+   "Cooperativa"
+  ],
+  "paleta": "zine",
+  "texto": "⚡ El fútbol chileno recibió un destacado reconocimiento internacional. Según una investigación elaborada por el Observatorio de Fútbol CIES, la Primera División nacional logró meterse dentro de las diez competiciones con mayor fluidez en todo el planeta.\n\nEl estudio analizó 53 torneos de máxima categoría durante las temporadas 2026 o 2026-27, con corte al 14 de diciembre de 2026. Para estructurar la tabla, la entidad consideró tres aspectos: el tiempo efectivo de los compromisos, la velocidad en las reanudaciones y registrar un menor promedio de faltas.\n\nCon un registro de 75,0 unidades, el campeonato local ocupó el noveno casillero mundial, pisándole los talones a la Bundesliga alemana (76,2) y superando a la J1 League japonesa (74,6). Además, fue el único certamen de todo el continente americano que se metió en la selecta lista encabezada por la Eredivisie.",
+  "titular": "El torneo chileno destaca en el Top 10 de ranking mundial",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFhPUVBudjhkU0dXREJXN1pBbFFCZXVPT2JWVE85bUt6bE9xMF9UMDhCY1ZBQm1PSzFfVUVJWnJqc185Q2g5VG9XdUp6RXctb3ZMcDZkY2gyaVVGRUE0b3NpZ2E4dDVNYzFHNjZ4cUtWWHB0LXkzb2FCUDdHZFNmV0ljdEx6MjJmUjBHWVR6Wk9yd091MnRFenYyMjhSWG1vc0xQV21BbER5czd6d21ZMG84QzN2LWFQekVNdnlIZEV0SHZB0gHYAUFVX3lxTE1CQm1IRE1wamRhMjdlbzNKRWN0RTVzMmUwcWljYmdVSFJvbUl6OXp3ekxXMXA0YV9rSFM4YjZGaThGbVRZZGRmMlQ4clIySHhXa0hNNnBicFdyU0phYUdDMmtlN2hNaTVKdGhhcW5KMGpFdm84R29QMnpGc2p1a2lQcjN1YnV3QWNRNkF0MmhvX1V1MktJQ1NsRzJxQ3YzVEJUbG95eERhNnEtNFB2OU9MU0FGenZiUUxOaW1Uc1V5eDRndTdscWxtWkt3LVlYSVlnWXJRZlFDcg?oc=5",
+   "https://www.adnradio.cl/2026/12/16/la-liga-chilena-sorprende-al-mundo-aparece-en-el-top-10-de-destacado-ranking-internacional/",
+   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdkhZdzRTWjlrWDF0eHF2Q3cyTS1odnBtYVk4NW5MN293a09jWlZvVlQ4TmhNbUtxdzEyTVJRTTRQb0JZaVlWOU5JV21iWHVjYk1qNUFDczBXUEpSeWZzUFROdnNDRnU5T3J5aXdHQzVmbkh2QjhGb3ZxQmhhNThMeVYxZkRYVGMtM1JuQ1BBNlV3R1FaRzMwYmVTN2VfVk4yRXVFdktCNTh4R3FraDl6Q0ZqUGd4R1ExOGhBTGVJalNfQjhyTGdULWUyS3hBS0hxNTNDRDEydkdaem92Z3M3V0o5MEJ2ZVRxVHdlT1g2eTBxa1d60gGMAUFVX3lxTFAtX3VLVFVOaTNXUGYwd0FhYndQeW0wQ2VCWFRFUzRtRFNRNVctZndBN0Faa1FYV1owWnZCZXl6eUpVSzJYMmk2YVVWZDJ2NVFMTWZtSlN1Rm5CeXhmTDZVMGFNYWcwREt2NmFlbUV4aUNIQVRoaE93dDdZNHluQmxaNFlmd21majBmWTQ4?oc=5"
+  ]
+ },
  "CML2": {
   "avisos": [
    "una sola fuente: atribuido como rumor",
@@ -909,7 +945,7 @@
   ],
   "enviado": "2026-12-16T14:00:15+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Conmebol",
