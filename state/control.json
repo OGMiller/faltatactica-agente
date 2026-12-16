@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#futbolchileno",
-  "#copachile",
-  "#copachile2026",
-  "#atleticodemadrid",
-  "#valenciacf",
-  "#ohiggins",
-  "#capodeprovincia",
   "#mourinho",
   "#vinicius",
   "#udechile",
@@ -50,14 +43,22 @@
   "#fichajes",
   "#larojasub20",
   "#uruguay",
-  "#amistoso"
+  "#amistoso",
+  "#uefa",
+  "#fifpro",
+  "#descanso",
+  "#futboleuropeo",
+  "#universidaddechile",
+  "#estadiou",
+  "#lampa"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
   "2026-12-14": 41,
-  "2026-12-15": 43
+  "2026-12-15": 43,
+  "2026-12-16": 5
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-15T18"
+ "ultimo_turno": "2026-12-15T20"
 }
