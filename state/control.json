@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#mourinho",
-  "#vinicius",
-  "#udechile",
-  "#tomasalarcon",
-  "#cruzados",
-  "#everton",
-  "#chile4",
   "#coquimbounido",
   "#futsalchileno",
   "#futsal",
@@ -50,15 +43,22 @@
   "#futboleuropeo",
   "#universidaddechile",
   "#estadiou",
-  "#lampa"
+  "#lampa",
+  "#anfp",
+  "#deporteslimache",
+  "#cobresal",
+  "#tribunaldedisciplina",
+  "#realbetis",
+  "#manuelpellegrini",
+  "#zamoracf"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
   "2026-12-14": 41,
   "2026-12-15": 43,
-  "2026-12-16": 5
+  "2026-12-16": 9
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-15T20"
+ "ultimo_turno": "2026-12-15T22"
 }
