@@ -996,7 +996,7 @@
   ],
   "enviado": "2026-12-16T19:43:17+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Francisco López Fernández (cropped).jpg",
    "autor": "Francesc Fort",
@@ -1933,7 +1933,7 @@
   ],
   "enviado": "2026-12-16T19:42:43+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Estatua de Carlos Caszely, Estadio Monumental 20231203.jpg",
    "autor": "Carlos Figueroa Rojas",
