@@ -1,7 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#coquimbounido",
   "#futsalchileno",
   "#futsal",
   "#estadioelteniente",
@@ -50,15 +49,16 @@
   "#tribunaldedisciplina",
   "#realbetis",
   "#manuelpellegrini",
-  "#zamoracf"
+  "#zamoracf",
+  "#futbolchileno"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
   "2026-12-13": 30,
   "2026-12-14": 41,
   "2026-12-15": 43,
-  "2026-12-16": 9
+  "2026-12-16": 17
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-15T22"
+ "ultimo_turno": "2026-12-16T08"
 }

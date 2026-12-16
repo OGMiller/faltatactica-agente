@@ -53,7 +53,7 @@
   ],
   "enviado": "2026-12-16T00:15:40+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#UEFA",
@@ -362,7 +362,7 @@
   ],
   "enviado": "2026-12-16T02:01:41+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Hertha BSC vs. West Ham United 20190731 (117).jpg",
    "autor": "-- Steindy ( talk ) 15:57, 29 August 2019 (UTC)",
@@ -1487,7 +1487,7 @@
   ],
   "enviado": "2026-12-16T00:16:02+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#UniversidadDeChile",
@@ -1804,7 +1804,7 @@
   ],
   "enviado": "2026-12-16T02:01:04+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#ANFP",
@@ -2037,6 +2037,54 @@
   "titular": "Estados Unidos goleó a Jamaica con doblete de Cavan Sullivan",
   "urls": [
    "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall"
+  ]
+ },
+ "YFMQ": {
+  "avisos": [],
+  "bajada": "La ANFP presentó una causa contra Deportes Limache y Cobresal ante el Tribunal de Disciplina por supuestos dobles contratos, pidiendo la desafiliación del primero.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Deportes Limache",
+    "Cobresal"
+   ],
+   "jugadores": [
+    "César Pinares",
+    "Joaquín Montecinos"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "demanda"
+  ],
+  "enviado": "2026-12-16T11:49:53+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Colo Colo - Huachipato, 2018-03-03 - César Pinares - 03.jpg",
+   "autor": "Carlos Figueroa",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "César Pinares",
+   "qid": "Q5202613"
+  },
+  "hashtags": [
+   "#FutbolChileno"
+  ],
+  "medios": [
+   "AS Chile",
+   "ADN Radio",
+   "El Dínamo"
+  ],
+  "paleta": "zine",
+  "texto": "⚡ La Asociación Nacional de Fútbol Profesional (ANFP) elevó una denuncia ante el Tribunal de Disciplina contra los \"tomateros\" de Deportes Limache y contra Cobresal, acusándolos de mantener dobles contratos con varios futbolistas. La medida busca la mayor sanción posible para Limache, incluida la desafiliación del club.\n\nEn el caso de Limache, la ANFP señaló que jugadores como César Pinares, Joaquín Montecinos y Jean Meneses fueron llamados a la Unidad de Control Financiero para esclarecer la situación contractual. La entidad considera que la práctica vulnera la normativa de la liga y afecta la transparencia del mercado.\n\n🔁 Cobresal también fue incluido en la causa, aunque la ANFP solo solicitó multas económicas. Además, la Federación Internacional de Fútbol (FIFA) ha recibido una carta que confirma irregularidades en las transacciones de los futbolistas Agustín Nadruz y Franco García, lo que refuerza la investigación.\n\nSe espera que el Tribunal de Disciplina emita su fallo en los próximos días, lo que podría implicar sanciones económicas para Cobresal y, de confirmarse la gravedad, la exclusión de Deportes Limache de la Primera División.",
+  "titular": "ANFP demanda a Deportes Limache y Cobresal por dobles contratos",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQnplelpUNzNzUDBKMnI2QXIwOGdZTldFWEtncENmMVZCOVFmcEhCVTJxUEppLUdYSUdzTjNVVW04LWl1UEVXZ2YyXy1BTmJhVFBWY29hQjJHU2ZfZGVPLTlsckJXNUJfbUcyM213aE02dUxxYVduaVlLdUtvVTJ4YnVUQ1TSAZgBQVVfeXFMT3VRWDlnV2NmTW1IOXpIUk0xMklhbWE0a3lhMG9ldlc1SkxyN21LVDUwcHhpakZRaXhWeVpoQ2FBczRzWDVKWWEyUGZ3dTRRT01iWWtobGJIZm9DeE1QS1ExSFpLSVFyRWR1TE5rbmt5T3BpTThGRWk0WXFSMUFwQ3lvV0ZKb1NYZFJKdTZXWnIwNmlWNTZGZFg?oc=5",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcGszNFAzS1ZZeERFVlBBZWtSR0MwTTlsOEs2bEhuYy1FYi1SbDNIQ05iR3VnV2V4RWdZendaRDc5cnlvTlJBUDJhY3pFTVNVdjJHekt2eUNSOU40d1VwT25oQy1WbnI0d1cwOHRHakJHTWZHZHl1dzBZbXJUaDhjcTVIcnNURnFCajNkYzdZN0FvT0Q3VmhIcklVZFpKSUJ3MmpCRXdzTU40eXVUOUxBMFlLelVjMzlVT29pSzdrZTVKQkh0UE44ZHZSTkI0YTNSUkI40gHnAUFVX3lxTE9mQ3lqblh2VEZ4SkJXMmM3MHZyUVNVdC04S29kcUxjdGFRZTE0YjlCbHJjeUtMNEF3OERRNDVUX0JNZ1QtUzRHTlU4c2dBY05zN2FsYkpic3RYcGRIOHktVUdSYzJrTlRlYnloSGpwM0E4cF9UUnIyUmxtRFYxTVFId0gwZXBRenNUQVVlLVY2X1gyWURxOFRiRWhrYng3Vk9ZRllJbUZyWGlkVW5oQmQ5WlRmMHZyZ2diNWVxRXNwNzhrbkxmekNkeXY0TlFtMzVvR1JpeTNlV3Vod2JzYVIxMnE3azJaZw?oc=5",
+   "https://www.adnradio.cl/2026/12/15/nuevo-escritoriazo-sacude-el-futbol-chileno-anfp-denuncia-a-deportes-limache-y-exige-su-desafiliacion/",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbjJSWWFzTXBHZGJmQzVHeEotU2N0bXVzNXRVdHNlUWI3alBqTlV0cEMxU1BnMUROSlE4REhRZ3NWREZyRXA4OEo5ZFhwME8yUkM4X1R4LU41UUtaMmx1U0VHeGVzV1VFZG5kSWh4Q1lTUTgtT2U1X3E3aG9xUldGdQ?oc=5"
   ]
  },
  "YNEF": {
