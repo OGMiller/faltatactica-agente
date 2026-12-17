@@ -1,14 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#copadelrey",
-  "#arosasc",
-  "#juliánalvarez",
-  "#claudioaquino",
-  "#fichajes",
-  "#larojasub20",
-  "#uruguay",
-  "#amistoso",
   "#uefa",
   "#fifpro",
   "#descanso",
@@ -50,7 +42,15 @@
   "#copadeportugal",
   "#maritimo",
   "#franvieites",
-  "#adrianbutzke"
+  "#adrianbutzke",
+  "#vozinha",
+  "#mercado",
+  "#tottenham",
+  "#udogie",
+  "#premierleague",
+  "#coquimbounido",
+  "#caputto",
+  "#ligachile"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -58,8 +58,8 @@
   "2026-12-14": 41,
   "2026-12-15": 43,
   "2026-12-16": 38,
-  "2026-12-17": 33
+  "2026-12-17": 45
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-17T14"
+ "ultimo_turno": "2026-12-17T16"
 }

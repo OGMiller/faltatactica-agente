@@ -57,7 +57,7 @@
   ],
   "enviado": "2026-12-17T17:36:13+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#SenadoChile",
@@ -241,6 +241,57 @@
   "urls": [
    "https://www.mundodeportivo.com/futbol/atletico-madrid/20261214/1004262848/atletico-julian-mira-copa-revulsivo.html",
    "https://as.com/futbol/la-copa-como-revulsivo-para-el-atletico-f202612-n/"
+  ]
+ },
+ "7VBA": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "rumor"
+  ],
+  "bajada": "El Cacique anunció que tres jugadores abandonarán el plantel y que Vozinha seguirá bajo contrato para 2027",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo Colo"
+   ],
+   "jugadores": [
+    "Vozinha"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "tres salidas"
+  ],
+  "enviado": "2026-12-17T19:47:03+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Vozinha Fifa World Cup 2026 Saudia Arabia vs Cabo Verde (cropped).jpg",
+   "autor": "Petsbikes",
+   "licencia": "CC BY 4.0",
+   "persona": "Vozinha",
+   "qid": "Q3018091"
+  },
+  "hashtags": [
+   "#Vozinha",
+   "#Mercado"
+  ],
+  "medios": [
+   "Chilevisión",
+   "En Cancha",
+   "AS Chile",
+   "El Dínamo"
+  ],
+  "paleta": "radar",
+  "texto": "Según los medios, el club chileno Colo‑Colo dio a conocer que tres futbolistas dejarán la institución de cara a la temporada 2027. ⚡ La información se difundió en varios portales, entre ellos Chilevisión y AS Chile, que señalaron que el Cacique ya confirmó esas salidas, aunque no se detallaron los nombres de los jugadores.\n\nEn la misma rueda de prensa, el club comunicó la renovación del contrato del lateral izquierdo Vozinha, extendiéndolo hasta la Copa Libertadores 2027. 🔁 La continuidad de Vozinha se considera clave para mantener la solidez defensiva del equipo en la próxima campaña continental.\n\nLos dirigentes del Cacique indicaron que estas decisiones forman parte de una reestructuración del plantel, buscando equilibrar la plantilla y preparar los desafíos tanto en la liga local como en la Libertadores. 🗣️ Se espera que en los próximos días se definan los destinos de los tres jugadores que se van, mientras el cuerpo técnico trabaja en la planificación del nuevo plantel.",
+  "titular": "Colo‑Colo confirma tres salidas y renueva a Vozinha",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY3JrXzdHUmF2UjNPOEZRc2J5MXZxMXhGVF9pS3QzMDBTRjFxRVE5elpWQ095YjUxNG92OEROV2NPWERnRE10c2RTd0lDemlrLXNZNU4tRDlXeGxqZUdBNEQ5bVo0NnBzSGxoeGxIVFNGUEZEVllFNWxIMzNTM0hyMEM0Ni1uaDMyOWxWWUhlc2dIOTZia0xNOHhZQmRTbXZUMXJaRkJ2LWktUG9fRExpd1JNcVR4aVowVndDck9n?oc=5",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2dfZ0dMVThoc0hub3NNcjZtUnRud2w3UFVweU1UY3RScjFVcEplWEUyb3FtYWI4UDg3eHVHc1BHWXlINkRBRkxLN2ZBaW1hUWJORUhaOFRlRlo1OTBEWTlhVDd1c21tdk5hSGlQczMtZUFOOWRsckpRY0g1TUxhVUVZZnhwU2gxVnJBRkhzTENWMFhTOHkyWnpwX2N5SlNRTTAteHJiM015R3RMRDdRVk9FM2tGZjFaUVpLczlWelVtZVN4UHJ1RVFR?oc=5",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmZQUnlfeUVId1ZjeXplcnFCMXZSWDRYZkZKclAwMFZlRVVUaTNsZ3ZkV1g0OUZiWk1xaE50MkhtdEFEXzc3dkJTcUlhazhJSFU4cENJMzB0REticzhTaHpZZ3BBX255eTNseU45Y0dpSjRZenU1Z1hlNEhXajFjOWZ2TdIBlwFBVV95cUxPOWNadFMxRTJ3Rjg2c2pGTkFteU1uMzl1eFZGNkg5bGNWRDRxWTkwQVBTR3VEeWFMUmpyN25COXpnNmFHajBaZ3FlUTRZT0I1SmttVzlCWnBLNnQ2NnBaa3lXNnVIZWFjR0RIUWxpSEpQWGtQZmxqbXRYSHBmNHRqMDVWSmlndzRJUURlWjI0OC1FR1lOdzgw?oc=5",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNazZZV285dXF6VFBwRFMwSEIxX1NUNTdsVTFVa1dhbFU2M08yb2wxWF96U3pxM3Jvc1lEMG81MHhqNnI5Q3cwdlpaMTZpVHdxSEdZdUtIVkdpOUo0VU01UWluY2xabWkyQ0pmWkdibU90eFlvemZxeHh2STVnVjlzNmpBUnEwRlM4TnRQWExzcWVZY2RWYjRBZXlYcHpOU1VSNDlnNVd1blZ4NjhqZ0YxMGdUdW1SNlViZmlQMmpFQkZTRDRfMHB0WEt0MmotVFVN?oc=5"
   ]
  },
  "85RY": {
@@ -650,7 +701,7 @@
   ],
   "enviado": "2026-12-17T17:36:42+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Partido Galicia - Panamá en Balaídos 166.jpg",
    "autor": "Estevoaei",
@@ -1805,6 +1856,53 @@
    "https://www.latercera.com/el-deportivo/noticia/aqui-existe-una-tremenda-oportunidad-alcalde-de-lampa-se-reune-con-el-presidente-de-azul-azul-por-el-estadio-de-la-u/"
   ]
  },
+ "Q7SQ": {
+  "avisos": [],
+  "bajada": "El exportero firmó por la temporada 2027 y contará con el exseleccionado como nuevo ayudante técnico",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Coquimbo Unido"
+   ],
+   "jugadores": [
+    "Hernán Caputto",
+    "Nelson Garrido"
+   ]
+  },
+  "dato": "📉 Coquimbo está a 21 puntos del líder, Colo Colo.",
+  "destacar": [
+   "Caputto renueva"
+  ],
+  "enviado": "2026-12-17T19:48:31+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Universidad de Chile v Unión La Calera 20200227 15.jpg",
+   "autor": "Carlos Figueroa",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Hernán Caputto",
+   "qid": "Q5742401"
+  },
+  "hashtags": [
+   "#CoquimboUnido",
+   "#Caputto",
+   "#LigaChile"
+  ],
+  "medios": [
+   "En Cancha",
+   "ADN Radio"
+  ],
+  "paleta": "zine",
+  "texto": "Según los reportes de En Cancha y ADN Radio, el entrenador Hernán Caputto extendió su vínculo con Coquimbo Unido para toda la temporada 2027. ⚡ La renovación se produce después de que el club lograra la Supercopa y la Copa de la Liga en 2026, además de clasificar a los octavos de final de la Copa Libertadores.\n\nEl anuncio también confirmó que David Reyes, el anterior ayudante técnico, dejó el plantel para dirigir a Unión San Felipe. 🗣️ En su lugar, el exseleccionado chileno Nelson Garrido, quien formó parte del staff de las selecciones juveniles, asumirá la posición de ayudante de Caputto.\n\nEsta reestructuración del cuerpo técnico busca consolidar los avances del equipo y mantener la competitividad en la Primera División y en la Libertadores. 🔁 Con la continuidad de Caputto y la incorporación de Garrido, el club apunta a reforzar su estilo de juego y a pelear por títulos nacionales e internacionales.\n\nLos aficionados esperan que la combinación de experiencia y juventud en la dirección técnica impulse al equipo a nuevos logros en la próxima campaña.",
+  "titular": "Caputto renueva con Coquimbo Unido y nombra a Nelson Garrido",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlAtOEtibVhubl9jZjN0R3dJOFk5Y2tMWEx4WG9IM3ZvVzdFMnl2a3VNWVJ5dlhlaTF3a2VxMW5Yd0VIOUw5Um1OUjAweVZObjdRTllKdkxPRmFYTWZhdFpZN3phMVlyNThwRUJMajZBNDBhYVFrUURFNEZFeTYyUGFvVktwYWpEZUxHOGhHbl9lUl9tcHF1a0dWWTg3UzNiMTBEZEZkNWZVZWpBd0xSNF9pdW95WEhmcGlLOHZwVk01aEszUms1ZEszVEtiNkxsc1hv?oc=5",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2hPNVNTYWJQQWtFZkt2eUNWckNXaGZhc1pSYVFlOHJVYi1FejRFbnBWaXBLQzdrbzhmMzd1R3o3a2ZBSThLNzhQcXVnaEw2aXZ5RDRlQTN4N1ZrVHJfYkd1QUd3OFpKektSd0I4NFpjdFc1akFxeVR6dTBhNTBndG42QjhuYmR3aWRYUTEzeWQ3TG5OaDBTb3ZsaHZOWVJScDdvejFZTk1KSjBvbGRUNTUtOW3SAcgBQVVfeXFMUHpOM2ZDa1huN2tqd1V3UmtjT1gwWjJxS2tORGdRRWQwdHBsYTFjZFZZSG9MNmgwVUVFaDg2emJIaEFQV2J2UlZKOTFhNHVvVlRlTmlJeUExRkNQYUVEMjhSRXdnZFF2elJMR2hyYi1wa0lFX09zUUdQb3R2Q0ROUEpuVzJadUJKN3Y5ZU5lWUk4c3EzdWxqbjBDd2h3bktudnhjMlF5LWZuTm5vd2JtLVNaeW9RSE9BeHBoMmtWOWNyMThTY2RjWFU?oc=5",
+   "https://www.adnradio.cl/2026/12/17/caputto-renueva-contrato-en-coquimbo-unido-este-sera-su-nuevo-ayudante-tecnico/"
+  ]
+ },
  "QYMX": {
   "avisos": [],
   "bajada": "Los Reds empataron sin goles como locales y sumaron su tercer partido consecutivo sin festejar triunfos.",
@@ -1868,6 +1966,51 @@
    "https://www.latercera.com/el-deportivo/noticia/no-se-le-dio-a-vicente-pizarro-river-vence-a-rosario-central-en-penales-y-es-el-campeon-del-clausura-argentino/",
    "https://www.adnradio.cl/2026/12/12/vicente-pizarro-y-rosario-central-pierden-agonicamente-el-titulo-del-futbol-argentino-ante-river-plate/",
    "https://www.latercera.com/el-deportivo/noticia/en-vivo-rosario-central-de-vicente-pizarro-se-enfrenta-a-river-plate-en-la-final-del-futbol-argentino/"
+  ]
+ },
+ "S4V4": {
+  "avisos": [],
+  "bajada": "La Policía Metropolitana de Londres imputó a un agente y a otro individuo por extorsión y porte de arma de imitación contra el defensa del Tottenham",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Tottenham Hotspur"
+   ],
+   "jugadores": [
+    "Destiny Udogie"
+   ]
+  },
+  "dato": "📉 Tottenham está a 14 puntos del líder, Arsenal.",
+  "destacar": [
+   "dos hombres"
+  ],
+  "enviado": "2026-12-17T19:47:47+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Norway Italy - June 2025 A 37 (cropped).jpg",
+   "autor": "MichaelEmilio",
+   "licencia": "CC BY 4.0",
+   "persona": "Destiny Udogie",
+   "qid": "Q73825355"
+  },
+  "hashtags": [
+   "#Tottenham",
+   "#Udogie",
+   "#PremierLeague"
+  ],
+  "medios": [
+   "BBC Sport",
+   "Sky Sports"
+  ],
+  "paleta": "acida",
+  "texto": "Según la información de BBC Sport y Sky Sports, la Policía Metropolitana de Londres presentó cargos contra dos hombres por presunto chantaje y posesión de un arma de imitación dirigida al defensa del Tottenham, Destiny Udogie. ⚡ El incidente se denunció el 6 de septiembre de 2025 en Cockfosters Parade, Barnet, al norte de Londres.\n\nLos acusados son el agente de fútbol Tobi Alabi, de 33 años, y Phillip D'Souza, de 42 años. Ambos fueron imputados por delitos de extorsión y por portar un arma de imitación con intención de generar temor. ⏱️ La Fiscalía del Crown autorizó los cargos el 7 de diciembre, y ambos comparecerán ante el juzgado de magistrados de Willesden el 12 de enero.\n\n🗣️ La Policía Metropolitana declaró: \"Two men have been charged with blackmail and firearm offences as part of an ongoing investigation.\" Tottenham confirmó que está brindando apoyo a Udogie y a su familia mientras avanza la investigación.\n\nEl caso subraya la gravedad de los delitos de extorsión en el entorno del fútbol y la necesidad de proteger a los jugadores de presiones externas. Las autoridades continúan investigando para determinar si existen más implicados.",
+  "titular": "Dos hombres acusados tras amenaza con pistola a Destiny Udogie",
+  "urls": [
+   "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+   "https://www.skysports.com/football/news/12040/13625004/destiny-udogie-two-men-charged-after-tottenham-and-italy-star-threatened-with-gun-by-football-agent"
   ]
  },
  "SUH5": {
