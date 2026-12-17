@@ -266,7 +266,7 @@
   ],
   "enviado": "2026-12-17T19:47:03+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Vozinha Fifa World Cup 2026 Saudia Arabia vs Cabo Verde (cropped).jpg",
    "autor": "Petsbikes",
@@ -1877,7 +1877,7 @@
   ],
   "enviado": "2026-12-17T19:48:31+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Universidad de Chile v Unión La Calera 20200227 15.jpg",
    "autor": "Carlos Figueroa",
@@ -1988,7 +1988,7 @@
   ],
   "enviado": "2026-12-17T19:47:47+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Norway Italy - June 2025 A 37 (cropped).jpg",
    "autor": "MichaelEmilio",
