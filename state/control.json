@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#julianhall",
-  "#stevecherundolo",
-  "#marcelodiaz",
-  "#premierleague",
-  "#lordpannick",
-  "#apelacion",
-  "#atleticomadrid",
   "#copadelrey",
   "#arosasc",
   "#juliánalvarez",
@@ -50,7 +43,14 @@
   "#españa",
   "#limache",
   "#méxico",
-  "#fichaje"
+  "#fichaje",
+  "#senadochile",
+  "#casasdeapuestas",
+  "#leydeapuestas",
+  "#copadeportugal",
+  "#maritimo",
+  "#franvieites",
+  "#adrianbutzke"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -58,8 +58,8 @@
   "2026-12-14": 41,
   "2026-12-15": 43,
   "2026-12-16": 38,
-  "2026-12-17": 24
+  "2026-12-17": 33
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-17T12"
+ "ultimo_turno": "2026-12-17T14"
 }
