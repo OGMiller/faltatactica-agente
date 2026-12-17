@@ -465,6 +465,42 @@
    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazZubktUbVZLRmVKVWtUVW1EVzdBYkQ1MkFnMzZHMmFhOG9aRmNVRGFZRGZlTGJiY2JMWU13TzNrZFBIR0RWRVR3NWhXUjRxeWJ3ekQxUjVPWnNSTl9DSXNtYTRmVGlKVkdlelE1dWJ2dGxjSndEbFh4RjZhMzBGdldXckV0QUc1UDRRb0VjM3lsQUVJaUdMcnNMZ3VTR0trS1hUUjNscWdDS3NsSDJTQm10SUVvbXFwTUF1dmxLcUNnX2U5R2tv?oc=5"
   ]
  },
+ "9F35": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "rumor"
+  ],
+  "bajada": "Según En Cancha, el jugador abandona el fútbol chileno para buscar nuevo reto",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [],
+   "jugadores": []
+  },
+  "dato": "",
+  "destacar": [
+   "Limache"
+  ],
+  "enviado": "2026-12-17T11:40:50+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#Limache",
+   "#México",
+   "#Fichaje"
+  ],
+  "medios": [
+   "En Cancha"
+  ],
+  "paleta": "radar",
+  "texto": "🔁 Según En Cancha, una de las figuras del club de Limache ha decidido dejar Chile y continuar su carrera en México. El movimiento, aún sin confirmación oficial, abre una puerta a la liga mexicana para el futbolista, que busca nuevos desafíos fuera del país.\nEl anuncio genera expectativas entre los seguidores del fútbol chileno, que siguen de cerca los pasos de sus talentos hacia el extranjero. No se han revelado nombres ni el club mexicano de destino, pero la noticia ya circula como una posible transferencia.\nSi se concreta, el fichaje representaría una nueva oportunidad para el jugador y reforzaría la presencia de futbolistas chilenos en la liga mexicana, manteniendo viva la tradición de exportar talento al continente vecino.",
+  "titular": "Figura de Limache se marcha a México",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVDVFRzdMSDd3enRnVFQ3LXJkdjY2V1FmbUJsV0R0ZlJDLVVxWFRXakwySHlTNWJNQmQycUQ3NjBGSlMxTGxCblNQX0xMTlA1b3lFMUpiVzhWMVdpZHlWVjlaamJnOTU3YzVnZU5RTXAtSjQ1SU5Lem14WTlFTEZsSTZsZE9iUGlJSnJtckZJX042WV85OFFzc2NUQldDS1F2cF9EWVBETFV4VlhhS29xTTAwWEZZWUhMUmpWR3NyLTlSWllSNlZQblJB?oc=5"
+  ]
+ },
  "9FQG": {
   "avisos": [],
   "bajada": "La escuadra dirigida por Diego Pablo Simeone no logró imponerse y firmó tablas frente a los ches en el Metropolitano.",
@@ -1456,6 +1492,46 @@
   "titular": "Marcelo Díaz festejó el título y disparó con todo contra Colo Colo",
   "urls": [
    "https://www.latercera.com/el-deportivo/noticia/la-mafia-invento-a-colo-colo-para-hacerlo-campeon-marcelo-diaz-se-lanza-con-todo-contra-el-cacique-en-plena-celebracion-de-la-u/"
+  ]
+ },
+ "K8MD": {
+  "avisos": [],
+  "bajada": "Los blancos se enfrentarán al modesto equipo de 2ª RFEF en Ávila bajo un clima helado",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Real Madrid",
+    "Real Ávila"
+   ],
+   "jugadores": [
+    "Mamadou Sarr"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Real Madrid"
+  ],
+  "enviado": "2026-12-17T11:40:32+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#RealMadrid",
+   "#RealÁvila",
+   "#España"
+  ],
+  "medios": [
+   "AS",
+   "Mundo Deportivo"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ El Real Madrid abrirá su participación en la Copa del Rey contra el Real Ávila en el estadio Alfonso Suárez, con el pitido programado para las 21.00 horas. El duelo enfrenta a un gigante de Primera contra un club de 2ª RFEF, pero la magia de la Copa siempre permite sorpresas.\n🔁 Mourinho ya avisa que la escuadra titular no viajará a Ávila: Courtois, Bellingham, Mbappé, Konaté, Cucurella y Valverde permanecerán en Madrid. Solo Lunin será el guardameta en la portería, mientras que Militao y Rüdiger formarán la defensa de inicio, con Trent Alexander‑Arnold y Thiago en el mediocampo.\n🗣️ “90 minutos en el Adolfo Suárez también son largos”, comentó el joven extremo senegalés Mamadou Sarr, figura del Ávila, al referirse al reto de medirse con los blancos. El club abulense espera superar la diferencia de categoría y salir “con la cabeza bien alta”, según su entrenador Manel Menéndez.\nEl estadio se llenará con unos 9.000 espectadores y el intenso frío de Ávila será otro factor a considerar. Tras el partido, el Real Madrid buscará seguir avanzando en la competición, mientras que el Ávila intentará dejar huella en la historia del torneo.",
+  "titular": "Real Madrid vs Real Ávila en la Copa del Rey",
+  "urls": [
+   "https://as.com/futbol/copa_del_rey/sarr-la-perla-del-real-avila-que-desafia-al-madrid-f202612-n/",
+   "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004263869/real-madrid-no-fia-avila.html"
   ]
  },
  "KRNQ": {

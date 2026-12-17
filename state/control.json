@@ -1,12 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#realmurcia",
-  "#futbolespanol",
-  "#primeracatalana",
-  "#gabrielcastellon",
-  "#usmnt",
-  "#cavansullivan",
   "#julianhall",
   "#stevecherundolo",
   "#marcelodiaz",
@@ -50,7 +44,13 @@
   "#caszely",
   "#malagacf",
   "#pacolopez",
-  "#laliga"
+  "#laliga",
+  "#realmadrid",
+  "#realávila",
+  "#españa",
+  "#limache",
+  "#méxico",
+  "#fichaje"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -58,8 +58,8 @@
   "2026-12-14": 41,
   "2026-12-15": 43,
   "2026-12-16": 38,
-  "2026-12-17": 4
+  "2026-12-17": 12
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-16T22"
+ "ultimo_turno": "2026-12-17T08"
 }
