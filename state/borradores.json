@@ -484,7 +484,7 @@
   ],
   "enviado": "2026-12-17T11:40:50+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Limache",
@@ -1515,7 +1515,7 @@
   ],
   "enviado": "2026-12-17T11:40:32+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#RealMadrid",
