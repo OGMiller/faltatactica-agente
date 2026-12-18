@@ -266,7 +266,7 @@
   ],
   "enviado": "2026-12-18T15:41:29+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#SanLuisDeQuillota",
@@ -1321,6 +1321,51 @@
    "https://www.latercera.com/el-deportivo/noticia/el-urgente-llamado-a-la-paz-de-la-historia-simbolos-de-colo-colo-y-la-u-piden-una-final-sin-violencia-en-las-gradas/"
   ]
  },
+ "E69G": {
+  "avisos": [],
+  "bajada": "El portal especializado Footy Headlines reveló detalles de la próxima armadura alba, con Esteban Paredes como modelo.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Colo Colo"
+   ],
+   "jugadores": [
+    "Esteban Paredes"
+   ]
+  },
+  "dato": "🎯 Con 64 goles, Colo Colo encabeza el ataque del Campeonato Nacional, sumando 65 puntos en 30 partidos.",
+  "destacar": [
+   "nueva camiseta"
+  ],
+  "enviado": "2026-12-18T19:46:19+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Universidad de Chile - Colo-Colo, 2018-04-15 - Esteban Paredes.jpg",
+   "autor": "Carlos Figueroa",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Esteban Paredes",
+   "qid": "Q439914"
+  },
+  "hashtags": [
+   "#EstebanParedes",
+   "#VamosColoColo",
+   "#Camiseta"
+  ],
+  "medios": [
+   "La Cuarta",
+   "RedGol"
+  ],
+  "paleta": "zine",
+  "texto": "A la espera del anuncio oficial, ya salieron a la luz los detalles de la nueva indumentaria estelar que vestirá el Cacique durante la campaña 2027, indumentaria confeccionada nuevamente por Adidas.\n\n⚡ La gran novedad del modelo radica en la vuelta de un cuello negro tipo polo con tapeta rectangular, sumado a franjas oscuras sobre los hombros y en los puños de las mangas. Sobre la clásica tela blanca se suma además una trama geométrica distribuida por el pecho y los costados.\n\nEl escudo tradicional mantiene el luto y la conmemoración dorada de la Copa Libertadores de 1991. Mientras tanto, ni la marca deportiva ni Blanco y Negro han comunicado los valores ni las fechas de lanzamiento para una prenda que acompañará al club en el torneo local y el plano continental.",
+  "titular": "Filtran el diseño de la nueva camiseta de Colo Colo para 2027",
+  "urls": [
+   "https://www.lacuarta.com/tendencias/noticia/filtran-la-camiseta-de-colo-colo-para-2027/",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOENSTURpWloxV2VnQUszbTZhSWNGVnBFbmNoZWtMN25lTzcwVTNnMHB2eGE0YTEwTXdVMWN5RXdubmtnb0djVWk3WHNfU1dPel9IZEVnN09jQ19jcHNRNGN1cGhFOVNOemlKQVM1LXNxUjZZTlpMOHd1SHlYQko1QmRkX2dmeE1jUjNZRE15eHAzOG9QUDQzSExrdE94R3VlUkN1T0tzNnVDY2ZEV09kUGZNNNIBuAFBVV95cUxPNUIxdEc1RHNpSFduUU85ZVBnLWlBa2pjYVZCZFlfeTJuV1dlSTd3MkREWDUxYWJyTkE5M1pTcGRueF9UMnE3ZjM1NjRhSXM3UGhtcEVnMUdSSnpfdjgtVlV2RnZ0UGVaLTNydHdscFFiT2FVSmQ3UXRRMzNwaGdmeldGekg3R2V1SnM4N3pkZEN2aUhmOGVaTGRZemY3S1VuMm84X3BRTzgwTHpQdzcxdUk5X19yVHlo?oc=5"
+  ]
+ },
  "EHD9": {
   "avisos": [
    "una sola fuente: atribuido como rumor",
@@ -2250,7 +2295,7 @@
   ],
   "enviado": "2026-12-18T15:42:01+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Javier Aguirre in Moscow.jpg",
    "autor": "Елена Рыбакова",
@@ -2404,7 +2449,7 @@
   ],
   "enviado": "2026-12-18T17:41:46+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Charles-Aranguiz-2018-08-19.jpg",
    "autor": "Fuguito",
