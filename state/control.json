@@ -1,9 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#mundial2030",
-  "#laroja",
-  "#campeonatochileno",
   "#cies",
   "#primeradivision",
   "#colocolo",
@@ -50,7 +47,10 @@
   "#copadelrey",
   "#valenciacf",
   "#deportivoalaves",
-  "#javieraguirre"
+  "#javieraguirre",
+  "#universidaddechile",
+  "#charlesaranguiz",
+  "#renovacion"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -59,8 +59,8 @@
   "2026-12-15": 43,
   "2026-12-16": 38,
   "2026-12-17": 45,
-  "2026-12-18": 26
+  "2026-12-18": 34
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-18T12"
+ "ultimo_turno": "2026-12-18T14"
 }

@@ -427,7 +427,7 @@
   ],
   "enviado": "2026-12-18T13:58:05+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Hertha BSC vs. West Ham United 20190731 (117).jpg",
    "autor": "-- Steindy ( talk ) 15:57, 29 August 2019 (UTC)",
@@ -1675,7 +1675,7 @@
   ],
   "enviado": "2026-12-18T13:58:45+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Maresca Championship trophy Leicester (cropped).jpg",
    "autor": "Timfilbert",
@@ -2382,6 +2382,51 @@
    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUtDaGdnR2hnYllGTEoyOU9yOHJsT180VTczTzFkUXZ6a21VZUpacUUtQnlXNmFiUWRMUVJzcjJvTS1GSkVvZGRSc3FQSWF3UDVEVW0yYXRyTlllTEVuRHExOW1jQjZrUzhCOFY4TnJzckJiRUxtc2hKTEY4SURtOHBtY0Z3SGVtUkJ1Z29Sa3FWVjBwai1NQzBTUWdHY0NCMDByY1ZkeGJ6NkN0OTVRU2tDSUZXTmpydy1R0gHcAUFVX3lxTE1qQlFzcEUwY3Z5eUZrQkZFTVdzLUpTQUxObWVYZTQwNmd5cU9lbThEUXlFVTNOYVFOTklCd05ma2ltcmZvQzRGcXV5NTFFOWk1dlpJcnFoMWtVLVBBTlIyb2UySE0zdXR3LVJ6Ri04WmQ2SkF0OE5TTEtFVTN1RWt0V25lYUk5ekJmblpiSVc5bkVoZk9WQWhlaExRZ0hXUlh6TlQ2RXM3ZjVVdlpwMG93VnZ2MlEwdE1JUUt4UXBsWXRXbHprNzZ3cTd3ZTVCV3IzaTBCaGNmOFJfX0M?oc=5",
    "https://www.lacuarta.com/deportes/noticia/nadie-hablo-conmigo-se-le-acabo-el-contrato-en-colo-colo-y-ahora-queda-libre/",
    "https://www.adnradio.cl/2026/12/14/termino-contrato-en-colo-colo-y-asi-se-despide-de-chile-nadie-hablo-conmigo-siento-que-pude-hacer-algo-mas/"
+  ]
+ },
+ "VUNP": {
+  "avisos": [],
+  "bajada": "El presidente de Universidad de Chile asegura que el volante está a un paso de renovar su contrato",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Universidad de Chile"
+   ],
+   "jugadores": [
+    "Charles Aránguiz"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Aránguiz seguirá"
+  ],
+  "enviado": "2026-12-18T17:41:46+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Charles-Aranguiz-2018-08-19.jpg",
+   "autor": "Fuguito",
+   "licencia": "CC BY-SA 3.0",
+   "persona": "Charles Aránguiz",
+   "qid": "Q797945"
+  },
+  "hashtags": [
+   "#UniversidadDeChile",
+   "#CharlesAranguiz",
+   "#Renovacion"
+  ],
+  "medios": [
+   "TNT Sports",
+   "ADN Radio"
+  ],
+  "paleta": "zine",
+  "texto": "Universidad de Chile confirmó que el volante Charles Aránguiz continuará en el club, con un acuerdo ya pactado y solo pendiente la firma del contrato para la temporada 2027, año del centenario del equipo. ⚡\nEl presidente Eduardo Álamos declaró: “Prácticamente está todo acordado con Charles. Faltaría la firma nomás para que sea nuestro flamante capitán de los 100 años”. 🗣️\nEl comunicado también menciona que se ha llegado a un acuerdo verbal con Nicolás Ramírez, otro jugador cuya continuidad estaba en duda, y que el club está trabajando en los últimos detalles para formalizar ambas renovaciones. ⏱️\nCon la firma pendiente, la institución espera contar con la experiencia y liderazgo de Aránguiz para encarar la campaña y los diferentes frentes competitivos que le esperan, reforzando la continuidad del proyecto deportivo.",
+  "titular": "Aránguiz seguirá en la U y solo falta la firma",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFJsZFRDMkFWNTVtZ3FfNWhLSTJ2NFp6Zl8yblRFQjFZdU1wRS1HazRoUVd3LXBiemtSUXFVLTNFZ2NNNWdJNjY2bFVOVi1JUHpRdTJTdkxPSHZXb0ZydnFlaTlLM0R1cjR5aE9jbEw3RS14alp1VmVienFmZjIxRjczUi0tOGNaUXF3cW5wVTg3T01tUHVSVFdNVDZYSWxaVFdvQ0hUR1hqb2hVc3dXTXNTd2LSAboBQVVfeXFMTngzZ1R0REkzclVxYUk5VXE3SUZtQkQ2Rkwyd1owakVrUkdmLXJFWnJpX0VKRHJFUEJDT2Vna3BVSEVRaUdMd0xrakdxTlBsNzdWTEFGUFVlSEg4dVZQRkc3SzRITmVTdFhMdUZ3Um5rYmstZlQwOTR0UWNHNk9jbUhWOFh4SzJZbXExdnI0cW1wWUhpUGxjUmw3aE5oUFVoMFV2VmFtUVk0c1F5d3RWWEtacVBISXM5dFFR?oc=5",
+   "https://www.adnradio.cl/2026/12/17/charles-aranguiz-define-su-futuro-esta-todo-acordado-solo-falta-la-firma/"
   ]
  },
  "VX94": {
