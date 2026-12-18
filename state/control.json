@@ -1,14 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#cobresal",
-  "#tribunaldedisciplina",
-  "#realbetis",
-  "#manuelpellegrini",
-  "#zamoracf",
-  "#futbolchileno",
-  "#conmebol",
-  "#fifa",
   "#mundial2030",
   "#laroja",
   "#campeonatochileno",
@@ -50,7 +42,15 @@
   "#pellegrini",
   "#seriea",
   "#mancity",
-  "#maresca"
+  "#maresca",
+  "#sanluisdequillota",
+  "#germanestigarribia",
+  "#deportesrecoleta",
+  "#mercadodepases",
+  "#copadelrey",
+  "#valenciacf",
+  "#deportivoalaves",
+  "#javieraguirre"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -59,8 +59,8 @@
   "2026-12-15": 43,
   "2026-12-16": 38,
   "2026-12-17": 45,
-  "2026-12-18": 23
+  "2026-12-18": 26
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-18T10"
+ "ultimo_turno": "2026-12-18T12"
 }
