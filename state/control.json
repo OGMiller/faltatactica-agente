@@ -1,11 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#uefa",
-  "#fifpro",
-  "#descanso",
-  "#futboleuropeo",
-  "#universidaddechile",
   "#estadiou",
   "#lampa",
   "#anfp",
@@ -50,7 +45,12 @@
   "#premierleague",
   "#coquimbounido",
   "#caputto",
-  "#ligachile"
+  "#ligachile",
+  "#alexissanchez",
+  "#chile",
+  "#transferencias",
+  "#martahuerta",
+  "#arbitrajefemenino"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -59,8 +59,8 @@
   "2026-12-15": 43,
   "2026-12-16": 38,
   "2026-12-17": 45,
-  "2026-12-18": 8
+  "2026-12-18": 17
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-17T22"
+ "ultimo_turno": "2026-12-18T08"
 }
