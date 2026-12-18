@@ -1,10 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#estadiou",
-  "#lampa",
-  "#anfp",
-  "#deporteslimache",
   "#cobresal",
   "#tribunaldedisciplina",
   "#realbetis",
@@ -50,7 +46,11 @@
   "#chile",
   "#transferencias",
   "#martahuerta",
-  "#arbitrajefemenino"
+  "#arbitrajefemenino",
+  "#pellegrini",
+  "#seriea",
+  "#mancity",
+  "#maresca"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -59,8 +59,8 @@
   "2026-12-15": 43,
   "2026-12-16": 38,
   "2026-12-17": 45,
-  "2026-12-18": 17
+  "2026-12-18": 23
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-18T08"
+ "ultimo_turno": "2026-12-18T10"
 }
