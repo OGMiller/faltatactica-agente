@@ -266,7 +266,7 @@
   ],
   "enviado": "2026-12-19T11:38:42+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Universidad Católica - Rosario Central 20190313 20.jpg",
    "autor": "Carlos Figueroa Rojas",
@@ -3163,6 +3163,54 @@
    "https://www.infobae.com/deportes/2026/12/18/jorge-sampaoli-iniciara-acciones-legales-a-un-medio-que-publico-que-fumaba-marihuana-durante-su-etapa-en-marsella-hay-limites/",
    "https://www.latercera.com/el-deportivo/noticia/sampaoli-anuncia-acciones-legales-tras-polemica-publicacion-que-lo-ligaba-al-consumo-de-marihuana-en-francia/",
    "https://www.adnradio.cl/2026/12/18/acusan-a-sampaoli-de-fumar-marihuana-con-un-dirigente-y-el-dt-responde-con-todo-acciones-legales/"
+  ]
+ },
+ "ZMLZ": {
+  "avisos": [],
+  "bajada": "Desde el Colegio de Entrenadores afirman que el Ingeniero tiene la intención de dirigir a la selección chilena si se presenta un proyecto serio.",
+  "categoria": "LA ROJA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Real Betis"
+   ],
+   "jugadores": [
+    "Manuel Pellegrini",
+    "Carlos Ramos"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Manuel Pellegrini"
+  ],
+  "enviado": "2026-12-19T13:42:48+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Hertha BSC vs. West Ham United 20190731 (117).jpg",
+   "autor": "-- Steindy ( talk ) 15:57, 29 August 2019 (UTC)",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Manuel Pellegrini",
+   "qid": "Q296036"
+  },
+  "hashtags": [
+   "#SeleccionChilena",
+   "#ManuelPellegrini",
+   "#RealBetis"
+  ],
+  "medios": [
+   "AlAireLibre.cl",
+   "ADN Radio"
+  ],
+  "paleta": "roja",
+  "texto": "Carlos Ramos, timonel del Colegio de Entrenadores, encendió la ilusión en torno al banquillo de la selección chilena al afirmar en ADN Deportes que Manuel Pellegrini tiene la intención de asumir la banca del combinado nacional.\n\n🗣️ El dirigente reveló haber sostenido diálogos informales con el técnico del Real Betis: “Quiero ser claro: él tiene el deseo de ser entrenador de la selección chilena y cumplir con el objetivo que tuvo su maestro Riera”. Para convencerlo, Ramos remarcó que se necesita una propuesta integral: “Para traerlo, hay que presentar un proyecto serio, de país, un proceso de desarrollo que nos permita salir de donde estamos”.\n\nEl dirigente comparó el momento con el trabajo de Fernando Riera en 1962, previo al Mundial disputado en el país. El combinado nacional permanece sin entrenador titular tras la salida de Ricardo Gareca en junio de 2025, ciclo en el que Nicolás Córdova ejerció un interinato de 14 duelos.\n\n⏱️ El técnico de 73 años tiene vínculo con el conjunto verdiblanco hasta junio de 2027, aunque ya señaló que desde el 1 de enero tiene libertad para evaluar su futuro, mismo mes en que la Federación de Fútbol de Chile definirá su presidencia.",
+  "titular": "Aseguran que Manuel Pellegrini desea asumir en La Roja",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmpfQ01aRGRpN01TZ0taMEtkVDliV3p6dzI3N0xuV3hPWUFJQjV3WWdHNWREUWdnUlVxUFBBYXZ0VWs4X0hFNkRPcGY3QThtc3RZZU1IbzdRU1E5MHNqNUdJVnlFamRmTE9HNFFLTG9neG5wYnF3UW52VlhacUJtUTRwazRLazFfVG5LSEdmaFg3SDVEM0FGNEdR?oc=5",
+   "https://www.alairelibre.cl/futbol/pellegrini-deseo-dirigir-la-roja-colegio-entrenadores-riera/",
+   "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM3NqQUdGUXExRkFlbmJJT2xaT2Vic094emhoQmZEU0tBd1pzZWxZSTJQUk9tYlNINGU3aWVIRFBhbG85dUFPQTNsUnJXZ2ViejNseHVISFlGYko1bUJheGVzMUhseGFoX01Ub0ltaV9EWEszb0xtZ3lHN05pTmM2Q204WTI3b2V5STh6c0JRdGw4Y0pyN2Z3cWxMUXI5NkdlV3dqczRQeXFQeTB2M0w0RnFTcnJPMHgtbEY4NlAxQUhJc2tEYTZOSWh0UElubkJRTE5kYWFsdWpUSXNMX3MwN1M2b21YT01HbVpVVURDM1NNYVBZaW4td3pDaHJiR3o5ZVVDWEdB0gGaAkFVX3lxTE1hRnZldE1JdDJmaC1BTDVUMUVCSUpLNC1ZdVI2TUJhdDIyNVVENFpSLTlocDAyVTdmM2s2Y2F4V0FZNENtRGtUaVlhdGFQOXpaeHhYYzUwSHpyeUNTdVByZ0luemdtR0o2Wms1U1ZEZnlsZHB0TmxXbXBRRE8ydGt1eF9MRkJNUFFERzAyd0pPbWxKRnQ0c1ltejZlQmJVeEVOdEJOSWd6SjdXcEI3YTJCRXRLV1hmOUdJazBmZG1iV1BQcm42RVFnelh6VmhfcHQ1cGdhSjZyNFlnMVhsQzJGZWFwSDJRWGFCN0FLMTlkSVA0Z21YSXpmYnB1aGZCdnZVcEl1MENJMnEybW1pTm1naGN3RGVkeDdEZw?oc=5",
+   "https://www.adnradio.cl/2026/12/18/colegio-de-entrenadores-y-las-gestiones-para-que-pellegrini-asuma-en-la-roja-estamos-en-una-situacion-similar-a-la-que-vivio-riera-en-chile/"
   ]
  },
  "ZRWB": {

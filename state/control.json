@@ -1,9 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#limache",
-  "#méxico",
-  "#fichaje",
   "#senadochile",
   "#casasdeapuestas",
   "#leydeapuestas",
@@ -50,7 +47,10 @@
   "#lautaropastran",
   "#belgrano",
   "#palavecino",
-  "#waterman"
+  "#waterman",
+  "#seleccionchilena",
+  "#manuelpellegrini",
+  "#realbetis"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -60,8 +60,8 @@
   "2026-12-16": 38,
   "2026-12-17": 45,
   "2026-12-18": 45,
-  "2026-12-19": 17
+  "2026-12-19": 23
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-19T08"
+ "ultimo_turno": "2026-12-19T10"
 }
