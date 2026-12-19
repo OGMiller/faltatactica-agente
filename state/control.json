@@ -1,12 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#senadochile",
-  "#casasdeapuestas",
-  "#leydeapuestas",
-  "#copadeportugal",
-  "#maritimo",
-  "#franvieites",
   "#adrianbutzke",
   "#vozinha",
   "#mercado",
@@ -50,7 +44,13 @@
   "#waterman",
   "#seleccionchilena",
   "#manuelpellegrini",
-  "#realbetis"
+  "#realbetis",
+  "#newcastle",
+  "#brentford",
+  "#harveybarnes",
+  "#ancelotti",
+  "#brasil",
+  "#cbf"
  ],
  "llamadas_llm": {
   "2026-12-12": 8,
@@ -60,8 +60,8 @@
   "2026-12-16": 38,
   "2026-12-17": 45,
   "2026-12-18": 45,
-  "2026-12-19": 28
+  "2026-12-19": 38
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-19T12"
+ "ultimo_turno": "2026-12-19T14"
 }
