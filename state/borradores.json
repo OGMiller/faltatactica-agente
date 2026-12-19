@@ -243,6 +243,53 @@
    "https://as.com/futbol/la-copa-como-revulsivo-para-el-atletico-f202612-n/"
   ]
  },
+ "5UQJ": {
+  "avisos": [
+   "rumor"
+  ],
+  "bajada": "El técnico confirmó que Matías Palavecino y Cecilio Waterman siguen siendo opciones para el plantel 2027, aunque sus contratos los retienen en sus clubes.",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Coquimbo Unido"
+   ],
+   "jugadores": [
+    "Matías Palavecino",
+    "Cecilio Waterman"
+   ]
+  },
+  "dato": "Coquimbo es 5° del Campeonato Nacional con 44 puntos en 30 partidos (13 triunfos, 5 empates y 12 derrotas). El equipo está a 21 puntos del líder, Colo Colo.",
+  "destacar": [
+   "Caputto regresos"
+  ],
+  "enviado": "2026-12-19T11:38:42+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Universidad Católica - Rosario Central 20190313 20.jpg",
+   "autor": "Carlos Figueroa Rojas",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Matías Palavecino",
+   "qid": "Q62058755"
+  },
+  "hashtags": [
+   "#Palavecino",
+   "#Waterman"
+  ],
+  "medios": [
+   "En Cancha",
+   "ADN Radio"
+  ],
+  "paleta": "radar",
+  "texto": "⚡ El entrenador renovado de Coquimbo Unido, Hernán Caputto, habló en Los Tenores de la Tarde sobre los planes del club para 2027 y dejó clara su intención de mantener la continuidad del equipo. 🔁\n🗣️ “Siempre es una opción Matías, también Cecilio, porque son jugadores que hicieron historia en este club” señaló el técnico, subrayando que ambos son posibilidades reales pese a los compromisos contractuales que tienen en sus actuales equipos.\nCaputto recordó la histórica temporada que vivió el conjunto pirata, con la conquista de la Supercopa y la Copa de la Liga, y destacó que cerca del 88 % del plantel se mantiene. Además, anunció que Marcos Camarda será el primer refuerzo, aunque aún no lo ha oficializado.\nDe cara al futuro, el DT indicó que la continuidad y la competitividad son prioridades, especialmente de cara a la fase preliminar de la Copa Libertadores contra América de Cali. El club buscará reforzar su plantilla sin perder la esencia que les llevó a los títulos recientes.\nSegún En Cancha y ADN Radio, los posibles regresos de Palavecino y Waterman siguen en la agenda del técnico, pero dependerán de negociaciones y acuerdos con sus clubes actuales.",
+  "titular": "Caputto contempla regresos de Palavecino y Waterman al Coquimbo Unido",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS2p4ZTAtWFpNZU1LREhQYW9iQmZsT0lza1ZGa19ZY0NlS2JiMTRzU05WSkZOMUUtcndpaUR5VjZFbVNLSHZNcEpvWGlqbElQbU5IVFp2SmFILUlPU3o5bmstVmFHN0VRUm5lRDVCVFpyaHVyelR3WXF2YjFvUzB1c1VtaV9TamRUMHhrM0k2dnlodDRvbW4zOUU5RnI0Y3c1dVdlaC04SHR2QmNNSlY1a29nREl5aTJJNllzcHFKanM3Sm8?oc=5",
+   "https://www.adnradio.cl/2026/12/18/los-dos-campeones-con-coquimbo-unido-que-podrian-volver-siempre-es-una-opcion-hicieron-historia-en-este-club/"
+  ]
+ },
  "75GQ": {
   "avisos": [
    "rumor"
@@ -1880,7 +1927,7 @@
   ],
   "enviado": "2026-12-19T01:59:04+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Lautaro Pastrán Everton v Unión La Calera 20230716 01.jpg",
    "autor": "Carlos yo",
@@ -3090,7 +3137,7 @@
   ],
   "enviado": "2026-12-19T01:58:26+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Jorge Sampaoli 2018.jpg",
    "autor": "Кирилл Венедиктов",
