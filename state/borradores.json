@@ -2233,7 +2233,7 @@
   ],
   "enviado": "2026-12-19T17:36:25+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Ancelotti",
@@ -2318,7 +2318,7 @@
   ],
   "enviado": "2026-12-19T17:36:08+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Harvey Barnes 2022 (cropped).jpg",
    "autor": "Pottercomuneo",
