@@ -1546,6 +1546,46 @@
    "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football"
   ]
  },
+ "FLBD": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "tema vetado (eleccion)"
+  ],
+  "bajada": "Gerardo Díaz respaldó la determinación del juvenil de Colo Colo de sumarse a la Vinotinto y descartó cualquier tipo de traición hacia Chile.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo Colo"
+   ],
+   "jugadores": [
+    "Gedeón Díaz",
+    "Gerardo Díaz"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "defendió su"
+  ],
+  "enviado": "2026-12-20T13:58:55+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#GedeonDiaz",
+   "#Vinotinto"
+  ],
+  "medios": [
+   "ADN Radio"
+  ],
+  "paleta": "zine",
+  "texto": "Según informó ADN Radio, la familia de Gedeón Díaz salió al paso del debate generado tras inclinarse por defender a la selección de Venezuela en la categoría juvenil. El hermano del futbolista de 18 años perteneciente a Colo Colo justificó públicamente la postura familiar a través de redes sociales.\n\n🗣️ “Nadie va a entender el porqué de esta decisión. Pueden decir lo que quieran, pueden llamarlo traición, pero nadie sabe lo que hay detrás de esto”, señaló Gerardo Díaz, quien además agradeció la formación que su hermano recibió en Chile y explicó que la elección responde a honrar el recuerdo de su padre fallecido.\n\nPor su parte, el propio jugador albo reaccionó a las críticas con un directo mensaje: “No saben una mierda, pero todos opinan”, a la espera del proceso con miras al Sudamericano Sub 20.",
+  "titular": "Hermano de Gedeón Díaz defendió su opción por Venezuela",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/20/nadie-va-a-entender-el-porque-de-esta-decision-pueden-llamarlo-traicion-pero-nadie-sabe-lo-que-hay-detras/"
+  ]
+ },
  "FW4M": {
   "avisos": [
    "una sola fuente: redactado con 'Según'",
@@ -1904,6 +1944,50 @@
   "titular": "Marcelo Díaz festejó el título y disparó con todo contra Colo Colo",
   "urls": [
    "https://www.latercera.com/el-deportivo/noticia/la-mafia-invento-a-colo-colo-para-hacerlo-campeon-marcelo-diaz-se-lanza-con-todo-contra-el-cacique-en-plena-celebracion-de-la-u/"
+  ]
+ },
+ "JPJJ": {
+  "avisos": [
+   "tema vetado"
+  ],
+  "bajada": "El volante de la Real Sociedad aguantó hasta el descanso con la nariz rota tras el duro impacto de Gerard Martín, quien vio la tarjeta roja directa.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "PD",
+   "equipos": [
+    "Real Sociedad",
+    "Barcelona"
+   ],
+   "jugadores": [
+    "Jon Gorrotxategi",
+    "Gerard Martín"
+   ]
+  },
+  "dato": "La Real Sociedad marcha 7° de LaLiga con 25 puntos en 18 partidos (8 triunfos, 1 empate y 9 derrotas). Actualmente el equipo está a 26 puntos del líder, Barça.",
+  "destacar": [
+   "fractura nasal"
+  ],
+  "enviado": "2026-12-20T13:58:27+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#RealSociedad",
+   "#Barcelona",
+   "#Gorrotxategi"
+  ],
+  "medios": [
+   "Mundo Deportivo",
+   "AS"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ Malas noticias en la Real Sociedad. El conjunto txuri urdin ratificó que Jon Gorrotxategi sufrió una fractura en la nariz luego del durísimo golpe que recibió en el choque frente al Barcelona disputado en el Camp Nou.\n\nLa acción se produjo al minuto 36 del primer lapso, cuando Gerard Martín intentó conectar una pelota dentro del área rival y terminó impactando con su botín de lleno en la cara del mediocampista guipuzcoano. Tras la revisión en el VAR por parte de Hernández Maeso, el zaguero azulgrana fue expulsado. Con mucho coraje y el rostro visiblemente inflamado, Gorrotxategi continuó jugando hasta el entretiempo, instante en que fue sustituido por Yangel Herrera y trasladado a un hospital en Barcelona.\n\n🗣️ El club confirmó que el jugador \"presenta una fractura no desplazada de los huesos propios de la nariz, a consecuencia del traumatismo sufrido en el partido de ayer\".\n\n⏱️ Tras someterse a nuevos exámenes en Donostia para evaluar la zona del pómulo, el futbolista quedó en duda para los compromisos de inicios de enero frente a Osasuna y Antequera.",
+  "titular": "Jon Gorrotxategi sufrió fractura nasal tras patada en el Camp Nou",
+  "urls": [
+   "https://www.mundodeportivo.com/futbol/real-sociedad/20261220/1004265201/gorrotxategi-jugo-nariz-rota-patada-gerard-martin-camp-nou.html",
+   "https://as.com/futbol/fotorrelato/la-brutal-patada-de-gerard-martina-jon-gorrotxategi-f202612-f/",
+   "https://www.mundodeportivo.com/futbol/real-sociedad/20261219/1004265107/gorrotxategi-trasladado-hospital-patada-cara-le-costo-expulsion-gerard-martin.html"
   ]
  },
  "K8MD": {
