@@ -1,12 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#adrianbutzke",
-  "#vozinha",
-  "#mercado",
-  "#tottenham",
-  "#udogie",
-  "#premierleague",
   "#coquimbounido",
   "#caputto",
   "#ligachile",
@@ -50,18 +44,24 @@
   "#harveybarnes",
   "#ancelotti",
   "#brasil",
-  "#cbf"
+  "#cbf",
+  "#liverpool",
+  "#dezerbi",
+  "#elchecf",
+  "#coudet",
+  "#laliga",
+  "#fichajes"
  ],
  "llamadas_llm": {
-  "2026-12-12": 8,
   "2026-12-13": 30,
   "2026-12-14": 41,
   "2026-12-15": 43,
   "2026-12-16": 38,
   "2026-12-17": 45,
   "2026-12-18": 45,
-  "2026-12-19": 38
+  "2026-12-19": 38,
+  "2026-12-20": 5
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-19T20"
+ "ultimo_turno": "2026-12-19T22"
 }
