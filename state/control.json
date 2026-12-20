@@ -1,9 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#deportesrecoleta",
-  "#mercadodepases",
-  "#copadelrey",
   "#valenciacf",
   "#deportivoalaves",
   "#javieraguirre",
@@ -50,7 +47,10 @@
   "#bocajuniors",
   "#nottinghamforest",
   "#everton",
-  "#premierleague"
+  "#premierleague",
+  "#manchesterunited",
+  "#arsenal",
+  "#pochettino"
  ],
  "llamadas_llm": {
   "2026-12-13": 30,
@@ -60,8 +60,8 @@
   "2026-12-17": 45,
   "2026-12-18": 45,
   "2026-12-19": 38,
-  "2026-12-20": 32
+  "2026-12-20": 37
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-20T14"
+ "ultimo_turno": "2026-12-20T16"
 }

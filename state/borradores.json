@@ -2575,6 +2575,53 @@
    "https://www.latercera.com/el-deportivo/noticia/en-vivo-rosario-central-de-vicente-pizarro-se-enfrenta-a-river-plate-en-la-final-del-futbol-argentino/"
   ]
  },
+ "RFW3": {
+  "avisos": [],
+  "bajada": "Tras caer por 3-2 frente al Arsenal, los Diablos Rojos quedaron en el último puesto y enfrentan una cruda estadística rumbo al descenso.",
+  "categoria": "EUROPA",
+  "cifras": "ok",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Manchester United",
+    "Arsenal"
+   ],
+   "jugadores": [
+    "Mauricio Pochettino",
+    "Bruno Fernandes"
+   ]
+  },
+  "dato": "📉 Con 9 derrotas en 16 partidos, Man United ya quedó a 26 puntos del líder, Arsenal.",
+  "destacar": [
+   "pasará la Navidad"
+  ],
+  "enviado": "2026-12-20T19:42:23+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Mauricio Pochettino USMNT v Belgium Mar 28 2026-2.jpg",
+   "autor": "Bryan Berlin",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Mauricio Pochettino",
+   "qid": "Q313000"
+  },
+  "hashtags": [
+   "#ManchesterUnited",
+   "#Arsenal",
+   "#Pochettino"
+  ],
+  "medios": [
+   "BBC Sport",
+   "Sky Sports"
+  ],
+  "paleta": "acida",
+  "texto": "Manchester United cayó por 3-2 en su visita al Arsenal y confirmó una crisis histórica: pasará el día de Navidad en el último lugar de la máxima categoría inglesa por primera vez desde 1936, año en que terminó descendiendo.\n\n⚡ El cuadro dirigido por Mauricio Pochettino apenas suma dos triunfos en 16 jornadas y tiene 11 unidades, la segunda peor cosecha del club a estas alturas de la temporada. Pese al doblete de Bruno Fernandes y al asedio en el segundo tiempo, donde Diogo Dalot estrelló un balón en el poste, los goles de Christos Tzolis, Piero Hincapié y Kai Havertz sellaron la victoria del puntero londinense.\n\n🗣️ Pese a la caída, Pochettino valoró la actitud de sus dirigidos: \"I am much more proud of what we did today than last week\". Además, el técnico recalcó la necesidad de corregir fallas clave en su escuadra.\n\nLa historia marca un escenario complejo para el United: el 88% de los equipos que marchaban colistas un 25 de diciembre terminaron descendiendo en la era de la Premier League. La única esperanza para el equipo mancuniano es que la permanencia está a solo dos puntos de distancia.",
+  "titular": "Manchester United pasará la Navidad como colista de Premier",
+  "urls": [
+   "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+   "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+  ]
+ },
  "S4V4": {
   "avisos": [],
   "bajada": "La Policía Metropolitana de Londres imputó a un agente y a otro individuo por extorsión y porte de arma de imitación contra el defensa del Tottenham",
