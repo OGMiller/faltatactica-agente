@@ -2597,7 +2597,7 @@
   ],
   "enviado": "2026-12-20T19:42:23+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Mauricio Pochettino USMNT v Belgium Mar 28 2026-2.jpg",
    "autor": "Bryan Berlin",
@@ -2776,7 +2776,7 @@
   ],
   "enviado": "2026-12-20T17:53:45+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Lens - Nice (23-01-2021) 52.jpg",
    "autor": "Supporterhéninois",
@@ -3580,7 +3580,7 @@
   ],
   "enviado": "2026-12-20T17:53:04+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Arturo Vidal Copiapó v Colo-Colo 20241110 41.jpg",
    "autor": "Carlos Figueroa Rojas",
