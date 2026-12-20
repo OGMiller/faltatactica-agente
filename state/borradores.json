@@ -1005,6 +1005,47 @@
    "https://www.mundodeportivo.com/futbol/laliga/20261213/1004260769/real-sociedad-getafe-directo-sigue-partido-laliga-ea-sports-vivo.html"
   ]
  },
+ "BFB8": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "cifras no contrastables: competición sin cobertura de datos (gratis)"
+  ],
+  "bajada": "El centrocampista sigue destacándose en LaLiga Hypermotion tras marcar contra la Real Sociedad B",
+  "categoria": "EUROPA",
+  "cifras": "no_contrastable",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Córdoba",
+    "Real Sociedad B"
+   ],
+   "jugadores": [
+    "Eder García"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Eder García"
+  ],
+  "enviado": "2026-12-20T15:38:10+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#EderGarcia",
+   "#CórdobaCF",
+   "#LaLigaHypermotion"
+  ],
+  "medios": [
+   "Mundo Deportivo"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ Eder García, cedido por el Athletic, volvió a demostrar su olfato goleador en la visita del Córdoba al filial de la Real Sociedad, que terminó 2‑2 en LaLiga Hypermotion. Según Mundo Deportivo, el centrocampista marcó el 1‑1 del primer tiempo tras aprovechar un despeje de Fraga y se sumó a sus cinco goles de la campaña, además de tres asistencias. El empate mantiene al Córdoba en la zona de playoff, a dos puntos del puesto, y consolida a García como segundo máximo realizador del equipo, solo detrás de Diego Percan. El próximo desafío del Córdoba será seguir acumulando puntos para acercarse a los playoffs, mientras García sigue atrayendo miradas por su capacidad de llegar al área.",
+  "titular": "Eder García anota en empate 2‑2 del Córdoba",
+  "urls": [
+   "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261220/1004265281/eder-garcia-sigue-olfato-activado-cordoba.html"
+  ]
+ },
  "BUNC": {
   "avisos": [],
   "bajada": "La delantera del Liverpool anotó cuatro tantos en apenas 16 minutos durante la victoria sobre Birmingham City.",
