@@ -1029,7 +1029,7 @@
   ],
   "enviado": "2026-12-20T15:38:10+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#EderGarcia",
@@ -1611,7 +1611,7 @@
   ],
   "enviado": "2026-12-20T13:58:55+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#GedeonDiaz",
@@ -2011,7 +2011,7 @@
   ],
   "enviado": "2026-12-20T13:58:27+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#RealSociedad",
@@ -2705,6 +2705,53 @@
    "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
    "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
    "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty"
+  ]
+ },
+ "THCW": {
+  "avisos": [],
+  "bajada": "El equipo de Oliver Glasner resistió en los minutos finales y se impuso 2-1 por la Premier League para alcanzar las 18 unidades.",
+  "categoria": "EUROPA",
+  "cifras": "ok",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Nottingham Forest",
+    "Everton"
+   ],
+   "jugadores": [
+    "Dan Ndoye",
+    "Liam Delap"
+   ]
+  },
+  "dato": "📈 Nottingham y Everton tienen 18 puntos y están a 19 del líder, Arsenal.",
+  "destacar": [
+   "venció a Everton"
+  ],
+  "enviado": "2026-12-20T17:53:45+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Lens - Nice (23-01-2021) 52.jpg",
+   "autor": "Supporterhéninois",
+   "licencia": "CC0",
+   "persona": "Dan Ndoye",
+   "qid": "Q61439485"
+  },
+  "hashtags": [
+   "#NottinghamForest",
+   "#Everton",
+   "#PremierLeague"
+  ],
+  "medios": [
+   "Mundo Deportivo",
+   "The Guardian"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ Nottingham Forest cosechó un trabajado triunfo al derrotar 2-1 a Everton en el City Ground por la Premier League. Con esta victoria, el conjunto local alcanzó las 18 unidades en la tabla y emparejó el puntaje de los Toffees en la competencia.\n\nEl elenco anfitrión abrió la cuenta a los 42 minutos por medio de Dan Ndoye, quien definió frente a Jordan Pickford tras haber sufrido la anulación de un tanto previo por fuera de juego. Ya en el segundo tiempo, Liam Delap amplió las cifras al minuto 60 con una acción personal dentro del área visitante.\n\nEl equipo dirigido por David Moyes recortó distancias con un cabezazo de Harrison Armstrong a los 75 minutos y estuvo cerca de empatar con un remate al poste de James Garner. Sin embargo, los dueños de casa aguantaron la presión final y se quedaron con los tres puntos.",
+  "titular": "Nottingham Forest venció a Everton en City Ground",
+  "urls": [
+   "https://www.mundodeportivo.com/futbol/premier-league/20261220/1004265275/nottingham-forest-vs-everton.html",
+   "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
   ]
  },
  "U47K": {
@@ -3462,6 +3509,53 @@
    "https://www.infobae.com/deportes/2026/12/18/jorge-sampaoli-iniciara-acciones-legales-a-un-medio-que-publico-que-fumaba-marihuana-durante-su-etapa-en-marsella-hay-limites/",
    "https://www.latercera.com/el-deportivo/noticia/sampaoli-anuncia-acciones-legales-tras-polemica-publicacion-que-lo-ligaba-al-consumo-de-marihuana-en-francia/",
    "https://www.adnradio.cl/2026/12/18/acusan-a-sampaoli-de-fumar-marihuana-con-un-dirigente-y-el-dt-responde-con-todo-acciones-legales/"
+  ]
+ },
+ "ZCXX": {
+  "avisos": [],
+  "bajada": "El volante de Colo Colo llegó a Buenos Aires para participar en el partido de despedida de Carlos Tevez junto a grandes figuras mundiales.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo Colo",
+    "Boca Juniors"
+   ],
+   "jugadores": [
+    "Arturo Vidal",
+    "Carlos Tevez"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "cumplirá el sueño"
+  ],
+  "enviado": "2026-12-20T17:53:04+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Arturo Vidal Copiapó v Colo-Colo 20241110 41.jpg",
+   "autor": "Carlos Figueroa Rojas",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Arturo Vidal",
+   "qid": "Q192671"
+  },
+  "hashtags": [
+   "#ArturoVidal",
+   "#CarlosTevez",
+   "#BocaJuniors"
+  ],
+  "medios": [
+   "Al Aire Libre",
+   "La Tercera"
+  ],
+  "paleta": "zine",
+  "texto": "Arturo Vidal viajó a Argentina para estar presente en el adiós definitivo de Carlos Tevez. El mediocampista albo formará parte del conjunto de los Amigos del Apache en el recinto de Boca Juniors, cumpliendo una asignatura que tenía pendiente en su trayectoria deportiva.\n\n🗣️ El jugador chileno expresó su alegría tras reencontrarse con su excompañero en la Juventus: \"Hace mucho tiempo no lo veía. Tenemos una linda amistad con Carlitos, así que estoy feliz de poder estar acá\". Además, agregó sobre el escenario del encuentro: \"Mañana cumpliré el sueño de jugar en La Bombonera, que nunca he podido jugar en ese estadio\".\n\nAmbos compartieron camarín en Turín entre 2013 y 2015, ciclo donde conquistaron dos títulos de la Serie A y alcanzaron la final de la Champions League. El evento reunirá a estrellas como Lionel Messi, Gianluigi Buffon y Ryan Giggs, antes de que el futbolista retorne a Chile para los trabajos con el Cacique.",
+  "titular": "Vidal cumplirá el sueño de jugar en La Bombonera",
+  "urls": [
+   "https://www.alairelibre.cl/futbol/arturo-vidal-bombonera-despedida-tevez-sueno/",
+   "https://www.latercera.com/el-deportivo/noticia/arturo-vidal-llega-a-argentina-para-la-despedida-de-carlos-tevez-cumplire-el-sueno-de-jugar-en-la-bombonera/"
   ]
  },
  "ZMLZ": {
