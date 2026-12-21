@@ -2714,6 +2714,57 @@
    "https://as.com/futbol/primera/aguirre-ambicioso-espero-seguir-avanzando-en-esta-copa-que-mola-f202612-n/"
   ]
  },
+ "SCRH": {
+  "avisos": [
+   "tema vetado (agresion)"
+  ],
+  "bajada": "Un análisis de lectura labial basado en IA reconstruyó el intercambio verbal antes del cabezazo en la final del Mundial 2006.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "WC",
+   "equipos": [
+    "Francia",
+    "Italia"
+   ],
+   "jugadores": [
+    "Zinedine Zidane",
+    "Marco Materazzi"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "IA revela"
+  ],
+  "enviado": "2026-12-21T11:49:05+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Adidas Predator Mania Firm Ground (Zinedine Zidane) 02.jpg",
+   "autor": "Pangalau",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Zinedine Zidane",
+   "qid": "Q1835"
+  },
+  "hashtags": [
+   "#Zidane",
+   "#Materazzi",
+   "#Mundial2006",
+   "#IA",
+   "#Futbol"
+  ],
+  "medios": [
+   "La Tercera",
+   "Infobae"
+  ],
+  "paleta": "acida",
+  "texto": "⚡Una herramienta de inteligencia artificial ha vuelto a abrir el debate sobre el famoso cabezazo de Zinedine Zidane a Marco Materazzi en la final del Mundial 2006. El análisis de lectura labial, realizado con el modelo GPT‑6.3 Astra, intentó reconstruir las palabras intercambiadas en los segundos previos al choque, un momento que quedó sin audio en la transmisión.\nSegún informó RMC Sport, el software detectó que Materazzi respondió a Zidane con la frase: “Prefiero a tu hermana”. La frase se citó en ambos medios, La Tercera e Infobae, y coincide con declaraciones del propio defensor italiano tras el partido, quien había admitido haber mencionado a su hermana. 🗣️ “Prefiero a tu hermana”, dijo Materazzi.\nEl intercambio habría surgido después de que Zidane, según el mismo informe, le dijera: “Si quieres mi camiseta, te la puedes llevar después del partido”. El marcador estaba 1‑1 en tiempo suplementario y el duelo se decidió en la tanda de penales, donde Italia se impuso 5‑3.\nLos autores advierten que la lectura labial no es una prueba concluyente y que pueden existir errores, pero el resultado refuerza la versión que el propio Materazzi había dado años atrás. Por ahora, el debate sigue abierto y la IA se suma a la historia del Mundial más recordado.",
+  "titular": "IA revela que Materazzi le dijo a Zidane “Prefiero a tu hermana”",
+  "urls": [
+   "https://www.latercera.com/el-deportivo/noticia/fin-al-misterio-la-ia-revela-que-le-dijo-materazzi-a-zidane-previo-al-cabezazo-en-la-final-del-mundial-de-alemania-2006/",
+   "https://www.infobae.com/deportes/2026/12/20/prefiero-a-tu-hermana-salio-a-la-luz-el-dialogo-entre-materazzi-y-zidane-en-la-final-del-mundial-2006-que-termino-en-una-historica-agresion/"
+  ]
+ },
  "SUH5": {
   "avisos": [],
   "bajada": "El capitán de Inglaterra ganó la distinción de la BBC tras un 2026 donde rompió récords y se quedó con el Balón de Oro.",

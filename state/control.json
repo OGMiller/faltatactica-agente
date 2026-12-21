@@ -1,11 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#valenciacf",
-  "#deportivoalaves",
-  "#javieraguirre",
-  "#universidaddechile",
-  "#charlesaranguiz",
   "#renovacion",
   "#estebanparedes",
   "#vamoscolocolo",
@@ -50,7 +45,12 @@
   "#premierleague",
   "#manchesterunited",
   "#arsenal",
-  "#pochettino"
+  "#pochettino",
+  "#zidane",
+  "#materazzi",
+  "#mundial2006",
+  "#ia",
+  "#futbol"
  ],
  "llamadas_llm": {
   "2026-12-14": 41,
@@ -60,8 +60,8 @@
   "2026-12-18": 45,
   "2026-12-19": 38,
   "2026-12-20": 39,
-  "2026-12-21": 5
+  "2026-12-21": 10
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-20T22"
+ "ultimo_turno": "2026-12-21T08"
 }
