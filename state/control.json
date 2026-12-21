@@ -1,10 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#camiseta",
-  "#sampaoli",
-  "#olympiquedemarsella",
-  "#ligue1",
   "#laroja",
   "#colocolo",
   "#lautaropastran",
@@ -50,7 +46,11 @@
   "#futbol",
   "#deportesantofagasta",
   "#miguelponce",
-  "#primerab"
+  "#primerab",
+  "#copadelrey",
+  "#rfef",
+  "#realmadrid",
+  "#calendario"
  ],
  "llamadas_llm": {
   "2026-12-14": 41,
@@ -60,8 +60,8 @@
   "2026-12-18": 45,
   "2026-12-19": 38,
   "2026-12-20": 39,
-  "2026-12-21": 32
+  "2026-12-21": 40
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-21T14"
+ "ultimo_turno": "2026-12-21T16"
 }
