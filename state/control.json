@@ -1,9 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#renovacion",
-  "#estebanparedes",
-  "#vamoscolocolo",
   "#camiseta",
   "#sampaoli",
   "#olympiquedemarsella",
@@ -50,7 +47,10 @@
   "#materazzi",
   "#mundial2006",
   "#ia",
-  "#futbol"
+  "#futbol",
+  "#deportesantofagasta",
+  "#miguelponce",
+  "#primerab"
  ],
  "llamadas_llm": {
   "2026-12-14": 41,
@@ -60,8 +60,8 @@
   "2026-12-18": 45,
   "2026-12-19": 38,
   "2026-12-20": 39,
-  "2026-12-21": 26
+  "2026-12-21": 32
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-21T12"
+ "ultimo_turno": "2026-12-21T14"
 }
