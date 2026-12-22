@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#laroja",
-  "#colocolo",
-  "#lautaropastran",
-  "#belgrano",
-  "#palavecino",
-  "#waterman",
-  "#seleccionchilena",
   "#manuelpellegrini",
   "#realbetis",
   "#newcastle",
@@ -50,7 +43,14 @@
   "#copadelrey",
   "#rfef",
   "#realmadrid",
-  "#calendario"
+  "#calendario",
+  "#ñublense",
+  "#fifa",
+  "#copasudamericana",
+  "#erickpulgar",
+  "#flamengo",
+  "#manchestercity",
+  "#apelación"
  ],
  "llamadas_llm": {
   "2026-12-15": 43,
@@ -60,8 +60,8 @@
   "2026-12-19": 38,
   "2026-12-20": 39,
   "2026-12-21": 40,
-  "2026-12-22": 4
+  "2026-12-22": 16
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-21T22"
+ "ultimo_turno": "2026-12-22T08"
 }
