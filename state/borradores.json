@@ -1445,7 +1445,7 @@
   ],
   "enviado": "2026-12-22T11:46:12+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#ManchesterCity",
@@ -1777,6 +1777,60 @@
    "https://www.latercera.com/el-deportivo/noticia/el-rey-se-queda-en-casa-colo-colo-anuncia-la-renovacion-de-arturo-vidal-antes-de-la-final-con-la-u/",
    "https://www.adnradio.cl/2026/12/13/fin-a-la-teleserie-de-arturo-vidal-en-colo-colo-albos-anuncian-la-renovacion-del-king-a-horas-de-la-final-contra-la-u/",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSVY2VTZvRlhzYnhlYVpxQmlHelJiSUIydVhNUUZuQzhUNU5ISU1zeDBZazN0N1ZSV3J1SXhURXNFZnlYRlQtZHBkMUVHU0dfZTRJcGFublhwQzhWRDRDUWluNVVhelNCS21hbC1xUVo0R3c1U2lsLVpXeEJ5UVZTWG1uanRZWFBIT0FEbHFoNFRwbm5iUEpV0gGrAUFVX3lxTE4xVFpZeUJMR0dZV0N5Q21YMFlmOEl0ZzA4c2t0alVMRUdXUzZJQjdJZ0c4dC1qRUdkMzQtelBGaHBseFprX0RkcVE1T09hc2Z6QVQxNlNnTmtEZTlBajNxcjhxNFFwcHBrWWNjcE5ZUmlmeGRtcmZ0ZkRweTg2eW1td2RoVml0MUthalNPZldaM0I5M0tLaU5yNEFycjJNMFppaDR1X0FlLUw3OA?oc=5"
+  ]
+ },
+ "GE52": {
+  "avisos": [],
+  "bajada": "El atacante de 29 años se transformó en la primera incorporación alba para el próximo año tras cerrar un destacado 2026 con O'Higgins.",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Colo-Colo",
+    "O'Higgins"
+   ],
+   "jugadores": [
+    "Arnaldo Castillo",
+    "Fernando Ortiz"
+   ]
+  },
+  "dato": "Colo Colo tiene el mejor ataque del Campeonato Nacional, con 64 goles. Además, es 1° con 65 puntos en 30 partidos. 🎯",
+  "destacar": [
+   "nuevo refuerzo"
+  ],
+  "enviado": "2026-12-22T19:16:20+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Arnaldo Castillo Universidad de Chile v O'Higgins 20230807 01.jpg",
+   "autor": "Carlos yo",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Arnaldo Castillo",
+   "qid": "Q113284153"
+  },
+  "hashtags": [
+   "#ColoColo",
+   "#ArnaldoCastillo",
+   "#OHiggins",
+   "#MercadoDePases"
+  ],
+  "medios": [
+   "En Cancha",
+   "La Cuarta",
+   "BioBioChile",
+   "ADN Radio",
+   "Chilevisión"
+  ],
+  "paleta": "bloque",
+  "texto": "Colo Colo aseguró a su primera incorporación de cara a los cinco desafíos deportivos que tendrá durante 2027. La institución alba anunció este martes la contratación del atacante paraguayo-chileno Arnaldo Castillo, quien arriba al Monumental luego de completar satisfactoriamente las revisiones médicas en la Clínica MEDS.\n\n🔁 El futbolista de 29 años se sumó como jugador libre tras culminar su vínculo contractual con O’Higgins de Rancagua, por lo que el Cacique no desembolsó dinero por su pase. A lo largo de la temporada 2026, el artillero registró 25 goles en 57 compromisos, convirtiendo en las cinco competencias que afrontó: 12 en el campeonato de Primera División, siete en Copa Chile, tres en Copa de la Liga, dos en Sudamericana y uno en Copa Libertadores.\n\n⚡ Con este fichaje, el cuerpo técnico encabezado por Fernando Ortiz sumará una alternativa directa para el centro del ataque, zona donde se encuentran Javier Correa y Maximiliano Romero.",
+  "titular": "Arnaldo Castillo es nuevo refuerzo de Colo Colo para 2027",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRE5pSlRDcDRyVUo4X3ltSHRialIwck15aU5QclpzZ3QtTDNwZTJmekVIN3VZQ0FZUVNIRV96RkpYNTZYREk1VFNRRmdhd2w0STJzSWlQZXVUSk9QX3hYVDNnc01EeVE0emp5TDk4d3E1RkRsSXJxUVI5RklxZHZBV0lyTXFOb3JwUHk3Tmx6bmtCOEJEY3p6aWdaVjRJZVZNNXBLai1mMVhEUkJjMFBnMmpBWV9McGd1X1ZXSm5NVjh2M2VCdmZMM01zdVBldE5qaGc?oc=5",
+   "https://www.lacuarta.com/deportes/noticia/con-25-goles-en-2026-colo-colo-confirma-a-arnaldo-castillo-como-su-primer-refuerzo-para-2027/",
+   "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS2lBOFk4dE1sYkMyRkFNeFdiVWZJQTgwVmx4Zkp2eW1qRFBjQU1rN0lNRjVJb2RSZm81aWZib25TZG82N2tGS1ZaaXVpbXlQalJpM09UTmM3TXFEa1BGaDJBLVBPcjJxVkY0dDRTQWtPRTdCbGlUaUZmeEJuU0lBcWJYNTVvTF82aWc0QmR2RS01d2xtdVF2Njg5dl9ObnpjdU90eEEtNDZGVk02bXF0eHVXbG9sV3NmZ2FsT0lYd1NPSWIyWkg3NmRTVHpka0lGM0dGSFB2VDc4UzBubmptZGM1Qy1aVTdOR2JMcTlVd25kcmtFblRiX1FTVFpVQW9haTRNa1Z1Wi0?oc=5",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSS1UWVJlakNOUTdENXJweGZOX3M1Z0t0UlJBdG1IaVpvVWdJaURlYXRJc1dVMVBQdjEzM01HVVNRWmR2dWt3NGVfRTFWcnZmSUJ2OXB3bjMxdFFRdU56d29xYkNidk85a3gydTZQV081b0FYNlVMeTRaNDluTndkb3RyS1dkMWF2bmViZjdXTURMN0hvYVhSaGU3RnpidDJMNkZrNVRaTzVQU3BzRHfSAcIBQVVfeXFMTVdMSFN2UERWZHVMVHFuYXNhckpHTlRXWE5uQ2lNTlVrS3B2WHlxQ1BzRWJNakVLc0g2N3lMb05sbVRPUE5TVXRyWEFEcVRYTTBJenZXRVZta3hjNno1UUpxQmpob3J6OTVvWVBxR2lZRG5NVUVXbXEtckxGZzVDak04MGNkSWtpODhrUWp2eF9iVE9waTZfWHE4ZjRJRnI1THRHLXFaaVBXOW1sbUx4aFFkN0tyMkc1RXN2WXNGRENVVGc?oc=5",
+   "https://www.adnradio.cl/2026/12/22/colo-colo-oficializa-a-arnaldo-castillo-como-su-primer-refuerzo-para-2027/"
   ]
  },
  "GW4L": {
@@ -2174,7 +2228,7 @@
   ],
   "enviado": "2026-12-22T11:45:20+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Ñublense",
@@ -3442,7 +3496,7 @@
   ],
   "enviado": "2026-12-22T11:45:56+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Erick Pulgar 7.jpg",
    "autor": "Lavinia.Mag",
