@@ -491,7 +491,7 @@
   ],
   "enviado": "2026-12-23T17:55:11+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#ANFP",
@@ -3068,6 +3068,51 @@
    "https://www.infobae.com/deportes/2026/12/20/prefiero-a-tu-hermana-salio-a-la-luz-el-dialogo-entre-materazzi-y-zidane-en-la-final-del-mundial-2006-que-termino-en-una-historica-agresion/"
   ]
  },
+ "SJWY": {
+  "avisos": [
+   "tema vetado"
+  ],
+  "bajada": "Desconocidos ingresaron a la residencia del futbolista inglés en Surrey mientras disputaba un encuentro oficial en Stamford Bridge.",
+  "categoria": "EUROPA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Chelsea",
+    "Aston Villa"
+   ],
+   "jugadores": [
+    "Cole Palmer",
+    "Xabi Alonso"
+   ]
+  },
+  "dato": "Chelsea es 10° de la Premier League con 23 puntos en 16 partidos (7 triunfos, 2 empates y 7 derrotas).",
+  "destacar": [
+   "Millonario robo"
+  ],
+  "enviado": "2026-12-23T22:52:37+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#ColePalmer",
+   "#Chelsea",
+   "#XabiAlonso"
+  ],
+  "medios": [
+   "BBC Sport",
+   "The Guardian",
+   "Mundo Deportivo"
+  ],
+  "paleta": "acida",
+  "texto": "Un complejo momento fuera de la cancha atraviesa Cole Palmer. La vivienda del seleccionado inglés en Cobham, Surrey, fue asaltada durante la noche del lunes, justo en momentos en que el futbolista sumaba minutos con la camiseta de Chelsea frente a Aston Villa.\n\n⚡ Los delincuentes forzaron el ingreso a la residencia avaluada en 4,5 millones de libras alrededor de las 20:30 horas. La pareja del mediocampista se encontraba dentro del hogar y notó una puerta trasera abierta, aunque las pericias confirmaron que los antisociales huyeron tras sustraer un reloj y joyas, sin registrarse agresiones físicas.\n\n🗣️ El estratega del elenco londinense, Xabi Alonso, comentó el hecho en conferencia de prensa respaldando al volante: \"It's never nice to have this kind of incident\". El entrenador puntualizó que el atacante pudo entrenar con normalidad y confía en que no influirá negativamente en su juego.\n\n⏱️ La policía de Surrey mantiene diligencias abiertas para dar con los responsables del asalto, un delito que en el último tiempo ha afectado reiteradamente a diversas figuras de la Premier League en sus respectivos domicilios.",
+  "titular": "Millonario robo en la casa de Cole Palmer mientras jugaba por Chelsea",
+  "urls": [
+   "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+   "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+   "https://www.mundodeportivo.com/futbol/premier-league/20261223/1004266235/asaltan-casa-cole-palmer-encuentro-aston-villa.html"
+  ]
+ },
  "SUH5": {
   "avisos": [],
   "bajada": "El capitán de Inglaterra ganó la distinción de la BBC tras un 2026 donde rompió récords y se quedó con el Balón de Oro.",
@@ -3181,6 +3226,41 @@
   "urls": [
    "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
    "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss"
+  ]
+ },
+ "U4DV": {
+  "avisos": [
+   "tema vetado (apuestas)"
+  ],
+  "bajada": "El organismo del fútbol chileno emitió un comunicado advirtiendo graves consecuencias económicas por las normas despachadas en el Congreso.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [],
+   "jugadores": []
+  },
+  "dato": "",
+  "destacar": [
+   "alza la voz"
+  ],
+  "enviado": "2026-12-23T22:52:15+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#FutbolChileno",
+   "#PrimeraDivision",
+   "#CongresoNacional"
+  ],
+  "medios": [
+   "ANFP"
+  ],
+  "paleta": "zine",
+  "texto": "El Consejo de Presidentes de la ANFP manifestó su preocupación luego de que el Congreso despachara, en la ley de reajuste del sector público, dos artículos que prohíben la presencia y la publicidad de plataformas de apuestas en línea tanto en recintos deportivos como en la indumentaria de los deportistas.\n\n⚡ Desde Quilín alertaron sobre el fuerte golpe financiero que esto implicará para la actividad, argumentando que perjudica directamente a los sectores más vulnerables de la estructura deportiva. \"Regular es proteger, prevenir, fiscalizar y controlar; prohibir sin regular deja el problema sin resolver\", enfatizó la entidad rectora en su declaración pública.\n\nSegún las cifras expuestas por la asociación, la industria genera más de 4.000 empleos directos y moviliza a más de 11.000 jóvenes en divisiones menores, además de 18.000 menores en escuelas formativas. Aseguran que la baja de ingresos amenaza la sustentabilidad del fútbol femenino y formativo, estirando la desventaja ante otros torneos del continente.\n\n🗣️ Frente a este panorama, los clubes solicitaron formalmente acelerar el proyecto de regulación que continúa en trámite legislativo y pidieron abrir una mesa de diálogo con parlamentarios, federaciones y especialistas de la salud.",
+  "titular": "ANFP alza la voz tras prohibición a las casas de apuestas",
+  "urls": [
+   "https://www.anfp.cl/comunicado-de-prensa-25/"
   ]
  },
  "UK93": {

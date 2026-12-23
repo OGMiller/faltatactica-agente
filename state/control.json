@@ -1,12 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#realsociedad",
-  "#barcelona",
-  "#gorrotxategi",
-  "#gedeondiaz",
-  "#vinotinto",
-  "#edergarcia",
   "#córdobacf",
   "#laligahypermotion",
   "#arturovidal",
@@ -50,7 +44,13 @@
   "#lautaromartinez",
   "#anfp",
   "#deportessantacruz",
-  "#tdlc"
+  "#tdlc",
+  "#futbolchileno",
+  "#primeradivision",
+  "#congresonacional",
+  "#colepalmer",
+  "#chelsea",
+  "#xabialonso"
  ],
  "llamadas_llm": {
   "2026-12-16": 38,
@@ -60,8 +60,8 @@
   "2026-12-20": 39,
   "2026-12-21": 40,
   "2026-12-22": 24,
-  "2026-12-23": 9
+  "2026-12-23": 13
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-23T14"
+ "ultimo_turno": "2026-12-23T18"
 }
