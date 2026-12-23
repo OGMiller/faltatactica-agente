@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#harveybarnes",
-  "#ancelotti",
-  "#brasil",
-  "#cbf",
-  "#liverpool",
-  "#dezerbi",
-  "#elchecf",
   "#coudet",
   "#laliga",
   "#fichajes",
@@ -50,18 +43,25 @@
   "#colocolo",
   "#arnaldocastillo",
   "#ohiggins",
-  "#mercadodepases"
+  "#mercadodepases",
+  "#unionespanola",
+  "#pabloaranguiz",
+  "#patriciorubio",
+  "#lazio",
+  "#inter",
+  "#supercopaitalia",
+  "#lautaromartinez"
  ],
  "llamadas_llm": {
-  "2026-12-15": 43,
   "2026-12-16": 38,
   "2026-12-17": 45,
   "2026-12-18": 45,
   "2026-12-19": 38,
   "2026-12-20": 39,
   "2026-12-21": 40,
-  "2026-12-22": 24
+  "2026-12-22": 24,
+  "2026-12-23": 2
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-22T16"
+ "ultimo_turno": "2026-12-22T20"
 }
