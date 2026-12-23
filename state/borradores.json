@@ -135,7 +135,7 @@
   ],
   "enviado": "2026-12-23T00:21:16+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#UnionEspanola",
@@ -356,7 +356,7 @@
   ],
   "enviado": "2026-12-23T00:21:35+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Lazio",
@@ -471,6 +471,45 @@
    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM2dfZ0dMVThoc0hub3NNcjZtUnRud2w3UFVweU1UY3RScjFVcEplWEUyb3FtYWI4UDg3eHVHc1BHWXlINkRBRkxLN2ZBaW1hUWJORUhaOFRlRlo1OTBEWTlhVDd1c21tdk5hSGlQczMtZUFOOWRsckpRY0g1TUxhVUVZZnhwU2gxVnJBRkhzTENWMFhTOHkyWnpwX2N5SlNRTTAteHJiM015R3RMRDdRVk9FM2tGZjFaUVpLczlWelVtZVN4UHJ1RVFR?oc=5",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmZQUnlfeUVId1ZjeXplcnFCMXZSWDRYZkZKclAwMFZlRVVUaTNsZ3ZkV1g0OUZiWk1xaE50MkhtdEFEXzc3dkJTcUlhazhJSFU4cENJMzB0REticzhTaHpZZ3BBX255eTNseU45Y0dpSjRZenU1Z1hlNEhXajFjOWZ2TdIBlwFBVV95cUxPOWNadFMxRTJ3Rjg2c2pGTkFteU1uMzl1eFZGNkg5bGNWRDRxWTkwQVBTR3VEeWFMUmpyN25COXpnNmFHajBaZ3FlUTRZT0I1SmttVzlCWnBLNnQ2NnBaa3lXNnVIZWFjR0RIUWxpSEpQWGtQZmxqbXRYSHBmNHRqMDVWSmlndzRJUURlWjI0OC1FR1lOdzgw?oc=5",
    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNazZZV285dXF6VFBwRFMwSEIxX1NUNTdsVTFVa1dhbFU2M08yb2wxWF96U3pxM3Jvc1lEMG81MHhqNnI5Q3cwdlpaMTZpVHdxSEdZdUtIVkdpOUo0VU01UWluY2xabWkyQ0pmWkdibU90eFlvemZxeHh2STVnVjlzNmpBUnEwRlM4TnRQWExzcWVZY2RWYjRBZXlYcHpOU1VSNDlnNVd1blZ4NjhqZ0YxMGdUdW1SNlViZmlQMmpFQkZTRDRfMHB0WEt0MmotVFVN?oc=5"
+  ]
+ },
+ "82FD": {
+  "avisos": [],
+  "bajada": "El Tribunal de Defensa de la Libre Competencia ordenó al organismo devolver más de 950 millones de pesos al club de la Región de O’Higgins.",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Deportes Santa Cruz"
+   ],
+   "jugadores": []
+  },
+  "dato": "",
+  "destacar": [
+   "ANFP condenada"
+  ],
+  "enviado": "2026-12-23T17:55:11+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#ANFP",
+   "#DeportesSantaCruz",
+   "#TDLC"
+  ],
+  "medios": [
+   "ADN Radio",
+   "BioBioChile",
+   "La Tercera"
+  ],
+  "paleta": "bloque",
+  "texto": "⚡ El Tribunal de Defensa de la Libre Competencia (TDLC) falló a favor de Deportes Santa Cruz, obligando a la ANFP a pagar 23.000 UF (más de $950 millones) por la restitución de la cuota de incorporación que el club abonó al ascender a Primera B en 2019.\n🗣️ “Sin perjuicio de lo anterior, anunciamos que seguiremos defendiendo los intereses de nuestra institución”. Así declaró el club en su comunicado, señalando que estudiará la posibilidad de solicitar una compensación mayor y los intereses correspondientes.\n⏱️ La sentencia aún no es firme; ambas partes disponen de plazo para interponer recursos ante la Corte Suprema y potencialmente modificar o revocar la decisión. Mientras tanto, Deportes Santa Cruz mantiene su postura de defensa y espera la resolución definitiva.",
+  "titular": "ANFP condenada a pagar 23.000 UF a Deportes Santa Cruz",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/23/duro-golpe-de-fin-de-ano-para-la-anfp-tribunal-condena-al-organismo-a-pagar-mas-de-950-millones-a-deportes-santa-cruz/",
+   "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdFZGblpRYzdObV9IaVBITmluVmlOOXFqYWJmUGpOZm9BYkVUNlo3VjJyTUxtSXVUOVIzeHRZMkVrUl9sUzZvNGNGZjloc2NwWVdlU3pHSENpUDUtdXU3WndWVnVUaTFJYVR0LUQtQ084R3JKOGdrMHJGOFdsRUpZZ25makRXYXJrWjFMZ2pURm90eDMzUHBYcDJLNWNPeS1ZOFFIaXdMZF9iMjA1dEE3NTVwRF9TamZKSGJHdEpFMnotV2M0aWdERmFRMzdEN3YyRnltRVZVYTJRNGdTallYNFdPb20yaUNEaWhXc1Bvbk9MZ0RNazJFOUl4eXBkZTdJMEVqU0FPNHZBLTVGNmQ2d20tMA?oc=5",
+   "https://www.latercera.com/el-deportivo/noticia/tribunal-de-libre-competencia-ordena-restituir-la-cuota-de-incorporacion-a-la-b-de-deportes-santa-cruz/"
   ]
  },
  "85RY": {
