@@ -76,6 +76,54 @@
    "https://www.lacuarta.com/deportes/noticia/senado-aprueba-prohibir-la-publicidad-de-las-casas-de-apuestas-online-en-camisetas-de-futbol-y-algunos-estadios/"
   ]
  },
+ "2LDS": {
+  "avisos": [
+   "cifras no contrastables: partido no encontrado en football-data"
+  ],
+  "bajada": "El conjunto local igualó 1-1 frente a los Reds en el cruce disputado por la jornada 17 de Premier League.",
+  "categoria": "EUROPA",
+  "cifras": "no_contrastable",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Hull City",
+    "Liverpool"
+   ],
+   "jugadores": [
+    "Andoni Iraola"
+   ]
+  },
+  "dato": "Liverpool marcha 4° de la Premier League con 30 puntos en 17 partidos y se ubica a 7 del líder, Arsenal. Hull City quedó 8° con 25 unidades.",
+  "destacar": [
+   "empate ante"
+  ],
+  "enviado": "2026-12-26T20:53:42+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Andoni Iraola Liverpool FC 20261103 (3).JPG",
+   "autor": "User:Zafer",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Andoni Iraola",
+   "qid": "Q317216"
+  },
+  "hashtags": [
+   "#PremierLeague",
+   "#HullCity",
+   "#Liverpool"
+  ],
+  "medios": [
+   "AS",
+   "Mundo Deportivo"
+  ],
+  "paleta": "acida",
+  "texto": "Reparto de unidades en Inglaterra. Liverpool no pudo sostener su ventaja como visitante y terminó firmando un 1-1 frente a Hull City por la fecha 17 del certamen.\n\n⚽ La escuadra forastera pegó primero en el compromiso, pero el dueño de casa logró reaccionar y emparejó las cifras para arrebatarle puntos clave al elenco que dirige Andoni Iraola.\n\nEl desarrollo del cotejo no estuvo exento de reclamos, ya que la conquista que decretó la igualdad definitiva desató la molestia en el banquillo visitante debido a la controversia generada en la acción del tanto local.",
+  "titular": "Hull City rescató un empate ante Liverpool",
+  "urls": [
+   "https://as.com/futbol/videos/resumen-y-goles-del-hull-city-vs-liverpool-jornada-17-de-premier-league-f202612-v/",
+   "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265834/hull-city-liverpool-directo-partido-futbol-boxing-day-premier-league.html"
+  ]
+ },
  "3W48": {
   "avisos": [],
   "bajada": "Se establecen siete principios para proteger la salud y recuperación de los futbolistas europeos.",
@@ -1212,6 +1260,48 @@
    "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl"
   ]
  },
+ "BV63": {
+  "avisos": [],
+  "bajada": "El nuevo DT del Rojo inició su proceso y decidió prescindir del atacante chileno y del defensor Franco Calderón.",
+  "categoria": "CHILENOS AFUERA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Independiente",
+    "Universidad de Chile"
+   ],
+   "jugadores": [
+    "Gustavo Alvarez",
+    "Ivan Morales"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Iván Morales"
+  ],
+  "enviado": "2026-12-26T20:52:47+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#Independiente",
+   "#IvanMorales",
+   "#GustavoAlvarez",
+   "#UdeChile"
+  ],
+  "medios": [
+   "ADN Radio",
+   "La Tercera"
+  ],
+  "paleta": "roja",
+  "texto": "Cambios de entrada en Avellaneda. Tras asumir el mando de Independiente de cara a la temporada 2027, el entrenador Gustavo Álvarez empezó a definir su plantel y tomó determinaciones drásticas que tocan de cerca a nombres conocidos del fútbol chileno.\n\n⚡ El estratega resolvió la rescisión de contrato de Iván Morales. El atacante nacional de 27 años había llegado a la institución hace apenas tres meses desde Argentinos Juniors, pero su paso no cumplió las expectativas: disputó nueve compromisos y no logró anotar goles.\n\n🔁 La poda también alcanzó a Franco Calderón, zaguero que fue dirigido por el propio técnico en Universidad de Chile. El defensor estaba cedido en el cuadro trasandino desde agosto pasado, sumando solo 95 minutos en dos duelos. Con este corte anticipado, la U tendrá que resolver su futuro y encontrarle un nuevo destino.\n\nAdemás, en el arranque de las prácticas en Villa Domínico se ratificó que el arquero Rodrigo Rey no continuará en el club, mientras que la dirigencia busca extender el vínculo del volante Iván Marcone.",
+  "titular": "Gustavo Álvarez corta a Iván Morales en Independiente",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/26/no-los-quiere-gustavo-alvarez-inicia-su-era-en-independiente-cortando-a-ivan-morales-y-a-un-ex-universidad-de-chile/",
+   "https://www.latercera.com/el-deportivo/noticia/gustavo-alvarez-inicia-poda-en-independiente-un-exjugador-de-colo-colo-y-otro-de-la-u-reciben-el-portazo-del-nuevo-dt/"
+  ]
+ },
  "BX3T": {
   "avisos": [],
   "bajada": "El abogado del Manchester City asegura que el club ganará el recurso contra la sanción por infracciones financieras.",
@@ -1662,6 +1752,56 @@
   "urls": [
    "https://www.lacuarta.com/tendencias/noticia/filtran-la-camiseta-de-colo-colo-para-2027/",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOENSTURpWloxV2VnQUszbTZhSWNGVnBFbmNoZWtMN25lTzcwVTNnMHB2eGE0YTEwTXdVMWN5RXdubmtnb0djVWk3WHNfU1dPel9IZEVnN09jQ19jcHNRNGN1cGhFOVNOemlKQVM1LXNxUjZZTlpMOHd1SHlYQko1QmRkX2dmeE1jUjNZRE15eHAzOG9QUDQzSExrdE94R3VlUkN1T0tzNnVDY2ZEV09kUGZNNNIBuAFBVV95cUxPNUIxdEc1RHNpSFduUU85ZVBnLWlBa2pjYVZCZFlfeTJuV1dlSTd3MkREWDUxYWJyTkE5M1pTcGRueF9UMnE3ZjM1NjRhSXM3UGhtcEVnMUdSSnpfdjgtVlV2RnZ0UGVaLTNydHdscFFiT2FVSmQ3UXRRMzNwaGdmeldGekg3R2V1SnM4N3pkZEN2aUhmOGVaTGRZemY3S1VuMm84X3BRTzgwTHpQdzcxdUk5X19yVHlo?oc=5"
+  ]
+ },
+ "EDF5": {
+  "avisos": [
+   "cifras no contrastables: partido no encontrado en football-data"
+  ],
+  "bajada": "El técnico cuestionó la decisión del juez que dejó a su equipo con diez futbolistas justo antes del gol de Hull City.",
+  "categoria": "EUROPA",
+  "cifras": "no_contrastable",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Liverpool",
+    "Hull City"
+   ],
+   "jugadores": [
+    "Andoni Iraola",
+    "Joe Gomez"
+   ]
+  },
+  "dato": "Liverpool se mantiene 4° en la Premier League con 30 puntos en 17 fechas y está a 7 de distancia del líder, Arsenal.",
+  "destacar": [
+   "criticó cobro"
+  ],
+  "enviado": "2026-12-26T20:54:26+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Andoni Iraola Liverpool FC 20261103 (3).JPG",
+   "autor": "User:Zafer",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Andoni Iraola",
+   "qid": "Q317216"
+  },
+  "hashtags": [
+   "#PremierLeague",
+   "#Liverpool",
+   "#AndoniIraola",
+   "#JoeGomez"
+  ],
+  "medios": [
+   "BBC Sport",
+   "Sky Sports"
+  ],
+  "paleta": "acida",
+  "texto": "Molestia total en el cuerpo técnico tras la igualdad en el MKM Stadium. Andoni Iraola manifestó su disconformidad con el arbitraje de Darren England durante el empate 1-1 entre Liverpool y Hull City por la Premier League.\n\n🗣️ El estratega cuestionó que el juez forzara la salida del defensor Joe Gomez del campo de juego tras haber sido víctima de una infracción. El entrenador afirmó que el árbitro “panicked” al momento de ordenar el retiro del zaguero.\n\n⏱️ A raíz de esa indicación, los Reds quedaron momentáneamente con diez hombres sobre el terreno. Justo en ese pasaje en inferioridad numérica, Hull City aprovechó la situación y anotó la conquista que selló la igualdad definitiva.",
+  "titular": "Andoni Iraola criticó cobro arbitral en empate del Liverpool",
+  "urls": [
+   "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+   "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ]
  },
  "EHD9": {
@@ -2185,7 +2325,7 @@
   ],
   "enviado": "2026-12-26T03:00:36+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Arturo Vidal Copiapó v Colo-Colo 20241110 41.jpg",
    "autor": "Carlos Figueroa Rojas",
