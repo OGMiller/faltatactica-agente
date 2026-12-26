@@ -2165,6 +2165,52 @@
    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPREoxb2M2WWNVQThlelc0MXZxS20tbzVXV2hreWhwVV9WNEdtWTAyWnpDbDNqYzZqdUVMeTVEN2lOWXRNeWx0QkxfUE1vaWx6dVZPbkN1WkVJcDZwelI4R3JPczBETmpoaHNOQkpQN1Z2ZThNOXlEamZKNmg2ZEQyRE92QnpGVV94Qi1yMGM4N2dRcDU0Tk51RGdDVnpkdW5mTTU3QXBGUWtubjlLdV9EM0R5b1RkakVkb1R1QXpfNGphaXJLLW0zeVQ0Y3VVMTlYWHR6VXQwajUzQjA5azVNNE5uR2wyTHhyeHlMV3FIUFRoUFJS0gGMAUFVX3lxTE1nbEl6QnQxcWFZMWxLek5Zc3I5TVYzLVZQa3lxdnpXczRsYnZHOWFuLXd5S3hiYmVFT3pTNGpmTzYwZkJZZE1rNE1UQ0s2cjNrWklxeGMtejBIVjM1REMxbHpiLV8zQlFXMTQwc1F0TmtMSGFXajc1OHZsMzNGQzNzTnZsUWh0NGN6b3JJ?oc=5"
   ]
  },
+ "JH65": {
+  "avisos": [],
+  "bajada": "Un influencer londinense coloca a Arturo Vidal por encima de las leyendas de la Juventus y reaviva el debate sobre su legado.",
+  "categoria": "CHILENOS AFUERA",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Juventus"
+   ],
+   "jugadores": [
+    "Arturo Vidal"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "más completo"
+  ],
+  "enviado": "2026-12-26T03:00:36+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Arturo Vidal Copiapó v Colo-Colo 20241110 41.jpg",
+   "autor": "Carlos Figueroa Rojas",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Arturo Vidal",
+   "qid": "Q192671"
+  },
+  "hashtags": [
+   "#ArturoVidal",
+   "#Juventus",
+   "#LaRoja"
+  ],
+  "medios": [
+   "AlAireLibre.cl",
+   "ADN Radio"
+  ],
+  "paleta": "roja",
+  "texto": "⚡ Un creador de contenido de Londres sorprendió a la comunidad futbolera al afirmar que Arturo Vidal es el mediocampista más completo de la historia de la Juventus, superando a nombres como Zidane, Pogba o Pirlo. El elogio llega en un momento en que el exjugador chileno sigue siendo protagonista en la conversación sobre los mejores volantes de su generación.\n🗣️ En su video, el influencer citó: “Era tan bueno defensiva y ofensivamente en su mejor nivel que era una locura”. Para respaldar la frase, repasó los números de las temporadas 2012‑13 y 2013‑14 en Italia: 15 goles y 10 asistencias en 25 partidos en 2012‑13, y 18 goles con 5 asistencias al año siguiente, sumando 48 participaciones de gol en dos campañas.\n⏱️ Además, el análisis incluye datos de la Liga de Primera 2026, donde Vidal lideró los duelos ganados (62,8 %), quedó tercero en quites e intercepciones por minuto y fue el jugador con más pases realizados, pese a haber anotado solo tres goles en 26 partidos.\nAunque los números confirman su aporte ofensivo y defensivo, la comparación con figuras como Platini o Pirlo sigue abierta, ya que sus roles y estilos difieren. Lo que es indiscutible es que Vidal sigue marcando pauta para la Roja y para Colo Colo, y su próximo reto será la Supercopa contra la UC el 18 de enero.",
+  "titular": "El creador inglés declara a Vidal más completo que Zidane y Pirlo",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHI4YUk5YU44cHMxUlRVal9VSThGM0wzc09ZWndfeGxKMXhyeEhsU1RBdmQxUjNya2Y5cDhCaVlLeHRDbm1zZ1ZxLUxwZHhwbV8xRjdUTjNCZC04U3o4QWhiTHFON1Y3NG5KQWtzNDVzMWVIYVl1Y0FtQ0xLR3F3WWt0eUZfX2RESkJsekFRZzFQaDMtTkdyVTRn?oc=5",
+   "https://www.alairelibre.cl/futbol/arturo-vidal-mas-completo-que-zidane-pirlo-juventus-numeros/",
+   "https://www.adnradio.cl/2026/12/24/mas-completo-que-zidane-y-pirlo-creador-ingles-sorprende-al-elegir-a-futbolista-chileno-como-el-jugador-mas-infravalorado-de-la-historia/"
+  ]
+ },
  "JH8Y": {
   "avisos": [],
   "bajada": "El técnico de Tottenham reclamó un penal no cobrado a Destiny Udogie antes del gol del triunfo de Cody Gakpo en Anfield.",
@@ -3873,7 +3919,7 @@
   ],
   "enviado": "2026-12-25T22:45:39+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Erick Pulgar 7.jpg",
    "autor": "Lavinia.Mag",
