@@ -1,5 +1,5 @@
 {
- "fallos_seguidos": 0,
+ "fallos_seguidos": 1,
  "hashtags_recientes": [
   "#manchestercity",
   "#apelación",
@@ -60,7 +60,7 @@
   "2026-12-24": 9,
   "2026-12-25": 24,
   "2026-12-26": 14,
-  "2026-12-27": 21
+  "2026-12-27": 25
  },
  "telegram_offset": 568294950,
  "ultimo_turno": "2026-12-27T14"
