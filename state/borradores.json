@@ -99,7 +99,7 @@
   ],
   "enviado": "2026-12-26T20:53:42+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Andoni Iraola Liverpool FC 20261103 (3).JPG",
    "autor": "User:Zafer",
@@ -1282,7 +1282,7 @@
   ],
   "enviado": "2026-12-26T20:52:47+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Independiente",
@@ -1596,6 +1596,51 @@
    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMUhNXzloZEd0WmVLZHVNT0I4cFY5b3IydUNGZUxGOHNaVkEzMDdEalhOaS1oZmZ4d0pqYWI5RkhjdlZqTHVWYUtXQXNEQWdqWDRYNnNvellPY3daVXNiVWx6SkJvUlZfTWl3VE9kNk5pVHhkZ05YVmQzZ3NSdDRIN0JjTi1TS3FWQ3RkclJHVDIzNWo1b1haNDRERFk1UERsR1dtWGVzbUU2YjlOVnM3d0lfbEtNcXBBbGtobGVzX0lscE9ZaG83UFNnWURwNktJYVlOVmRHdkVVYkZRYjNxaWNKbTBIMFYxcXpSeEdQbm01ekhmcFQ00gGMAUFVX3lxTE83Z29fcUlhc25BLXhGUzlENExmUmc0MDdXMGtpZHotMHhHa2xvY2JrTnN0alZjUnNxeUp4R3dEXzU5UE1PTEVJRF9DMkx2ZjJhaGRrZlE4OEtXZld4aXpCN1lzNnloa3hEXzZ2Wi1Ka1JGQzNvMms0MFoxVTUyaFdNLWU4ZnlXbmlNVlNm?oc=5"
   ]
  },
+ "DAMF": {
+  "avisos": [
+   "una sola fuente: redactado con 'Según'",
+   "rumor"
+  ],
+  "bajada": "El club de Viña anuncia cifra alta mientras Colo‑Colo y la U se mantienen a la distancia",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Everton",
+    "Colo-Colo"
+   ],
+   "jugadores": [
+    "Alan Medina"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Precio millonario"
+  ],
+  "enviado": "2026-12-27T00:43:28+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#Everton",
+   "#AlanMedina",
+   "#UniversidadDeChile"
+  ],
+  "medios": [
+   "RedGol",
+   "Bolavip Chile",
+   "En Cancha"
+  ],
+  "paleta": "radar",
+  "texto": "⚡ Según RedGol, Everton ha puesto un precio millonario al pase del delantero Alan Medina, generando expectación en el mercado local. El anuncio llega en medio de rumores que apuntan a un posible interés de dos de los grandes del fútbol chileno.\n🔁 Tanto Colo‑Colo como la Universidad de Chile (la U) han sido mencionados como clubes que podrían acercarse, aunque hasta el momento se han mantenido al margen de la negociación. La cifra establecida por Everton sugiere que el club busca una retribución significativa por la salida del jugador.\nEste escenario abre la puerta a negociaciones intensas en las próximas semanas, y el futuro de Medina dependerá de si alguno de los equipos citados decide igualar o superar la demanda del conjunto de Viña. Mientras tanto, el mercado de pases sigue sin cerrarse y los aficionados esperan la confirmación de cualquier movimiento.\n🗣️ La situación mantiene a los seguidores de los clubes atentos, ya que una posible transferencia podría modificar la dinámica ofensiva de los equipos involucrados en la próxima temporada.",
+  "titular": "Everton fija precio millonario al pase de Alan Medina",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFuWGh3TG5zSExCNURhQWgwNzNZLVcyZUlTQl8yS2FxY3luYVVmdzQxYTdfcHFNY0VzTjBVWHhOamd6QmhPalUxZjhWYlZVbE1TWVNoZmxkblBVUUVmSXFYSXNUcmYyY093bDRtUjdiVkNTcWJJMXpBSTZOZ3VJVWxnbDR4MkZXMldsSThKUnVwZ3hCdXg4WWkxQ1BJSEFVZVZyMnhDVUt0TDlPLTV1bGdKZHRVUdIBtgFBVV95cUxPYzFuWGh3TG5zSExCNURhQWgwNzNZLVcyZUlTQl8yS2FxY3luYVVmdzQxYTdfcHFNY0VzTjBVWHhOamd6QmhPalUxZjhWYlZVbE1TWVNoZmxkblBVUUVmSXFYSXNUcmYyY093bDRtUjdiVkNTcWJJMXpBSTZOZ3VJVWxnbDR4MkZXMldsSThKUnVwZ3hCdXg4WWkxQ1BJSEFVZVZyMnhDVUt0TDlPLTV1bGdKZHRVUQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZE9mMzFIelJlcXd2aGowQzFwdk1HT285bFBhNXQ1a2Y1UU1ISHBsaW9NczktemFxdEQ4eUdzR0t6aDl1RTZSVDlTWXNFTEVBQXpPYndfYkFhUFdKNHlMQnliVGhkajZhb19pazVSREdiOWpKM2luZ216T0pNYmY3RGRReG55YkRZbVBWXzU0anNBZG5fUXJxcE1GNGpvd1h2VFNydXRPN2tRV3ktNTVrOU4zYVVneXZMVzdF0gHAAUFVX3lxTE52bEg0SXNxaFd4bmVENURvX2k4dTY5Tk5BRy0wb3ZGcDQxRGZxZTZuS3hna1dRay1Lc2pjNFlGVm8yUmREeS16UXB6d1k1WG1CTVNnRFBMQ0tRYW5LZ2p4SFhvcFd6X05uSEZHd2JFV3RPTjBvOUpYa05WZ3hHa09VNjFiOGM0cnRpd1ZjNWFud0VUczZqTDZEbWttX2xvOFNJUnlUWS1yd2wxMlFBYWItV2dzdzdjOXU5TTcxb0FyWQ?oc=5",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSHJnOUtuUFNmcEpTRjk2NFVhY09nWHZJbDJEVlBFcnhVTk93eDl0dzJqLTRZWlNVaHNuSGtrTDQxMWsxSWQ4NDFJTzZlWWV1cFNWYWVTRTZ4eXZJWGtILThkWndTTGxGLVV5THRYck9STEF1ZXA4M3NZQkRUaTlmZkFIQXpwNlNQMmlSUVlyR0FhOVFUODVIcERIcjNrdjdfNWcyaFdicFAxQktYb3VnZ3hid25ONmJvaWhnaHFFRk12SDNpLXVVLXNXYzJRMC1KOU5R?oc=5"
+  ]
+ },
  "DFN3": {
   "avisos": [],
   "bajada": "Einar Galilea reveló la curiosa forma en que se enteraron de la llegada de Paco López.",
@@ -1778,7 +1823,7 @@
   ],
   "enviado": "2026-12-26T20:54:26+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Andoni Iraola Liverpool FC 20261103 (3).JPG",
    "autor": "User:Zafer",
@@ -2096,6 +2141,47 @@
    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNS2lBOFk4dE1sYkMyRkFNeFdiVWZJQTgwVmx4Zkp2eW1qRFBjQU1rN0lNRjVJb2RSZm81aWZib25TZG82N2tGS1ZaaXVpbXlQalJpM09UTmM3TXFEa1BGaDJBLVBPcjJxVkY0dDRTQWtPRTdCbGlUaUZmeEJuU0lBcWJYNTVvTF82aWc0QmR2RS01d2xtdVF2Njg5dl9ObnpjdU90eEEtNDZGVk02bXF0eHVXbG9sV3NmZ2FsT0lYd1NPSWIyWkg3NmRTVHpka0lGM0dGSFB2VDc4UzBubmptZGM1Qy1aVTdOR2JMcTlVd25kcmtFblRiX1FTVFpVQW9haTRNa1Z1Wi0?oc=5",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSS1UWVJlakNOUTdENXJweGZOX3M1Z0t0UlJBdG1IaVpvVWdJaURlYXRJc1dVMVBQdjEzM01HVVNRWmR2dWt3NGVfRTFWcnZmSUJ2OXB3bjMxdFFRdU56d29xYkNidk85a3gydTZQV081b0FYNlVMeTRaNDluTndkb3RyS1dkMWF2bmViZjdXTURMN0hvYVhSaGU3RnpidDJMNkZrNVRaTzVQU3BzRHfSAcIBQVVfeXFMTVdMSFN2UERWZHVMVHFuYXNhckpHTlRXWE5uQ2lNTlVrS3B2WHlxQ1BzRWJNakVLc0g2N3lMb05sbVRPUE5TVXRyWEFEcVRYTTBJenZXRVZta3hjNno1UUpxQmpob3J6OTVvWVBxR2lZRG5NVUVXbXEtckxGZzVDak04MGNkSWtpODhrUWp2eF9iVE9waTZfWHE4ZjRJRnI1THRHLXFaaVBXOW1sbUx4aFFkN0tyMkc1RXN2WXNGRENVVGc?oc=5",
    "https://www.adnradio.cl/2026/12/22/colo-colo-oficializa-a-arnaldo-castillo-como-su-primer-refuerzo-para-2027/"
+  ]
+ },
+ "GJHQ": {
+  "avisos": [],
+  "bajada": "El exdefensor argentino asume la banca de los Diablos Rojos para una temporada cargada de desafíos locales e internacionales",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Ñublense"
+   ],
+   "jugadores": [
+    "Germán Lanaro"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Lanaro DT"
+  ],
+  "enviado": "2026-12-27T00:43:04+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#Nublense",
+   "#GermánLanaro"
+  ],
+  "medios": [
+   "dsports",
+   "ADN Radio",
+   "En Cancha"
+  ],
+  "paleta": "zine",
+  "texto": "⚡ Ñublense anunció oficialmente la llegada de Germán Lanaro como nuevo director técnico para la campaña 2027. El exzaguero central de 40 años, recordado por sus 10 títulos como jugador en Universidad Católica, tomará las riendas del club chillanejo.\n🔁 Lanaro debutó como entrenador principal en 2026 con Nueva Chicago (Segunda División de Argentina) y ha sido asistente de Felipe Gutiérrez en Deportes La Serena y de Pablo Guede en Argentinos Juniors y Puebla. En su nuevo cuerpo técnico contará con Sebastián Núñez como asistente principal, junto a Vicente Núñez, Osvaldo Alegría y Miguel Jiménez.\nEl calendario internacional se abre el 23 de febrero, cuando Ñublense recibirá a Deportes Limache en el partido de ida de la primera fase de la Copa Sudamericana 2027, y la semana siguiente tendrá la revancha como visitante. En el plano local, el equipo deberá competir en la Liga de Primera, la Copa de la Liga y la Copa Chile.\nCon este proyecto, el club busca consolidarse entre los contendientes nacionales y dar pasos firmes en el escenario sudamericano, mientras Lanaro implementa su estilo táctico y la plantilla se adapta a sus ideas.",
+  "titular": "Ñublense nombra a Germán Lanaro como DT 2027",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWWV4S1VEOFFCM3BILVlTZ2daU3RRTk5VZmk3R01ZdVVjbmMyT1UxcG04SE1hZTdmVjgyanhEYXRsMmZXZHlpcWNoZ2xTQ3lyT3JPdkdpY3Y3NHhsb3FlWnd3MzhGQjhSbmlTQU1obEh0a1JiYUFNOTM0WDVUWnZHMWtGUVVBZmd1X1RjWFJjVEV6MmpxcFI1UDBDNlhwWFBZVmh4YjdhX1NKemhSeVM0TDhmTG5JNC1VOVIxWFFGSVhLcGxGM0RJSWctS2ZzYlFoWDlNYnln0gHbAUFVX3lxTE5UcTFRY3NCLVlvMlZSc28xSzV1SzZNTWo2ZWgzcW5pdnFpQ0dtOUh0cHlzYllhWk9IWG44RmFJaFlqSm5sbTBxSVRNUlFwcTlFN2gtODA3WTAwV1NKRGpOcHJ6S19DM292SWw4ZllOWFhtOE1rNDdPY3ZGWTk5Y2l2di03YVBTdVVHLS01UXJ2X3daZlpYNjE3S3JVREdFLTdGYVJoYzI4cmxJSlBsQzlaSThCQWk0SEs4Ql9UdWFoZnp6blFyc1cxeUFOY3drZnZ1dTJENXFERzg5UQ?oc=5",
+   "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZGZOcHpCT3I4RHVGamxKZ0JBVmZuN0hxaEtmcDVuR1FLdU9QR1FpOURORjJjYlQ3dTdlT3NVQWpTbGtHOExnaFZaeUJVVmxVRjFsQXhCcVpudTdNZWxZTVdIdjVuS05PVE9sZDBhYVl0bkVrRlhPUkdlbmNTTW9EU0wzZkx3OTZwZG0xUk1OWVVEZU5ha2Jna1FVMGwzN215YmJZOElKb2Q2X1FycW04VmtucEZlMEdrZm1GZG1IQk16dERPRllFSGlqU1FkUmhBdXNHU0pET185Nk10RVpSRFhUM3BNWmZyVi1j0gH_AUFVX3lxTE1YQVhlMkpZdTZrcS1KX3NYejVGcnY3Y2I2NVFqWDhhMWJtMGV0X2tWQ1pSS1hkSmVyZWRsck1yUnZuX05NeWRTLU5lREdSSUU4UlV6d3dTb2pkRDk5bXNoWGc1ODA0UVF1blUtMTRJREx6eTlzMm0xTmtyZ29FWU8yYlRQbmlZME1SYW83MVBxbDZBWGEtUEk1X2x2LVp3Y2hwYTBHX2xDdGdwUWpPbWZIalRWdW9iOVowdGUtU2NTbldCR0VZQmlYM1R3VmR0SVlIOHMtVVU3aENzTG85NC1ra2hJVGNKRUZ5VjBvRXB1NWVZZTRZZkhLSkRIT3hLWQ?oc=5",
+   "https://www.adnradio.cl/2026/12/26/un-viejo-conocido-vuelve-al-futbol-chileno-nublense-oficializa-al-multicampeon-german-lanaro-como-su-nuevo-dt-para-2027/",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUm56TXdjRW9tbC1rTTVuaUZzQjhyV0pVTGR5ZWltLVNjRWxiSHB6UUxLUjAtZXpZMnRieDkwZWFNNjJIc2hHdTFacVNVX3pxTVNSeGp5VXk2bkEwb19Rei1PazdqZVk4dmdRTzNCTGNZejFWMkQ0bk9XUHNLN1A4TUNmOHZwcnc3ZS0xb3B5SnpSbFJmLVd4WVB2VW5tVGhnVTRZekpvQ0R6bHh3LW5BODd5enA0NzVERHZWUk5RWEhrdVdBV2c4?oc=5"
   ]
  },
  "GW4L": {
@@ -2786,6 +2872,54 @@
   "urls": [
    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQmZLVTRvRnpfeWJXeW1OYjVaWm5xTUNtdThlMXhtUFhTdHVKNElLU0VMdjZiR09rbmtEblJZNnRmSXNVUW16ZFJtVnhqWjRPMVowak9IVnFiYXhuSkk2dTZCOUZON2VPSEJjaWU0ZmZiNlZiWHRiek1yMTJyZnIySVJIdm41bjh6TXluWmhScGFwVU1LU2ZzVmh0eU1lT3I2T3lkTVJOZW95QzRGSDlHaUQ0NDFhU0ViVVBIdTFMd2ZLN1BUV2prREg0VTBhS1lBemIyX1N3?oc=5",
    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdkVoMDlNT29SNFNpTG95dndSRWZVeDY3QWtSb3lfTS1QMEpBaW1JdW01NDlHakZQUEZnUkh6V0NzblMwQ2FMaVV0a1FQalh5S3ZrSktZQTVuR3NBdm1qcG9PeDBJUk01NzlNOVFQNmFsZG9LY2lITERDOU5zeUN3ZGlleVlCamZPVEhHRktnY2tXU2k5MWhmaU9vcGs4T05GaFlselVNZkUxelB5cWhBRDMzcmx3dG9UYjF4Rmt3?oc=5"
+  ]
+ },
+ "NPHB": {
+  "avisos": [],
+  "bajada": "El delantero belga marcó un gol de curva y la equivocación de Donnarumma selló la victoria de los cielos",
+  "categoria": "EUROPA",
+  "cifras": "ok",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Newcastle United",
+    "Manchester City"
+   ],
+   "jugadores": [
+    "Jérémy Doku",
+    "Gianluigi Donnarumma"
+   ]
+  },
+  "dato": "City está a 3 pts del líder y Newcastle a 12 pts, con una brecha de 9 pts entre ambos. 📈",
+  "destacar": [
+   "Doku decide"
+  ],
+  "enviado": "2026-12-27T00:44:07+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Jérémy Doku USMNT v Belgium Mar 28 2026-27 (cropped).jpg",
+   "autor": "Bryan Berlin",
+   "licencia": "CC BY-SA 4.0",
+   "persona": "Jérémy Doku",
+   "qid": "Q59209505"
+  },
+  "hashtags": [
+   "#NewcastleUnited"
+  ],
+  "medios": [
+   "BBC Sport",
+   "Sky Sports",
+   "The Guardian"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ En la Premier League, Manchester City superó a Newcastle United 2‑1, devolviendo la racha de victorias consecutivas al equipo de Pep Guardiola. El momento clave llegó cuando Jérémy Doku anotó un gol de curva que anuló la ventaja de los locales.\n⚽ La diferencia se marcó también por un error del portero Gianluigi Donnarumma, quien desvió un balón que terminó en el fondo de la red, permitiendo a City tomar la delantera. El arquero italiano volvió a ser protagonista de una jugada que favoreció al equipo visitante.\nEl partido, disputado en el estadio de Newcastle, dejó al equipo inglés con un gol y al City con tres puntos que lo acercan al liderato, manteniéndose a tres del Arsenal. Además, la victoria reforzó la confianza del conjunto inglés en su ofensiva y en la solidez defensiva tras la actuación de Donnarumma.\n🔁 Con este resultado, City sigue presionando por el título, mientras Newcastle deberá reaccionar para volver a escalar posiciones en la tabla. Los próximos encuentros definirán si el equipo de Pep mantiene su impulso o si los errores defensivos siguen costando puntos.",
+  "titular": "Doku decide el duelo y City vence 2‑1 a Newcastle",
+  "urls": [
+   "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+   "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+   "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+   "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
   ]
  },
  "PBUM": {

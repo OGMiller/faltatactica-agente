@@ -1,12 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#calendario",
-  "#ñublense",
-  "#fifa",
-  "#copasudamericana",
-  "#erickpulgar",
-  "#flamengo",
   "#manchestercity",
   "#apelación",
   "#colocolo",
@@ -50,18 +44,24 @@
   "#premierleague",
   "#liverpool",
   "#andoniiraola",
-  "#joegomez"
+  "#joegomez",
+  "#nublense",
+  "#germánlanaro",
+  "#everton",
+  "#alanmedina",
+  "#universidaddechile",
+  "#newcastleunited"
  ],
  "llamadas_llm": {
-  "2026-12-19": 38,
   "2026-12-20": 39,
   "2026-12-21": 40,
   "2026-12-22": 24,
   "2026-12-23": 13,
   "2026-12-24": 9,
   "2026-12-25": 24,
-  "2026-12-26": 14
+  "2026-12-26": 14,
+  "2026-12-27": 12
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-26T16"
+ "ultimo_turno": "2026-12-26T20"
 }
