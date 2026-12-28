@@ -492,7 +492,7 @@
   ],
   "enviado": "2026-12-28T02:09:09+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Mikel Arteta 2021 (cropped).png",
    "autor": "Prime Video AU &amp; NZ",
@@ -1138,7 +1138,7 @@
   ],
   "enviado": "2026-12-28T02:08:30+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Quilin"
@@ -2885,6 +2885,47 @@
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaW9LcnVCMjdzOGNKRVRRV0VTdW0zalRBMUtBNFdMX0xhTzZGVDhQVFJNYU5WTy0xMjNYV3ZkZGEwS1ItaHdWNGZZYlAybjBnZTFyT0dtTmM5R0p6a2o0OFhsNzFqZE5XWG1yaFVSeDFPQ0Y4LVoyWFp0VTlmZkFhVVoxeG5mek9VX2RnTjFmQTc3R1Q2R3V4LWR6THNfaFRERkREQ1VtMDFHMFVpcEVOYnZza3BEbXE5bFJ0UlJyT3hVdThZN1NpVmxFZEpQY2JHdVBJ0gH0AUFVX3lxTE1iVW9YS01sMHJMRTNlS1F6b1B1NVJ6b2hUMDNCTUM0ZHpQWE53WVY1Y0R1RXJNQmJPdFNuMGdDaF93aFJSdTFCZE5xMDh6b2h3ZTU4aDZHaTVCWk5QYlk5Wkp4Z2txVGRPN3c2eC11VDhrdjk5TmdFQkNYbjFaOE5PYTdzREhrcE92ZkNJekNFYkh0ZDVMRkIzOWJoSk1tbjB1ODgwSTJDWkJpUmIyMHdoV0pyNUthQTFMNTJLRTdjVWJFdGNJckRsZ2FFc1JzQTRMV0tKUE45ZWNvU2JtNTB6UjF0dXhzTkpiY1ZjVjN5Q2hOWC0?oc=5",
    "https://www.latercera.com/el-deportivo/noticia/alexis-sanchez-a-la-u-en-que-esta-el-posible-retorno-del-nino-maravilla-al-futbol-chileno/",
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWNjblJYVkpUdjhldTBTVUJpZFk2UHhmOW1OUUE2Z0pENmZxZkNiQTlud01zUUZZT2lzSlROZGdqdGl1MF94TXMxMFlRVjNMbTFCcE5CNkdPYWI2aWlwcXlzZ09Qd2J5WFFsLUR4WTNfbU5MY01FX2tMYjc3VlpRNUR2S3VpTTlJWU9QRHo4dVkyY083S0JpU2NnNHpmcnI2ck9PLWc1NFNkcjVYTXlSMFR3ZmdzaFZlWWl1UE1xS0RUV3J3?oc=5"
+  ]
+ },
+ "MW8Y": {
+  "avisos": [
+   "rumor"
+  ],
+  "bajada": "Las conversaciones entre el delantero y la U avanzan, pero su contrato con el CF Montreal sigue siendo el obstáculo principal",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Universidad de Chile"
+   ],
+   "jugadores": [
+    "Alexis Sánchez"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "Alexis Sánchez"
+  ],
+  "enviado": "2026-12-28T21:28:47+00:00",
+  "es_rumor": true,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#AlexisSanchez"
+  ],
+  "medios": [
+   "ADN Radio",
+   "La Tercera",
+   "Info del Estero"
+  ],
+  "paleta": "radar",
+  "texto": "⚡ Las negociaciones entre Universidad de Chile y Alexis Sánchez han ganado tracción en las últimas semanas, y el club azul‑azul parece cada vez más cerca de cerrar el regreso del histórico goleador de La Roja. Según los informes de ADN Radio y La Tercera, el principal escollo es el contrato vigente del delantero con el CF Montreal, donde figura como jugador‑franquicia con un sueldo que supera el límite salarial de la MLS.\n🔁 Los representantes de Sánchez estarían ya en conversaciones con el club canadiense para rescindir el vínculo antes del 5 de enero, fecha en que Montreal inicia su pretemporada. Si la salida se concreta a tiempo, el ex Colo‑Colo podría incorporarse a los entrenamientos de la U y disputar la temporada 2027. “Estamos viendo si se pueden acomodar varias situaciones para que Alexis pueda jugar en la U ahora. Si no, será en junio”, señaló un portavoz del círculo cercano del delantero.\n🗣️ Además, la modelo rusa Alexandra Litvinova, pareja de Sánchez, ha reiterado su preferencia por vivir en Chile, describiendo la calidad de vida y la vista de los Andes como “increíble”. El jugador, de 38 años, ya había manifestado su deseo de cerrar su carrera en su club de infancia, y la presión de los hinchas para que vuelva se mantiene alta.\n Si la operación no se concreta antes de la fecha límite, la alternativa sería reactivar la cláusula de salida en junio de 2027, cuando finalice su contrato con Montreal. Mientras tanto, la U sigue preparando su plantel, a la espera de una posible incorporación que podría cambiar la dinámica del campeonato chileno.",
+  "titular": "Alexis Sánchez se acerca a volver a la Universidad de Chile",
+  "urls": [
+   "https://www.adnradio.cl/2026/12/28/alexis-sanchez-cada-vez-mas-cerca-de-la-u-la-fecha-que-podria-definir-su-regreso-a-chile/",
+   "https://www.latercera.com/el-deportivo/noticia/el-nino-maravilla-le-pone-fecha-a-su-regreso-a-chile-alexis-sanchez-acelera-gestiones-para-jugar-en-la-u-en-2027/",
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUQzY1FtWnFaODROS0ZXb0VWbUJxUG5TbldlQnJiWnUwZFpxMHU2dUtaR21mZWNOMU5XeHJkRHlkMmQzWDVTcnpQUHpfQk9kZFQ0dTh0WTZ6QVQ0aUkyVHF3WkZER0NXX3gyZTNDcUZkb1Y5NkFRTXZ2MVVuUi1JVVlST1JjSWVlQzBvY2ZiaU15R0JjTk1sWi1WTURpZXNZcWFvQ2d0ZXJKUEVDcjM1UUVBWUtOQnloQlozUjRWNi0xNTQ?oc=5"
   ]
  },
  "N4PK": {
