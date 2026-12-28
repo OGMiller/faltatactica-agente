@@ -1,11 +1,6 @@
 {
- "fallos_seguidos": 1,
+ "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#manchestercity",
-  "#apelación",
-  "#colocolo",
-  "#arnaldocastillo",
-  "#ohiggins",
   "#mercadodepases",
   "#unionespanola",
   "#pabloaranguiz",
@@ -50,18 +45,23 @@
   "#everton",
   "#alanmedina",
   "#universidaddechile",
-  "#newcastleunited"
+  "#newcastleunited",
+  "#quilin",
+  "#arsenal",
+  "#crystalpalace",
+  "#arteta",
+  "#havertz"
  ],
  "llamadas_llm": {
-  "2026-12-20": 39,
   "2026-12-21": 40,
   "2026-12-22": 24,
   "2026-12-23": 13,
   "2026-12-24": 9,
   "2026-12-25": 24,
   "2026-12-26": 14,
-  "2026-12-27": 25
+  "2026-12-27": 25,
+  "2026-12-28": 4
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-27T14"
+ "ultimo_turno": "2026-12-27T22"
 }
