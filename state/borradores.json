@@ -2104,6 +2104,48 @@
    "https://www.adnradio.cl/2026/12/20/nadie-va-a-entender-el-porque-de-esta-decision-pueden-llamarlo-traicion-pero-nadie-sabe-lo-que-hay-detras/"
   ]
  },
+ "FMTZ": {
+  "avisos": [],
+  "bajada": "El defensa argentino‑chileno supera los exámenes médicos y llega del club argentino Talleres de Córdoba para reforzar la defensa del equipo albo.",
+  "categoria": "MERCADO",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "OTRA",
+   "equipos": [
+    "Colo Colo"
+   ],
+   "jugadores": [
+    "Matías Catalán"
+   ]
+  },
+  "dato": "",
+  "destacar": [
+   "oficializa Catalán"
+  ],
+  "enviado": "2026-12-29T18:46:39+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#ColoColo",
+   "#MatiasCatalan",
+   "#Refuerzo2027",
+   "#LigaChilena"
+  ],
+  "medios": [
+   "RedGol",
+   "ADN Radio",
+   "AS Chile"
+  ],
+  "paleta": "bloque",
+  "texto": "Colo Colo dio a conocer a su segundo refuerzo para 2027: el defensor argentino‑chileno Matías Catalán, quien superó los exámenes médicos y ya está listo para vestir la camiseta albo. 🔁\nCatalán llega procedente de Talleres de Córdoba, donde finalizó su contrato después de una temporada 2026 con 28 partidos, tres asistencias y 2.359 minutos en cancha. 🗣️\n“¡Bienvenido al Eterno Campeón! El defensor Matías Catalán, ya es Cacique y se convierte en nuestro segundo refuerzo para la temporada 2027”, anunció el club en sus redes. 🗣️\nSu incorporación cubre la plaza que dejó Javier Méndez y aporta versatilidad, pudiendo jugar como defensa central o lateral derecho bajo la dirección de Fernando Ortiz. El equipo busca reforzarse para la Copa Libertadores.",
+  "titular": "Colo Colo oficializa a Matías Catalán como segundo refuerzo 2027",
+  "urls": [
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFc5VHhXSXVMRm5yWUpnS1lrcTFIV0ZwaGQ1VFpfenM3ZU1NR3ZPTEFNaHZzQUZ0N0pjSFk0YWRWcDIxbk56RUhyUnEzYXQ0cWtzRzdjbmo5cDQzeDFFVjZYbUlFejhUYTJiaWU1WWI5U2hqX1Q3WDlSTzg2R1NoN21OamU3aHZZZUdMVVJzWjZtdjB5MzdaeXNzUTRJLVMtZlV6cXZ0R2E2anVBcGwzT1hR0gGyAUFVX3lxTFBEVzlUeFdJdUxGbnJZSmdLWWtxMUhXRnBoZDVUWl96czdlTU1Hdk9MQU1odnNBRnQ3SmNIWTRhZFZwMjFuTnpFSHJScTNhdDRxa3NHN2NuajlwNDN4MUVWNlhtSUV6OFRhMmJpZTVZYjlTaGpfVDdYOVJPODZHU2g3bU5qZTdodlllR0xVUnNaNm12MHkzN1p5c3NRNEktUy1mVXpxdnRHYTZqdUFwbDNPWFE?oc=5",
+   "https://www.adnradio.cl/2026/12/29/oficial-colo-colo-anuncia-a-matias-catalan-como-su-segundo-refuerzo-para-2027/",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxObURndkhLeVFYTm1OQjNhclRuT184RGRBYTV1NFc3VF91cXliVU1RZkdMS0VCN05nT3pBb0V3LWt3UFZRSGozcGZFcjdKcTRHSjI2UmVtRGZQWER6bWRzdEZpZlZCb2tmTUs0M21pVk83XzZUZFM4bndpRGhMTTRYd1doV3VFX2RNQnFVVjF5QlNzdTVSb2syU0MweFZKTmgxQi1TYlBFMkVwTE1PTVA2WC1R0gHGAUFVX3lxTE8xVHZOTGRfSHVLQTRQdnVDalFVajJhcWVpaURWRnF6aEZ2UktvZG9iV0JRbERmaTBKZFdKNkxBVW8zNXZzMXJvSmJtZHJPQUtqSy1WN0ZIQ05uZHh3NkROQmVfYnViR2JjVmxZS2RPUHM4WUVUMmM0cmR5LVphbEdwYnAxcUJTMjlVcVctaHRLajFVZ0dxVi0zT2VyN3h5ek5jVHJtQWh2TzFSN01DYndocW1Ic2tEX3AtODg5czdGYng4d2tzUQ?oc=5"
+  ]
+ },
  "FW4M": {
   "avisos": [
    "una sola fuente: redactado con 'Según'",
@@ -2909,7 +2951,7 @@
   ],
   "enviado": "2026-12-28T21:28:47+00:00",
   "es_rumor": true,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#AlexisSanchez"

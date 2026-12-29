@@ -1,10 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#unionespanola",
-  "#pabloaranguiz",
-  "#patriciorubio",
-  "#lazio",
   "#inter",
   "#supercopaitalia",
   "#lautaromartinez",
@@ -50,18 +46,22 @@
   "#crystalpalace",
   "#arteta",
   "#havertz",
-  "#alexissanchez"
+  "#alexissanchez",
+  "#colocolo",
+  "#matiascatalan",
+  "#refuerzo2027",
+  "#ligachilena"
  ],
  "llamadas_llm": {
-  "2026-12-21": 40,
   "2026-12-22": 24,
   "2026-12-23": 13,
   "2026-12-24": 9,
   "2026-12-25": 24,
   "2026-12-26": 14,
   "2026-12-27": 25,
-  "2026-12-28": 12
+  "2026-12-28": 12,
+  "2026-12-29": 5
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-28T18"
+ "ultimo_turno": "2026-12-29T14"
 }
