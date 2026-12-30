@@ -1,13 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#inter",
-  "#supercopaitalia",
-  "#lautaromartinez",
-  "#anfp",
-  "#deportessantacruz",
-  "#tdlc",
-  "#futbolchileno",
   "#primeradivision",
   "#congresonacional",
   "#colepalmer",
@@ -50,18 +43,25 @@
   "#colocolo",
   "#matiascatalan",
   "#refuerzo2027",
-  "#ligachilena"
+  "#ligachilena",
+  "#claudioborghi",
+  "#seleccionchilena",
+  "#claudioborghi",
+  "#seleccionchilena",
+  "#tottenham",
+  "#brighton",
+  "#omarmarmoush"
  ],
  "llamadas_llm": {
-  "2026-12-22": 24,
   "2026-12-23": 13,
   "2026-12-24": 9,
   "2026-12-25": 24,
   "2026-12-26": 14,
   "2026-12-27": 25,
   "2026-12-28": 12,
-  "2026-12-29": 5
+  "2026-12-29": 5,
+  "2026-12-30": 4
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-29T14"
+ "ultimo_turno": "2026-12-29T20"
 }
