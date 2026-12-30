@@ -940,7 +940,7 @@
   ],
   "enviado": "2026-12-30T00:27:04+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Omar Marmoush Argentina v Egypt 7 July 2026-018.jpg",
    "autor": "Bryan Berlin",
@@ -2072,7 +2072,7 @@
   ],
   "enviado": "2026-12-30T00:26:25+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Borghi 1985.jpg",
    "autor": "Unknown author Unknown author",
@@ -4026,7 +4026,7 @@
   ],
   "enviado": "2026-12-30T00:25:47+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Borghi 1985.jpg",
    "autor": "Unknown author Unknown author",
