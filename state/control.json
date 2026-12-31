@@ -1,7 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#primeradivision",
   "#congresonacional",
   "#colepalmer",
   "#chelsea",
@@ -50,7 +49,8 @@
   "#seleccionchilena",
   "#tottenham",
   "#brighton",
-  "#omarmarmoush"
+  "#omarmarmoush",
+  "#albertoquintano"
  ],
  "llamadas_llm": {
   "2026-12-24": 9,
@@ -60,8 +60,8 @@
   "2026-12-28": 12,
   "2026-12-29": 5,
   "2026-12-30": 9,
-  "2026-12-31": 4
+  "2026-12-31": 12
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-30T20"
+ "ultimo_turno": "2026-12-31T14"
 }
