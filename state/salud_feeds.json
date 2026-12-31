@@ -1,88 +1,87 @@
 {
  "adn": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "alairelibre": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "anfp": {
-  "dias_fallando": 1,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_error": "sin ítems o no es un feed",
-  "ultimo_ok": "2026-12-29"
+  "dias_fallando": 0,
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "as_champions": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "as_futbol": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "as_internacional": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "bbc": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "cooperativa": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "gnews_futbol_chileno": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "gnews_la_roja": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "gnews_liga_primera": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "guardian": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "infobae": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "lacuarta": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "latercera": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "mundodeportivo": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  },
  "skysports": {
   "dias_fallando": 0,
-  "ultimo_dia": "2026-12-30",
-  "ultimo_ok": "2026-12-30"
+  "ultimo_dia": "2026-12-31",
+  "ultimo_ok": "2026-12-31"
  }
 }
