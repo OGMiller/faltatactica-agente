@@ -145,7 +145,7 @@
   ],
   "enviado": "2027-01-01T00:19:14+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "JJ Gabriel.jpg",
    "autor": "Jahrenvisuals",
@@ -2728,7 +2728,7 @@
   ],
   "enviado": "2027-01-01T00:18:34+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": null,
   "hashtags": [
    "#Supercopa",
@@ -3121,6 +3121,51 @@
   "urls": [
    "https://www.mundodeportivo.com/futbol/20261218/1004264552/marta-huerta-candidata-mejor-arbitra-uefa-2026.html",
    "https://as.com/futbol/internacional/huerta-de-aza-nominada-a-mejor-arbitra-europea-de-2026-f202612-n/"
+  ]
+ },
+ "LGEJ": {
+  "avisos": [],
+  "bajada": "El tocopillano cerró su etapa en el fútbol norteamericano y alista su regreso a Chile para incorporarse al plantel azul.",
+  "categoria": "CHILE",
+  "cifras": "sin_cifras",
+  "contexto": {
+   "competicion": "CHI",
+   "equipos": [
+    "Universidad de Chile",
+    "CF Montreal"
+   ],
+   "jugadores": [
+    "Alexis Sánchez"
+   ]
+  },
+  "dato": "U de Chile es 15° del Campeonato Nacional con 0 puntos en 0 partidos (0 triunfos, 0 empates y 0 derrotas).",
+  "destacar": [
+   "Alexis Sánchez"
+  ],
+  "enviado": "2027-01-01T18:51:05+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": {
+   "archivo": "Alexis Sanchez Arsenal Vs Burnley (24736448805) (cropped) (cropped).jpg",
+   "autor": "joshjdss",
+   "licencia": "CC BY 2.0",
+   "persona": "Alexis Sánchez",
+   "qid": "Q180553"
+  },
+  "hashtags": [
+   "#CFMontreal",
+   "#MercadoDePases"
+  ],
+  "medios": [
+   "ADN Radio",
+   "En Cancha"
+  ],
+  "paleta": "zine",
+  "texto": "⚡ Alexis Sánchez acordó su desvinculación del Montreal de la MLS tras competir tres meses en el club, paso en el que no registró anotaciones ni asistencias. Con este paso, el delantero nacional prepara su incorporación a Universidad de Chile para la temporada 2027.\n\n🗣️ El atacante dedicó sentidas palabras a través de Instagram para cerrar su ciclo: \"Es un club lindo para que los jóvenes se desarrollen y aprendan de este hermoso deporte\". En su mensaje también agradeció el trato recibido por los dueños y trabajadores del elenco canadiense.\n\nEl futbolista dejó Norteamérica con la intención de instalarse definitivamente en el país y vestir la camiseta del cuadro laico durante los próximos días, cumpliendo un anhelo familiar.",
+  "titular": "Alexis Sánchez se despide de Montreal y alista su llegada a la U",
+  "urls": [
+   "https://www.adnradio.cl/2027/01/01/es-un-club-lindo-para-que-los-jovenes-se-desarrollen-alexis-sanchez-se-despide-del-montreal-antes-de-sumarse-a-la-u/",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWFROX0JvQ1R2YlFBMVJ6U1JaYmJJbi13bENvaGtta1NDVDlBcUVPNVg0UEdMTklrUC1uMUNOX2dReWFCZlgtYS1MVEY4bGhTUTVCM0xMR0NtemN4ZmNyYV9wM05RZnMtXzlZb3Jod2xlc3M0Ul9UZ1FxWm1jQ1EzdGdNXzVRU0FwcUpvd1Z3SXc3ZHFMbUZ1c1BwSjV4TTRlSDB5emt3Z2JOWEw0MTBlRWxnQWhadGZaWWljaFhn?oc=5"
   ]
  },
  "LL6Q": {

@@ -1,8 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#luispavez",
-  "#zampedri",
   "#riverplate",
   "#arturovidal",
   "#juventus",
@@ -50,7 +48,9 @@
   "#jggabriel",
   "#fichaje",
   "#manchesterunited",
-  "#futbol"
+  "#futbol",
+  "#cfmontreal",
+  "#mercadodepases"
  ],
  "llamadas_llm": {
   "2026-12-25": 24,
@@ -60,8 +60,8 @@
   "2026-12-29": 5,
   "2026-12-30": 9,
   "2026-12-31": 12,
-  "2027-01-01": 8
+  "2027-01-01": 11
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-31T20"
+ "ultimo_turno": "2027-01-01T14"
 }
