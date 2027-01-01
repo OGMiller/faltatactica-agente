@@ -1,15 +1,6 @@
 {
  "fallos_seguidos": 0,
  "hashtags_recientes": [
-  "#congresonacional",
-  "#colepalmer",
-  "#chelsea",
-  "#xabialonso",
-  "#klopp",
-  "#jurgenklopp",
-  "#liverpoolfc",
-  "#alemania",
-  "#universidadcatolica",
   "#luispavez",
   "#zampedri",
   "#riverplate",
@@ -50,18 +41,27 @@
   "#tottenham",
   "#brighton",
   "#omarmarmoush",
-  "#albertoquintano"
+  "#albertoquintano",
+  "#supercopa",
+  "#coquimbounido",
+  "#penales",
+  "#futbolchileno",
+  "#realmadrid",
+  "#jggabriel",
+  "#fichaje",
+  "#manchesterunited",
+  "#futbol"
  ],
  "llamadas_llm": {
-  "2026-12-24": 9,
   "2026-12-25": 24,
   "2026-12-26": 14,
   "2026-12-27": 25,
   "2026-12-28": 12,
   "2026-12-29": 5,
   "2026-12-30": 9,
-  "2026-12-31": 12
+  "2026-12-31": 12,
+  "2027-01-01": 8
  },
  "telegram_offset": 568294950,
- "ultimo_turno": "2026-12-31T14"
+ "ultimo_turno": "2026-12-31T20"
 }
