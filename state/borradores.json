@@ -3144,7 +3144,7 @@
   ],
   "enviado": "2027-01-01T18:51:05+00:00",
   "es_rumor": false,
-  "estado": "enviado",
+  "estado": "expirado",
   "foto": {
    "archivo": "Alexis Sanchez Arsenal Vs Burnley (24736448805) (cropped) (cropped).jpg",
    "autor": "joshjdss",
@@ -3208,6 +3208,49 @@
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaW9LcnVCMjdzOGNKRVRRV0VTdW0zalRBMUtBNFdMX0xhTzZGVDhQVFJNYU5WTy0xMjNYV3ZkZGEwS1ItaHdWNGZZYlAybjBnZTFyT0dtTmM5R0p6a2o0OFhsNzFqZE5XWG1yaFVSeDFPQ0Y4LVoyWFp0VTlmZkFhVVoxeG5mek9VX2RnTjFmQTc3R1Q2R3V4LWR6THNfaFRERkREQ1VtMDFHMFVpcEVOYnZza3BEbXE5bFJ0UlJyT3hVdThZN1NpVmxFZEpQY2JHdVBJ0gH0AUFVX3lxTE1iVW9YS01sMHJMRTNlS1F6b1B1NVJ6b2hUMDNCTUM0ZHpQWE53WVY1Y0R1RXJNQmJPdFNuMGdDaF93aFJSdTFCZE5xMDh6b2h3ZTU4aDZHaTVCWk5QYlk5Wkp4Z2txVGRPN3c2eC11VDhrdjk5TmdFQkNYbjFaOE5PYTdzREhrcE92ZkNJekNFYkh0ZDVMRkIzOWJoSk1tbjB1ODgwSTJDWkJpUmIyMHdoV0pyNUthQTFMNTJLRTdjVWJFdGNJckRsZ2FFc1JzQTRMV0tKUE45ZWNvU2JtNTB6UjF0dXhzTkpiY1ZjVjN5Q2hOWC0?oc=5",
    "https://www.latercera.com/el-deportivo/noticia/alexis-sanchez-a-la-u-en-que-esta-el-posible-retorno-del-nino-maravilla-al-futbol-chileno/",
    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWNjblJYVkpUdjhldTBTVUJpZFk2UHhmOW1OUUE2Z0pENmZxZkNiQTlud01zUUZZT2lzSlROZGdqdGl1MF94TXMxMFlRVjNMbTFCcE5CNkdPYWI2aWlwcXlzZ09Qd2J5WFFsLUR4WTNfbU5MY01FX2tMYjc3VlpRNUR2S3VpTTlJWU9QRHo4dVkyY083S0JpU2NnNHpmcnI2ck9PLWc1NFNkcjVYTXlSMFR3ZmdzaFZlWWl1UE1xS0RUV3J3?oc=5"
+  ]
+ },
+ "MKQN": {
+  "avisos": [
+   "cifras no contrastables: partido en estado TIMED"
+  ],
+  "bajada": "Los visitantes dominan la primera mitad con tres goles y dejan a los Toffees sin opciones",
+  "categoria": "EUROPA",
+  "cifras": "no_contrastable",
+  "contexto": {
+   "competicion": "PL",
+   "equipos": [
+    "Leeds United",
+    "Everton"
+   ],
+   "jugadores": [
+    "Dominic Calvert‑Lewin",
+    "Jordan Pickford"
+   ]
+  },
+  "dato": "Leeds suma 33 puntos en 19 partidos, quedando a 8 puntos del líder Arsenal. Everton, con 19 puntos, está a 22 puntos del mismo líder.",
+  "destacar": [
+   "vence 3-1"
+  ],
+  "enviado": "2027-01-02T00:40:54+00:00",
+  "es_rumor": false,
+  "estado": "enviado",
+  "foto": null,
+  "hashtags": [
+   "#LeedsUnited",
+   "#Leeds"
+  ],
+  "medios": [
+   "The Guardian",
+   "Sky Sports"
+  ],
+  "paleta": "acida",
+  "texto": "⚡ En Elland Road, Leeds United se impuso con autoridad a Everton por 3-1, logrando su cuarto puesto en la Premier League. Los goles del equipo local llegaron antes del descanso: Noah Okafor abrió el marcador, seguido de un tanto de Sean Longstaff y el propio Dominic Calvert‑Lewin, que marcó contra su antiguo club. 🗣️ “I’m very happy because the fixture list during the festive period is crazy,” comentó el entrenador Daniel Farke tras el triunfo. En la segunda mitad, Charly Alcaraz descontó para los visitantes, pero el resultado ya estaba sellado. El portero de Everton, Jordan Pickford, tuvo una noche complicada, recibiendo críticas de la afición que lo comparó con su compañero inglés James Trafford. 🗣️ “This club has been in worse situations, so I’m sure we can turn it around,” aseguró David Moyes, pese a la derrota. Con la victoria, Leeds se acerca a los puestos europeos y mantiene la presión sobre los equipos que luchan por los puestos de Champions.",
+  "titular": "Leeds vence 3-1 a Everton y se ubica en el cuarto puesto",
+  "urls": [
+   "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+   "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+   "https://www.skysports.com/football/leeds-united-vs-everton/report/559629"
   ]
  },
  "MW8Y": {
